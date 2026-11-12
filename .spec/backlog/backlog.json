@@ -1,0 +1,40 @@
+{
+  "tickets": [
+    {
+      "id": "bl-1bca46",
+      "title": "CAD：支援有 Cloudflare 保護的廠商 CADENAS 入口（THK、CHELIC）",
+      "type": "feature",
+      "date": "2026-11-12",
+      "source": "conversation"
+    },
+    {
+      "id": "bl-354d8f",
+      "title": "CAD：只有固定 3D 檔（fixed3DCadList）的型號是否能自動下載",
+      "type": "research",
+      "date": "2026-11-12",
+      "source": "review",
+      "feature": "parts-catalog"
+    },
+    {
+      "id": "bl-7f89be",
+      "title": "CAD：Panasonic 下載中心（email 認證）的 3D 檔取得方式",
+      "type": "feature",
+      "date": "2026-11-12",
+      "source": "conversation"
+    },
+    {
+      "id": "bl-9aa011",
+      "title": "調查常買的外部品牌各自使用的 CAD 系統，排出對接順序",
+      "type": "research",
+      "date": "2026-11-12",
+      "source": "conversation"
+    },
+    {
+      "id": "bl-e1d2a0",
+      "title": "CAD：沒有規則檔的 CADENAS 系列（例如 mcry_asmtab、mnpl）的取得方式",
+      "type": "feature",
+      "date": "2026-11-12",
+      "source": "conversation"
+    }
+  ]
+}
