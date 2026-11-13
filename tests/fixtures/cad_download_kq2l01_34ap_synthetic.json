@@ -1,0 +1,22 @@
+{
+  "fixed2DCadList": [],
+  "fixed3DCadList": [],
+  "cadSiteType": "2",
+  "dynamic3DCadList": [
+    {
+      "parameterMap": {
+        "cadGenerationTime": "5",
+        "partcommunityUrl": "//misumi-configurator-jp.partcommunity.com",
+        "web2cadUrl": "https://webassistants.partcommunity.com/23d-libs/smc_jp_assistant/index.html?info=KQ2L01-34AP&operation=cns_f&language=english&from=VONA_web&vonaid=FAKE-VONA&id=FAKE-ID",
+        "apiKey": "FAKE-API-KEY",
+        "vonaid": "FAKE-VONA",
+        "firmId": "smc_jp",
+        "cgiaction": "download",
+        "downloadflags": "ZIP",
+        "language": "taiwanese"
+      }
+    }
+  ],
+  "fileTypeList": [],
+  "otherFileTypeList": []
+}

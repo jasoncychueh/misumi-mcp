@@ -1,0 +1,13 @@
+{
+    "fixed2DCadList": [],
+    "fixed3DCadList": [
+        {
+            "fileName": "FIXTURE-SERIES-REFERENCE.stp",
+            "url": "https://example.invalid/fixture/FIXTURE-SERIES-REFERENCE.stp"
+        }
+    ],
+    "cadSiteType": "0",
+    "dynamic3DCadList": [],
+    "fileTypeList": [],
+    "otherFileTypeList": []
+}

@@ -11,7 +11,12 @@ misumi-mcp/
 │   └── misumi_mcp/
 │       ├── __init__.py
 │       ├── main.py             # FastMCP app、註冊工具、stdio 進入點
-│       ├── config.py           # 環境變數、資料目錄、節流常數
+│       ├── config/             # 所有模組共用的設定與跨行程原語；__init__.py re-export 公開名稱
+│       │   ├── settings.py     # Settings、load_settings、環境變數、資料目錄
+│       │   ├── clock.py        # Clock 與系統時鐘
+│       │   ├── locks.py        # ProcessLock（跨行程檔案鎖）
+│       │   ├── state.py        # SharedState（JSON 狀態檔）
+│       │   └── logging.py      # configure_logging、redaction filter
 │       ├── api/                # 呼叫 MISUMI 與 CAD 服務的唯一位置
 │       │   ├── client.py       # HTTP client（固定 header、錯誤分類）
 │       │   ├── errors.py       # 所有層共用的錯誤型別
@@ -36,6 +41,7 @@ misumi-mcp/
 │       │   ├── rules.py        # 在子行程中執行 CADENAS 規則 JS
 │       │   ├── rules_worker.py # 子行程進入點（JS 引擎沙盒）
 │       │   ├── archive.py      # 下載目錄、安全解壓、主檔選擇
+│       │   ├── steps.py        # CAD 各步驟共用的 INFO log
 │       │   └── service.py      # CAD 下載流程的協調者
 │       ├── tools/              # MCP 工具，一個領域一個模組
 │       │   ├── errors.py       # 所有工具共用的錯誤轉換（不是工具模組）

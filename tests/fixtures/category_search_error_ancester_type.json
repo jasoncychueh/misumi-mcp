@@ -1,0 +1,19 @@
+{
+    "errorList": [
+        {
+            "errorCode": "API000101",
+            "errorMessage": "ancesterType的數值不正確",
+            "errorParameterList": [
+                "ancesterType",
+                [
+                    "1",
+                    "2",
+                    "3"
+                ]
+            ],
+            "fieldList": [
+                "ancesterType"
+            ]
+        }
+    ]
+}

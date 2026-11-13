@@ -1,0 +1,23 @@
+{
+    "totalCount": 1,
+    "categoryList": [
+        {
+            "categoryCode": "M0104000000",
+            "categoryName": "線性襯套",
+            "departmentCode": "mech",
+            "parentCategoryCodeList": [
+                "mech",
+                "M0100000000"
+            ],
+            "categoryImageUrl": "//tw.misumi-ec.com/linked/material/mech/category/M0104000000.jpg",
+            "specSearchFlag": "1",
+            "specSearchDispType": "1",
+            "templateTypeList": [],
+            "childCategoryList": [],
+            "displayOrder": 2147483647,
+            "promptDeliveryFlag": "0"
+        }
+    ],
+    "menuGroupList": [],
+    "specialNarrowingType": "1"
+}

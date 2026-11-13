@@ -1,0 +1,95 @@
+{
+  "receiveDateTime": "2026-11-12T21:15:50+08:00",
+  "acceptDateTime": "2026-11-12T21:15:50+08:00",
+  "ccyCode": "TWD",
+  "errorMessageList": [],
+  "warningMessageList": [],
+  "infoMessageList": [],
+  "detailList": [
+    {
+      "lineNumber": 1,
+      "leadTimeProductInquiryType": "4",
+      "leadTimeProductInquiryGroupType": "2",
+      "qty": 1,
+      "leadTimeBaseDate": "2026-11-13",
+      "orderClosingTime": "1700",
+      "product": {
+        "ginnerCode": "MDM00000529280",
+        "inputProductCode": "SFJ6-99999X",
+        "brandCode": "MSM1",
+        "brandName": "MISUMI",
+        "classifyCode": "03721101",
+        "seriesCode": "110302634310",
+        "marketCode": "03",
+        "productCategoryCode": "M0101000000",
+        "productName": "線性導桿",
+        "soUnitQty": 1,
+        "minSoQty": 1,
+        "saturdayHolidayCountMethodType": "4",
+        "stockFlag": "0",
+        "componentType": "0",
+        "unitWeight": "1",
+        "weight": "1",
+        "weightUnit": "g"
+      },
+      "stork": {
+        "shipmentMethodCode": "00",
+        "salesUnitPriceStorkCalculationType": "0",
+        "availableStorkList": []
+      },
+      "supplier": {
+        "supplierCode": "ECAL"
+      },
+      "salesPrice": {
+        "taxRate": "0",
+        "taxAmount": "0",
+        "specialFreight": "0",
+        "specialFreightIncludingTax": "0",
+        "specialFreightCalculationType": "0",
+        "discount": {
+          "couponApplicableFlag": "1",
+          "productCustomerDiscountType": "0"
+        }
+      },
+      "leadTime": {
+        "estimatedDateFixFlag": "0",
+        "crdFixFlag": "0"
+      },
+      "trade": {
+        "immediateShippableQty": 0,
+        "sameDayShippableQty": 0,
+        "orderableQty": 500,
+        "partialDeliverableFlag": "0",
+        "availablePartialDeliveryList": [],
+        "shippingPlantCode": "00T2",
+        "shippingPlantNameNative": "倉庫（桃園）"
+      },
+      "errorMessageList": [
+        {
+          "code": "CE7067",
+          "message": "無此型號規格。",
+          "origin": "ps"
+        }
+      ],
+      "warningMessageList": [],
+      "infoMessageList": [],
+      "specificationCheckMessageList": [
+        {
+          "code": "CE6012",
+          "message": "【規格有誤】型號2 請指定規格。(範圍:15 - 900，單位 1)",
+          "origin": "ps"
+        },
+        {
+          "code": "CE6055",
+          "message": "【規格有誤】型號 2 不能指定99999X。",
+          "origin": "ps"
+        }
+      ],
+      "availableSlideList": [
+        {
+          "minQty": 1
+        }
+      ]
+    }
+  ]
+}

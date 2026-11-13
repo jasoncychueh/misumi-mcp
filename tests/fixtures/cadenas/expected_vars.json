@@ -1,0 +1,36 @@
+{
+  "MGCLB12-10": {
+    "type": "MGCLB",
+    "prj": "metric/34_cylinders/mgclf_asmtab.prj",
+    "rule_file": "mgclf_asmtab.prj",
+    "vars": {
+      "TB": "12",
+      "TS": "1",
+      "TYS": "2",
+      "ALT1": "",
+      "ALT2": "",
+      "STROKE": "10"
+    }
+  },
+  "C-VUF5-15": {
+    "type": "C-VUF",
+    "prj": "metric/29_springs/c_vur.prj",
+    "rule_file": "c_vur.prj",
+    "vars": {
+      "D": "5",
+      "TS": "C-VUF",
+      "L": "15"
+    }
+  },
+  "C-UH4-5": {
+    "type": "C-UH",
+    "prj": "metric/29_springs/c_um.prj",
+    "rule_file": "c_um.prj",
+    "vars": {
+      "D": "4",
+      "TS": "C-UH",
+      "L": "5",
+      "ALT": ""
+    }
+  }
+}

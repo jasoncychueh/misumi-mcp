@@ -1,0 +1,58 @@
+{
+  "totalCount": 1,
+  "seriesList": [
+    {
+      "departmentCode": "mech",
+      "categoryCode": "M0101000000",
+      "categoryName": "線性導桿",
+      "seriesCode": "110300900102",
+      "seriesName": "synthetic series",
+      "brandCode": "MSM1",
+      "brandUrlCode": "misumi",
+      "brandName": "MISUMI",
+      "seriesStatus": "1",
+      "productImageList": [
+        {
+          "type": "1",
+          "url": "//tw.misumi-ec.com/linked/material/mech/MSM1/PHOTO/10302634310.jpg",
+          "comment": "導桿　直柱型"
+        }
+      ],
+      "catchCopy": "synthetic",
+      "maxPiecesPerPackage": 1,
+      "minStandardDaysToShip": 4,
+      "maxStandardDaysToShip": 99,
+      "directCartType": "1",
+      "priceCheckLessFlag": "0",
+      "recommendFlag": "0",
+      "iconTypeList": [],
+      "volumeDiscountFlag": "0",
+      "cValueFlag": "0",
+      "pictList": [],
+      "cadTypeList": [
+        {
+          "cadType": "1",
+          "cadTypeDisp": "2D"
+        },
+        {
+          "cadType": "2",
+          "cadTypeDisp": "3D"
+        }
+      ],
+      "misumiFlag": "1",
+      "packageSpecFlag": "0",
+      "normalizedKeyword": "SFJ6-100",
+      "searchedKeyword": "SFJ6-100",
+      "partNumber": "KQ2L01-34AP",
+      "innerCode": "MDM00000529280",
+      "completeType": "4",
+      "stockItemFlag": "0",
+      "unitCodeList": [],
+      "promptDeliveryFlag": "0",
+      "specialShipmentFlag": "0"
+    }
+  ],
+  "currencyCode": "TWD",
+  "normalizeFlag": "0",
+  "convertFlag": "0"
+}

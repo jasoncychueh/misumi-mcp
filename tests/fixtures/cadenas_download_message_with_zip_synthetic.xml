@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ORDER>
+  <ORDERNO>900000001</ORDERNO>
+  <ORDERTYPE>DOWNLOAD</ORDERTYPE>
+  <SECTION>
+    <MESSAGE>Invalid format X selected!</MESSAGE>
+    <ZIPFILE>PARTserver900000001.zip</ZIPFILE>
+  </SECTION>
+</ORDER>

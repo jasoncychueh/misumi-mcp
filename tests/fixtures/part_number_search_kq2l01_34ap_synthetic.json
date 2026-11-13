@@ -1,0 +1,191 @@
+{
+  "totalCount": "1",
+  "completeFlag": "1",
+  "unitProductFlag": "0",
+  "specList": [],
+  "regulationList": [],
+  "partNumberList": [
+    {
+      "unfitFlag": "0",
+      "fixedType": "4",
+      "innerCode": "MDM00000975134",
+      "zinnerCode": "30228170001",
+      "innerName": "synthetic part",
+      "innerNameEnglish": "synthetic part",
+      "partNumber": "KQ2L01-34AP",
+      "fixedInfo": "innerCode:SYNTHETIC|1",
+      "internalPartNumber": "KQ2L01-34AP",
+      "productCode": "KQ2L01-34AP",
+      "typeCode": "KQ2L01",
+      "simpleFlag": "1",
+      "volumeDiscountFlag": "0",
+      "minStandardDaysToShip": 5,
+      "maxStandardDaysToShip": 99,
+      "rohsFlag": "2",
+      "discontinuedProductFlag": "0",
+      "partNumberCautionList": [],
+      "partNumberNoticeList": [],
+      "relatedLinkList": [],
+      "iconTypeList": [],
+      "cadTypeList": [
+        {
+          "cadType": "1",
+          "cadTypeDisp": "2D"
+        },
+        {
+          "cadType": "2",
+          "cadTypeDisp": "3D"
+        }
+      ],
+      "specValueList": [
+        {
+          "specValue": "a",
+          "specValueDisp": "單桿",
+          "specValueImageUrl": "//tw.misumi-ec.com/linked/illustration/mech/M190101_C1_S_a.png",
+          "specCode": "00000033056",
+          "childSpecValueList": [],
+          "specValueAttributeList": [],
+          "sourceType": "1",
+          "sourceTypeDisp": "dataSheet"
+        },
+        {
+          "specValue": "c",
+          "specValueDisp": "附導桿",
+          "specValueImageUrl": "//tw.misumi-ec.com/linked/illustration/mech/M190101_C3_S_c.png",
+          "specCode": "00000033058",
+          "childSpecValueList": [],
+          "specValueAttributeList": [],
+          "sourceType": "1",
+          "sourceTypeDisp": "dataSheet"
+        },
+        {
+          "specValue": "mig00000000022870",
+          "specValueDisp": "12",
+          "specCode": "00000033065",
+          "childSpecValueList": [],
+          "specValueAttributeList": [],
+          "sourceType": "1",
+          "sourceTypeDisp": "dataSheet"
+        },
+        {
+          "specValue": "mig00000000018434",
+          "specValueDisp": "10",
+          "specCode": "00000033066",
+          "childSpecValueList": [],
+          "specValueAttributeList": [],
+          "sourceType": "1",
+          "sourceTypeDisp": "dataSheet"
+        },
+        {
+          "specValue": "a",
+          "specValueDisp": "標準",
+          "specCode": "00000033061",
+          "childSpecValueList": [],
+          "specValueAttributeList": [],
+          "sourceType": "1",
+          "sourceTypeDisp": "dataSheet"
+        },
+        {
+          "specValue": "a",
+          "specValueDisp": "標準",
+          "specCode": "00000033059",
+          "childSpecValueList": [],
+          "specValueAttributeList": [],
+          "sourceType": "1",
+          "sourceTypeDisp": "dataSheet"
+        },
+        {
+          "specValue": "mig00000000017042",
+          "specValueDisp": "5～60",
+          "specCode": "00000288246",
+          "childSpecValueList": [],
+          "specValueAttributeList": [],
+          "sourceType": "1",
+          "sourceTypeDisp": "dataSheet"
+        },
+        {
+          "specValue": "a",
+          "specValueDisp": "無",
+          "specCode": "00000033062",
+          "childSpecValueList": [],
+          "specValueAttributeList": [],
+          "sourceType": "1",
+          "sourceTypeDisp": "dataSheet"
+        },
+        {
+          "specValue": "a",
+          "specValueDisp": "無",
+          "specCode": "00000033063",
+          "childSpecValueList": [],
+          "specValueAttributeList": [],
+          "sourceType": "1",
+          "sourceTypeDisp": "dataSheet"
+        },
+        {
+          "specValue": "mig00000000017495",
+          "specValueDisp": "0.1～1",
+          "specCode": "00000285920",
+          "childSpecValueList": [],
+          "specValueAttributeList": [],
+          "sourceType": "1",
+          "sourceTypeDisp": "dataSheet"
+        },
+        {
+          "specValue": "mig00000000014043",
+          "specValueDisp": "線性襯套軸承",
+          "specCode": "jp000031919",
+          "childSpecValueList": [],
+          "specValueAttributeList": [],
+          "sourceType": "1",
+          "sourceTypeDisp": "dataSheet"
+        }
+      ],
+      "stockItemFlag": "0",
+      "promptDeliveryFlag": "0",
+      "specialShipmentFlag": "0",
+      "salesOrderStopFlag": "0"
+    }
+  ],
+  "cadIdList": [
+    "D1"
+  ],
+  "maxGuideCount": 3,
+  "guideCount": 3,
+  "unitCodeList": [],
+  "partNumberSpecList": [],
+  "groupSpecList": [],
+  "alterationSpecList": [],
+  "cadTypeList": [
+    {
+      "cadType": "1",
+      "cadTypeDisp": "2D",
+      "hiddenFlag": "0",
+      "selectedFlag": "0"
+    },
+    {
+      "cadType": "2",
+      "cadTypeDisp": "3D",
+      "hiddenFlag": "0",
+      "selectedFlag": "0"
+    }
+  ],
+  "daysToShipList": [
+    {
+      "daysToShip": 0,
+      "hiddenFlag": "1",
+      "selectedFlag": "0"
+    },
+    {
+      "daysToShip": 5,
+      "hiddenFlag": "0",
+      "selectedFlag": "0"
+    },
+    {
+      "daysToShip": 23,
+      "hiddenFlag": "1",
+      "selectedFlag": "0"
+    }
+  ],
+  "stockItem": {},
+  "currencyCode": "TWD"
+}

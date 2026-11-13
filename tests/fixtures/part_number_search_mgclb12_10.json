@@ -1,0 +1,356 @@
+{
+    "totalCount": 1,
+    "completeFlag": "1",
+    "unitProductFlag": "0",
+    "specList": [
+        {
+            "specCode": "00000033056",
+            "specCodeDisp": "C1",
+            "specName": "連接桿運作方式",
+            "specType": "1",
+            "standardSpecFlag": "1",
+            "similarSearchType": "2"
+        },
+        {
+            "specCode": "00000033058",
+            "specCodeDisp": "C3",
+            "specName": "本體形狀",
+            "specType": "1",
+            "standardSpecFlag": "1",
+            "similarSearchType": "2"
+        },
+        {
+            "specCode": "00000033065",
+            "specCodeDisp": "C13",
+            "specName": "氣壓缸內徑 D",
+            "specUnit": "φ",
+            "specType": "1",
+            "standardSpecFlag": "0",
+            "similarSearchType": "2"
+        },
+        {
+            "specCode": "00000033066",
+            "specCodeDisp": "C14",
+            "specName": "行程 (St)",
+            "specUnit": "mm",
+            "specType": "1",
+            "standardSpecFlag": "0",
+            "similarSearchType": "2"
+        },
+        {
+            "specCode": "00000033061",
+            "specCodeDisp": "C6",
+            "specName": "附加功能",
+            "specType": "1",
+            "standardSpecFlag": "1",
+            "similarSearchType": "2"
+        },
+        {
+            "specCode": "00000033059",
+            "specCodeDisp": "C4",
+            "specName": "環境・用途",
+            "specType": "1",
+            "standardSpecFlag": "1",
+            "similarSearchType": "2"
+        },
+        {
+            "specCode": "00000288246",
+            "specCodeDisp": "C5",
+            "specName": "使用溫度範圍",
+            "specUnit": "℃",
+            "specType": "3",
+            "standardSpecFlag": "1",
+            "similarSearchType": "2"
+        },
+        {
+            "specCode": "00000033062",
+            "specCodeDisp": "C7",
+            "specName": "端點鎖定",
+            "specType": "2",
+            "standardSpecFlag": "1",
+            "similarSearchType": "2"
+        },
+        {
+            "specCode": "00000033063",
+            "specCodeDisp": "C8",
+            "specName": "閥型",
+            "specType": "2",
+            "standardSpecFlag": "1",
+            "similarSearchType": "2"
+        },
+        {
+            "specCode": "00000285920",
+            "specCodeDisp": "C9",
+            "specName": "使用壓力",
+            "specUnit": "MPa",
+            "specType": "3",
+            "standardSpecFlag": "1",
+            "similarSearchType": "2"
+        },
+        {
+            "specCode": "jp000031919",
+            "specCodeDisp": "D2",
+            "specName": "軸承種類",
+            "specType": "2",
+            "standardSpecFlag": "0",
+            "similarSearchType": "3"
+        }
+    ],
+    "regulationList": [],
+    "partNumberList": [
+        {
+            "unfitFlag": "0",
+            "fixedType": "4",
+            "innerCode": "MDM00000975134",
+            "zinnerCode": "30228170001",
+            "innerName": "導桿氣壓缸",
+            "innerNameEnglish": "AIR CYLINDERS WITH TWIN GUIDES",
+            "partNumber": "MGCLB12-10",
+            "fixedInfo": "innerCode:MDM00000975134|22",
+            "internalPartNumber": "MGCLB12-10",
+            "productCode": "MGCLB12-10",
+            "typeCode": "MGCLB",
+            "simpleFlag": "1",
+            "volumeDiscountFlag": "0",
+            "minStandardDaysToShip": 5,
+            "maxStandardDaysToShip": 99,
+            "rohsFlag": "2",
+            "discontinuedProductFlag": "0",
+            "partNumberCautionList": [],
+            "partNumberNoticeList": [],
+            "relatedLinkList": [],
+            "iconTypeList": [],
+            "cadTypeList": [
+                {
+                    "cadType": "1",
+                    "cadTypeDisp": "2D"
+                },
+                {
+                    "cadType": "2",
+                    "cadTypeDisp": "3D"
+                }
+            ],
+            "specValueList": [
+                {
+                    "specValue": "a",
+                    "specValueDisp": "單桿",
+                    "specValueImageUrl": "//tw.misumi-ec.com/linked/illustration/mech/M190101_C1_S_a.png",
+                    "specCode": "00000033056",
+                    "childSpecValueList": [],
+                    "specValueAttributeList": [],
+                    "sourceType": "1",
+                    "sourceTypeDisp": "dataSheet"
+                },
+                {
+                    "specValue": "c",
+                    "specValueDisp": "附導桿",
+                    "specValueImageUrl": "//tw.misumi-ec.com/linked/illustration/mech/M190101_C3_S_c.png",
+                    "specCode": "00000033058",
+                    "childSpecValueList": [],
+                    "specValueAttributeList": [],
+                    "sourceType": "1",
+                    "sourceTypeDisp": "dataSheet"
+                },
+                {
+                    "specValue": "mig00000000022870",
+                    "specValueDisp": "12",
+                    "specCode": "00000033065",
+                    "childSpecValueList": [],
+                    "specValueAttributeList": [],
+                    "sourceType": "1",
+                    "sourceTypeDisp": "dataSheet"
+                },
+                {
+                    "specValue": "mig00000000018434",
+                    "specValueDisp": "10",
+                    "specCode": "00000033066",
+                    "childSpecValueList": [],
+                    "specValueAttributeList": [],
+                    "sourceType": "1",
+                    "sourceTypeDisp": "dataSheet"
+                },
+                {
+                    "specValue": "a",
+                    "specValueDisp": "標準",
+                    "specCode": "00000033061",
+                    "childSpecValueList": [],
+                    "specValueAttributeList": [],
+                    "sourceType": "1",
+                    "sourceTypeDisp": "dataSheet"
+                },
+                {
+                    "specValue": "a",
+                    "specValueDisp": "標準",
+                    "specCode": "00000033059",
+                    "childSpecValueList": [],
+                    "specValueAttributeList": [],
+                    "sourceType": "1",
+                    "sourceTypeDisp": "dataSheet"
+                },
+                {
+                    "specValue": "mig00000000017042",
+                    "specValueDisp": "5～60",
+                    "specCode": "00000288246",
+                    "childSpecValueList": [],
+                    "specValueAttributeList": [],
+                    "sourceType": "1",
+                    "sourceTypeDisp": "dataSheet"
+                },
+                {
+                    "specValue": "a",
+                    "specValueDisp": "無",
+                    "specCode": "00000033062",
+                    "childSpecValueList": [],
+                    "specValueAttributeList": [],
+                    "sourceType": "1",
+                    "sourceTypeDisp": "dataSheet"
+                },
+                {
+                    "specValue": "a",
+                    "specValueDisp": "無",
+                    "specCode": "00000033063",
+                    "childSpecValueList": [],
+                    "specValueAttributeList": [],
+                    "sourceType": "1",
+                    "sourceTypeDisp": "dataSheet"
+                },
+                {
+                    "specValue": "mig00000000017495",
+                    "specValueDisp": "0.1～1",
+                    "specCode": "00000285920",
+                    "childSpecValueList": [],
+                    "specValueAttributeList": [],
+                    "sourceType": "1",
+                    "sourceTypeDisp": "dataSheet"
+                },
+                {
+                    "specValue": "mig00000000014043",
+                    "specValueDisp": "線性襯套軸承",
+                    "specCode": "jp000031919",
+                    "childSpecValueList": [],
+                    "specValueAttributeList": [],
+                    "sourceType": "1",
+                    "sourceTypeDisp": "dataSheet"
+                }
+            ],
+            "stockItemFlag": "0",
+            "promptDeliveryFlag": "0",
+            "specialShipmentFlag": "0",
+            "salesOrderStopFlag": "0"
+        }
+    ],
+    "cadIdList": [
+        "D1"
+    ],
+    "maxGuideCount": 3,
+    "guideCount": 3,
+    "unitCodeList": [],
+    "partNumberSpecList": [
+        {
+            "specCode": "typeCode",
+            "specName": "類型",
+            "specViewType": "3",
+            "specValueList": [
+                {
+                    "specValue": "MGCLB",
+                    "specValueDisp": "MGCLB",
+                    "hiddenFlag": "0",
+                    "selectedFlag": "0",
+                    "childSpecValueList": [],
+                    "specValueAttributeList": []
+                }
+            ]
+        },
+        {
+            "specCode": "00000033065",
+            "specName": "氣壓缸內徑 D",
+            "specUnit": "φ",
+            "specViewType": "9",
+            "openCloseType": "3",
+            "supplementType": "2",
+            "specImageUrl": "//tw.misumi-ec.com/linked/illustration/mech/M190101_C13_F.png",
+            "specValueList": [
+                {
+                    "specValue": "mig00000000022870",
+                    "specValueDisp": "12",
+                    "hiddenFlag": "0",
+                    "selectedFlag": "1",
+                    "childSpecValueList": [],
+                    "specValueAttributeList": []
+                }
+            ]
+        },
+        {
+            "specCode": "00000033066",
+            "specName": "行程 (St)",
+            "specUnit": "mm",
+            "specViewType": "9",
+            "openCloseType": "3",
+            "supplementType": "2",
+            "specImageUrl": "//tw.misumi-ec.com/linked/illustration/mech/M190101_C14_F.png",
+            "detailHtml": "",
+            "specValueList": [
+                {
+                    "specValue": "mig00000000018434",
+                    "specValueDisp": "10",
+                    "hiddenFlag": "0",
+                    "selectedFlag": "1",
+                    "childSpecValueList": [],
+                    "specValueAttributeList": []
+                }
+            ]
+        },
+        {
+            "specCode": "jp000031919",
+            "specName": "軸承種類",
+            "specViewType": "3",
+            "openCloseType": "3",
+            "supplementType": "1",
+            "specValueList": [
+                {
+                    "specValue": "mig00000000014043",
+                    "specValueDisp": "線性襯套軸承",
+                    "hiddenFlag": "0",
+                    "selectedFlag": "1",
+                    "childSpecValueList": [],
+                    "specValueAttributeList": []
+                }
+            ]
+        }
+    ],
+    "groupSpecList": [],
+    "alterationSpecList": [],
+    "cadTypeList": [
+        {
+            "cadType": "1",
+            "cadTypeDisp": "2D",
+            "hiddenFlag": "0",
+            "selectedFlag": "0"
+        },
+        {
+            "cadType": "2",
+            "cadTypeDisp": "3D",
+            "hiddenFlag": "0",
+            "selectedFlag": "0"
+        }
+    ],
+    "daysToShipList": [
+        {
+            "daysToShip": 0,
+            "hiddenFlag": "1",
+            "selectedFlag": "0"
+        },
+        {
+            "daysToShip": 5,
+            "hiddenFlag": "0",
+            "selectedFlag": "0"
+        },
+        {
+            "daysToShip": 23,
+            "hiddenFlag": "1",
+            "selectedFlag": "0"
+        }
+    ],
+    "stockItem": {},
+    "currencyCode": "TWD"
+}

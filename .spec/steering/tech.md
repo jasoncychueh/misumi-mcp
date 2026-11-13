@@ -48,6 +48,7 @@
 - **CAD 條款同意**：同意了哪些條款、日期與同意者的 `userCode` 存成資料目錄下的檔案。
 - **Caching**：只有 CADENAS 規則的靜態檔（`find_type_service.js`、lookup、規則檔）放在行程記憶體中，依回應的 `Cache-Control: max-age` 過期；不寫入磁碟。其他回應都不快取。
 - **Data formats**：JSON。
+- **Log 等級**：log 寫到 stderr，等級預設 INFO，可用環境變數 `MISUMI_MCP_LOG_LEVEL`（DEBUG／INFO／WARNING／ERROR／CRITICAL）調整。
 
 ### External Integrations
 - **APIs**：MISUMI 台灣的型錄 API、價格微服務、登入與 token 續期 API、CAD 下載路由（主機與路徑見 `docs/misumi-site-facts.md`）。

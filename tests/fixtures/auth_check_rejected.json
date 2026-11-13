@@ -1,0 +1,10 @@
+{
+  "errorList": [
+    {
+      "errorCode": "API000100",
+      "errorMessage": "須符合sessionId",
+      "errorParameterList": ["sessionId"],
+      "fieldList": ["sessionId"]
+    }
+  ]
+}

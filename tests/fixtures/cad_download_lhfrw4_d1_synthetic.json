@@ -1,0 +1,43 @@
+{
+  "fixed2DCadList": [
+    {
+      "fileName": "FIXTURE-2D.dxf",
+      "url": "https://example.invalid/fixture/FIXTURE-2D.dxf"
+    }
+  ],
+  "fixed3DCadList": [],
+  "cadSiteType": "7",
+  "dynamic3DCadList": [
+    {
+      "parameterMap": {
+        "cadGenerationTime": "5"
+      }
+    }
+  ],
+  "fileTypeList": [
+    {
+      "type": "3D",
+      "formatList": [
+        {
+          "label": "SolidWorks®",
+          "versionList": [
+            {
+              "label": "SOLIDWORKS >= 2016",
+              "format": "SW"
+            }
+          ]
+        },
+        {
+          "label": "STEP",
+          "versionList": [
+            {
+              "label": "AP214",
+              "format": "STEP_AP214"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "otherFileTypeList": []
+}

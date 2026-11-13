@@ -1,0 +1,173 @@
+{
+  "totalCount": 0,
+  "specList": [],
+  "seriesList": [],
+  "brandViewTopFlag": "0",
+  "specSearchDispType": "1",
+  "specSortFlag": "0",
+  "sortList": [],
+  "seriesSpecList": [],
+  "groupSpecList": [],
+  "categoryList": [
+    {
+      "categoryCode": "M0107080000",
+      "categoryName": "無給油襯套",
+      "seriesCount": 104,
+      "hiddenFlag": "0",
+      "selectedFlag": "0"
+    },
+    {
+      "categoryCode": "M0107090000",
+      "categoryName": "無給油墊片",
+      "seriesCount": 14,
+      "hiddenFlag": "0",
+      "selectedFlag": "0"
+    },
+    {
+      "categoryCode": "M0107070000",
+      "categoryName": "無給油素材(圓棒･管)",
+      "seriesCount": 4,
+      "hiddenFlag": "0",
+      "selectedFlag": "0"
+    }
+  ],
+  "brandList": [
+    {
+      "brandCode": "MSM1",
+      "brandUrlCode": "misumi",
+      "brandName": "MISUMI",
+      "seriesCount": 54,
+      "hiddenFlag": "0",
+      "selectedFlag": "0"
+    },
+    {
+      "brandCode": "OIL1",
+      "brandUrlCode": "oiles",
+      "brandName": "OILES",
+      "seriesCount": 34,
+      "hiddenFlag": "0",
+      "selectedFlag": "0"
+    },
+    {
+      "brandCode": "DDM1",
+      "brandUrlCode": "daido_metal",
+      "brandName": "DAIDO METAL(大同金屬)",
+      "seriesCount": 15,
+      "hiddenFlag": "0",
+      "selectedFlag": "0"
+    },
+    {
+      "brandCode": "IGU1",
+      "brandUrlCode": "igus",
+      "brandName": "IGUS (易格斯)",
+      "seriesCount": 15,
+      "hiddenFlag": "0",
+      "selectedFlag": "0"
+    },
+    {
+      "brandCode": "NTN1",
+      "brandUrlCode": "ntn",
+      "brandName": "NTN",
+      "seriesCount": 3,
+      "hiddenFlag": "0",
+      "selectedFlag": "0"
+    },
+    {
+      "brandCode": "ADW1",
+      "brandUrlCode": "doceram",
+      "brandName": "DOCERAM",
+      "seriesCount": 1,
+      "hiddenFlag": "0",
+      "selectedFlag": "0"
+    }
+  ],
+  "cValue": {
+    "cValueFlag": "1",
+    "seriesCount": 15,
+    "hiddenFlag": "0"
+  },
+  "cadTypeList": [
+    {
+      "cadType": "1",
+      "cadTypeDisp": "2D",
+      "hiddenFlag": "0",
+      "selectedFlag": "0"
+    },
+    {
+      "cadType": "2",
+      "cadTypeDisp": "3D",
+      "hiddenFlag": "0",
+      "selectedFlag": "0"
+    }
+  ],
+  "daysToShipList": [
+    {
+      "daysToShip": 0,
+      "hiddenFlag": "0",
+      "selectedFlag": "0"
+    },
+    {
+      "daysToShip": 3,
+      "hiddenFlag": "0",
+      "selectedFlag": "0"
+    },
+    {
+      "daysToShip": 4,
+      "hiddenFlag": "0",
+      "selectedFlag": "0"
+    },
+    {
+      "daysToShip": 5,
+      "hiddenFlag": "0",
+      "selectedFlag": "0"
+    },
+    {
+      "daysToShip": 6,
+      "hiddenFlag": "0",
+      "selectedFlag": "0"
+    },
+    {
+      "daysToShip": 7,
+      "hiddenFlag": "0",
+      "selectedFlag": "0"
+    },
+    {
+      "daysToShip": 8,
+      "hiddenFlag": "0",
+      "selectedFlag": "0"
+    },
+    {
+      "daysToShip": 9,
+      "hiddenFlag": "0",
+      "selectedFlag": "0"
+    },
+    {
+      "daysToShip": 10,
+      "hiddenFlag": "0",
+      "selectedFlag": "0"
+    },
+    {
+      "daysToShip": 11,
+      "hiddenFlag": "0",
+      "selectedFlag": "0"
+    }
+  ],
+  "stockItem": {
+    "stockItemFlag": "1",
+    "seriesCount": 34,
+    "hiddenFlag": "0",
+    "selectedFlag": "0"
+  },
+  "brandModeFlag": "0",
+  "currencyCode": "TWD",
+  "basicShapeTemplateInfo": {
+    "specCodeList": []
+  },
+  "shaftPatternTemplateInfo": {
+    "specCodeList": [],
+    "specGroupList": []
+  },
+  "searchKeywordType": "1",
+  "rawToFront": {},
+  "seriesLabelList": []
+}

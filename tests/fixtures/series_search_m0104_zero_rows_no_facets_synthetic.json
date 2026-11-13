@@ -1,0 +1,29 @@
+{
+  "totalCount": 0,
+  "specList": [],
+  "seriesList": [],
+  "brandViewTopFlag": "1",
+  "specSearchDispType": "1",
+  "specSortFlag": "0",
+  "sortList": [],
+  "seriesSpecList": [],
+  "groupSpecList": [],
+  "categoryList": [],
+  "brandList": [],
+  "cValue": {},
+  "cadTypeList": [],
+  "daysToShipList": [],
+  "stockItem": {},
+  "brandModeFlag": "0",
+  "currencyCode": "TWD",
+  "basicShapeTemplateInfo": {
+    "specCodeList": []
+  },
+  "shaftPatternTemplateInfo": {
+    "specCodeList": [],
+    "specGroupList": []
+  },
+  "searchKeywordType": "1",
+  "rawToFront": {},
+  "seriesLabelList": []
+}

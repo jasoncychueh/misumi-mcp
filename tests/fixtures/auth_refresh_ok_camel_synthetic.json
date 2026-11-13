@@ -1,0 +1,5 @@
+{
+  "accessTokenKey": "FIXTURE-SESSION-REFRESH-CAMEL",
+  "refreshTokenHash": "FIXTURE-REFRESH-HASH-CAMEL",
+  "expiresIn": 3600
+}

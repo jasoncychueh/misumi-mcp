@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ORDER>
+  <ORDERNO>900000002</ORDERNO>
+  <ORDERTYPE>DOWNLOAD</ORDERTYPE>
+  <SECTION>
+    <MESSAGE>Synthetic message: the requested format is not available.</MESSAGE>
+  </SECTION>
+</ORDER>

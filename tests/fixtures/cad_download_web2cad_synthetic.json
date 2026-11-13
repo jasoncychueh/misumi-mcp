@@ -1,0 +1,16 @@
+{
+  "fixed2DCadList": [],
+  "fixed3DCadList": [],
+  "cadSiteType": "2",
+  "dynamic3DCadList": [
+    {
+      "parameterMap": {
+        "cadGenerationTime": "5",
+        "firmId": "smc_jp",
+        "web2cadUrl": "https://webassistants.partcommunity.com/23d-libs/smc_jp_assistant/index.html?info=FIXTURE-PART&language=english&vonaid=FIXUSRA&LogID=FIXTURE-LOG-ID&firmId=smc_jp"
+      }
+    }
+  ],
+  "fileTypeList": [],
+  "otherFileTypeList": []
+}

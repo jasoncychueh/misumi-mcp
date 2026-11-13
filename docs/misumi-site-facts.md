@@ -8,6 +8,7 @@
 - 「curl 重播」：用 curl 對同一個 URL 重送，結果沒有 REA Evidence ID（REA 的 request action 只能打 start origin，打不到 api.tw 網域）。
 - 「觀察到（CDP 錄製，2026-11-12）」：登入後以 CDP 腳本錄下的請求／回應（不是 REA Evidence，沒有 Evidence ID），或在同一天以 curl 重播。內容已去識別化：使用者代碼、客戶代碼、公司與人名、token 都以 `<userCode>`、`<customerCode>` 等代號表示。見 §5.6。
 - 「觀察到（匿名 HTTP，2026-11-12）」：不登入、不用瀏覽器，以 curl／python／node 直接送出的請求與回應（§5.6.6、§5.6.7）。請求間隔 >= 1 秒。
+- 「觀察到（live 診斷，2026-11-13）」：以 misumi-mcp 已保存的登入（真人登入後的資料目錄）送出的 `cad/download` 與下載流程，回應原文經去識別化後保存在本機（使用者代碼、`vonaid`、`apiKey`、`id` 等身分值換成 `REDACTED`），只在本文件節錄形狀。
 - 「推論」：只由 JS 靜態讀碼得出，未實測。
 - 「未知」：沒有證據。
 - JS 靜態分析是用 curl 把 chunk 抓到本機（`misumi/js/`）後 grep／格式化閱讀。沒有使用 `analyze_web_bundle`／`export_web_scripts`（scenario 沒保留 script 回應本體）。
@@ -241,6 +242,15 @@ curl -s -G "https://api.tw.misumi-ec.com/api/v1/series/search" \
 
      三者都沒有 `errorList`；FC 都是 `selectedFlag:"1"`、`specValue:"10"`、範圍 2–30/1。其他 16 個加工選項在三者中都沒有值，`partNumberSpecList` 的 7 個欄位也都沒有 `selectedFlag:"1"`（`partNumber=` 路徑不標記，見 §3.3.1）；沒有任何欄位標示「必填」。A500 與 A20 的形狀相同，只差 `completeFlag` 與 A 顯示的範圍。被拒的依賴值所顯示的範圍（2–898）是不受 FC 限制的範圍，所以拿縮小回應的範圍檢查攔不到；拿掉該值、保留其他輸入的回應（第一列）才顯示真正的範圍 2–90。
    - 低於 min（`00000327985=1`，min 2）：被靜默忽略，型號維持 `SFJ6-100`、`completeFlag:"1"`、無 `specValue`。注意這和第 1 點（`partNumberSpecList` 內的數值欄越界 -> `totalCount:0`）行為不同，客戶端同樣要自行檢查範圍並比對回應型號是否真的含輸入。
+   - 清單型加工選項（`specValueList` 有值、`numericSpec.specValueRangeList` 為空，例如 `00000328000` 變更L尺寸公差，唯一的值 `mig00000009001444`／LKC）（匿名 HTTP，2026-11-12，帶 `partNumber=SFJ6-100`）：
+     | 附加 | 型號 | `completeFlag` | LKC 值的 `selectedFlag` | 選項本身的 `selectedFlag` |
+     |---|---|---|---|---|
+     | `00000328000=mig00000009001444` | `SFJ6-100-LKC` | `"1"` | `"1"` | `"1"` |
+     | `00000328000=mig00000000000000`（不存在的代碼） | `SFJ6-100` | `"1"` | `"0"` | `"0"` |
+     | `00000328000=LKC`（顯示文字） | `SFJ6-100` | `"1"` | `"0"` | `"0"` |
+     | 第一列再加 `00000327985=10` | `SFJ6-100-LKC-FC10` | `"0"` | `"1"` | `"1"` |
+
+     不接受的值被靜默忽略（沒有 `errorList`、型號不變），套用時值與選項都標 `selectedFlag:"1"` 且型號加上選項字尾。這次沒有觀察到 `hiddenFlag:"1"` 的清單型加工值。
 
 ### 3.3.3 `completeFlag` 何時為 `"1"`（觀察到（匿名 HTTP，2026-11-12）；定義為推論）
 
@@ -272,7 +282,8 @@ curl -s -X POST "https://api-tw.misumi-ec.com/price-delivery-calculation/v1/sale
  "errorMessageList":[]}]}
 ```
 - 多筆／多數量：`detailList` 可放多筆。實測同一型號 `qty=10` → 單價 504；`qty=100` → 單價 413（數量折扣），但同時回 `errorMessageList`：`0552 調整庫存數`、`0523 超過可訂購數量`，且 `leadTime` 為空。所以數量折扣階梯要用多個 qty 探測；沒有單獨的「階梯價」API 被觀察到。
-- 無效型號：回 `errorMessageList: [{"code":"2737","message":"無此型號規格。"}]`，整體仍 HTTP 200。
+- 無效型號：回 `errorMessageList: [{"code":"2737","message":"無此型號規格。"}]`，整體仍 HTTP 200（curl 重播，未記錄在頂層還是那一筆）。
+- 無效型號（觀察到（匿名 HTTP，2026-11-12），`SFJ6-99999X`、`brandCode: MSM1`、`qty 1`）：那一筆的 `errorMessageList` 是代碼 `CE7067`、訊息「無此型號規格。」、origin `ps`；頂層 `errorMessageList` 為空；沒有 `2737`。所以「無此型號」至少有 `2737` 與 `CE7067` 兩個代碼。
 - `SFJ6-100`（`qty=1`）：單價 73（含稅 77）、`actualShippingDays` 4、`orderableQty` 500。
 - 回應的 `Set-Cookie` 含 Akamai `_abck`、`bm_sz`（見 §7），但沒有擋下請求。
 - 匿名價格是**定價（標準價）**，不是客戶價：登入後同一個 API 對同一型號回客戶價與折扣（觀察到（CDP 錄製，2026-11-12），見 §5.6.3）。前端不對匿名者顯示它，使用上要注意這是「網站未對匿名公開」的資料（條款見 §8）。
@@ -280,6 +291,12 @@ curl -s -X POST "https://api-tw.misumi-ec.com/price-delivery-calculation/v1/sale
 標準出貨天數（不需價格 API）：`series/search`／`partNumber/search`／`type/search` 回應的 `minStandardDaysToShip`／`maxStandardDaysToShip`／`stockItemFlag`。
 
 其他價格相關微服務路徑（靜態讀碼，推論，未呼叫）：`/price-delivery-calculation/v1/partial-delivery/check`、`/lead-time-product-inquiry/v1/lead-time-product-inquiry/count|request`、`/master-management/v1/calendar/search`、`/customer/v1/customerinfo/get`、`/billing/v1/customerbillto/get`。
+
+**`brandCode` 是否必要（觀察到（匿名 HTTP，2026-11-12））：** 同一天以匿名 HTTP 送出兩個價格請求，比較數量 1 那一筆（只探測 `SFJ6-100` 一個型號）。
+- 請求 A：`SFJ6-100` 帶 `brandCode: MSM1`，數量 1、10、1000 三筆（錄為 `price_check_sfj6_100_list.json`）。
+- 請求 B：`SFJ6-100` **不帶** `brandCode`，數量 1 一筆（錄為 `price_check_sfj6_100_no_brand.json`）。
+- 結果：請求 B 的數量 1 那一筆與請求 A 的數量 1 那一筆逐欄相同（`salesPrice` 單價 73、含稅單價 77、小計 73、折扣前單價 73；`leadTime.actualShippingDays` 4；`trade.orderableQty` 500；`errorMessageList` 皆為空）。兩次回應的 `product.brandCode` 都是 `MSM1`，頂層除時間戳外相同。
+- 結論：對這個型號，不帶 `brandCode` 時 MISUMI 由型號推得品牌，價格與帶 `brandCode` 時相同。只觀察了一個型號、一次比較；其他型號與其他品牌是否相同未確認。網站的價格請求一律帶 `brandCode`；本專案的探測結果不改變「呼叫端沒給品牌時先以型錄取得 `brandCode`」的行為。
 
 ## 5. CAD 下載流程（重點）
 
@@ -356,7 +373,7 @@ curl -s -X POST "https://tw.misumi-ec.com/vona2/pc/system/api/cadFormatList/" \
 - 登入：`POST https://api.tw.misumi-ec.com/api/v1/auth/login`，body `{loginId, password}`（欄位最大長度 128）。回應含 `sessionId`、`userCode`、`refreshTokenHash`、`createCookieUrlList`（跨網域 SSO cookie 設定用）。錯誤碼 `API000100`、`API001100` 為帳密錯誤。
 - 前端把 `sessionId` 存成 cookie `GACCESSTOKENKEY`（domain `.misumi-ec.com`，365 天，但實際效期看下一行）、`refreshTokenHash` 存成 `GREFRESHTOKENHASH`、到期時間存成 `ACCESS_TOKEN_EXPIRATION`。到期時間 = 登入時刻 + **1 小時**（`moment().add(1,'hour')`）。
 - 之後每個請求帶：型錄 API → query `sessionId=<access token>` 加 header `Authorization: Bearer <access token>`、`X-Client-Program: TW_EC`、`X-Language-Code: CHI`；微服務 API → 同樣 header。所以答案是「**Bearer token（同時也放 query 的 sessionId）**，token 存在 cookie 但請求不靠 cookie」。
-- 續期：到期前 300 秒內，`POST https://tw.mauth.misumi-ec.com/api-auth-v2/auth/api/token/refresh`，`Content-Type: application/x-www-form-urlencoded`，body `refreshTokenHash=<hash>`，回 `{refreshTokenHash, accessTokenKey, expiresIn}`；失敗且 HTTP 400 時清掉 cookie 代表登出。refresh token 本身的效期**未知**。
+- 續期：到期前 300 秒內，`POST https://tw.mauth.misumi-ec.com/api-auth-v2/auth/api/token/refresh`，`Content-Type: application/x-www-form-urlencoded`，body `refreshTokenHash=<hash>`；靜態讀碼記為回 `{refreshTokenHash, accessTokenKey, expiresIn}`，**這個鍵名已被實測取代**：實際回應的鍵是 snake_case，效期 `expires_in` 是到期時刻的 Unix 時間戳（秒），不是剩餘秒數（§5.6.1）。失敗且 HTTP 400 時清掉 cookie 代表登出。refresh token 本身的效期**未知**。
 - `POST /api/v1/auth/logout`、`GET /api/v1/auth/check?sessionId=` 為其他認證端點。
 - 沒有觀察到 CSRF token。（E2/E5 的請求 header 名稱列表中沒有 csrf 類欄位；cookie 值依 REA 規則不保留。）
 
@@ -372,6 +389,13 @@ curl -s -X POST "https://tw.misumi-ec.com/vona2/pc/system/api/cadFormatList/" \
   ```
   沒有被 Akamai 擋下（回應是 JSON，不是 403 HTML）。
 - 續期：`POST https://tw.mauth.misumi-ec.com/api-auth-v2/auth/api/token/refresh`，form body `refreshTokenHash=<hash>`。用假 hash 測試回 HTTP 400 `{"error":"invalid_token"}`，可用一般 HTTP 呼叫。refresh token 本身的效期仍未知。
+- 續期成功的回應形狀（觀察到（live，2026-11-13 約 06:49 UTC））：保存的 session 閒置約 1 小時、已在 06:41 到期後，`get_login_status` 觸發續期，回 **HTTP 200**，JSON 本文頂層的鍵是 `access_token`、`access_token_key`、`expires_in`、`refresh_token`、`refresh_token_hash`（只記鍵名稱，值沒有記錄）。也就是續期**成功**，鍵名是 snake_case，不是 §5.5 靜態讀碼的 camelCase。同一天稍早一次「200 而沒有 `accessTokenKey`」的 live 失敗是同一個誤讀：當時的程式只找 camelCase 的鍵。
+- 續期回應各欄的意義（觀察到（live，2026-11-13 約 14:36 UTC，以 misumi-mcp 的續期路徑強制續期三次，三次都成功））：
+  - `access_token_key` 是之後請求用的 session 值：續期後以它呼叫 `auth/check` 被接受。
+  - `refresh_token_hash` 是下一次續期要送的 hash：以前一次續期回傳的這個值再續期，同樣成功。
+  - `expires_in` 是 JSON 整數，意義是**到期時刻的 Unix 時間戳（秒）**，不是剩餘秒數：換算後等於續期當下加約 1 小時，與 §5.6.2 的 cookie `ACCESS_TOKEN_EXPIRATION`（unix 秒數，登入時刻 + 1 小時）一致。
+  - 只記鍵名稱與判斷結果，token、hash 與時間戳的值都沒有記錄。
+- 時間戳換算後的確認（觀察到（live，2026-11-14，以改為時間戳解讀後的 misumi-mcp 強制續期兩次，兩次都成功））：續期回應帶 `Date` 標頭；`expires_in` 以 `Date` 為基準換算的效期約 60 分鐘，兩次都沒有記「改用預設效期」的 WARNING，也沒有其他續期 WARNING。
 
 #### 5.6.2 token 的身分與效期
 
@@ -393,9 +417,16 @@ curl -s -X POST "https://tw.misumi-ec.com/vona2/pc/system/api/cadFormatList/" \
 
 登入時的回應（節錄，去識別化）：
 
-- `customer`：`{customerCode: "<customerCode>", customerName: "<customerName>"}`
+- `customer`：`{customerCode: "<customerCode>", customerName: "<customerName>"}`，在**頂層**，與 `detailList` 同一層（每一筆裡沒有 `customer`）
 - `salesPrice.salesUnitPrice` 479，`salesUnitPriceBeforeDiscount` 504
-- `discount`：`discountRate "95.00"`、`discountAmount 25` 等
+- `discount`：`discountRate "95.00"`、`discountAmount 25` 等，在每一筆的 `salesPrice.discount` 下
+
+位置的確認（觀察到（瀏覽器開發者工具，2026-11-14，登入狀態，型號 `MGCLB12-10`，數量 1））：
+
+- 頂層：`receiveDateTime`、`acceptDateTime`、`ccyCode "TWD"`、`customer {customerCode, customerName}`、`errorMessageList`、`warningMessageList`、`infoMessageList`、`detailList`。
+- `detailList[0].salesPrice`：`salesAmount`、`salesAmountIncludingTax`、`salesUnitPrice`、`salesUnitPriceIncludingTax`、`salesUnitPriceBeforeDiscount`、`salesUnitPriceBeforeDiscountIncludingTax`、`taxRate "5.00"`、`taxAmount`、`specialFreight*`，以及 `discount {discountRate "95.00", discountAmount, discountAmountIncludingTax, couponApplicableFlag, productCustomerDiscountType}`。數值都是字串。該筆本身沒有 `discount`。
+- `detailList[0].infoMessageList` 有 `{code: "NPC02G", message: "This item is available at a special discount for this company"}`，表示這一筆套用了公司的特別折扣；另有 `origin: "sub2"` 的規格訊息。
+- `detailList[0].availableSlideList`：依數量區間的單價，例如 `{minQty 1, maxQty 4, ...}`、`{minQty 5, maxQty 20, ...}`，最後一段只有 `minQty`。
 - `leadTime`：`actualShippingDays 3`、`earliestShippingDays`、`catalogDays`、`vsd`、`crd`
 - `product`：`seriesCode`、`productName`、`stockFlag`、重量等
 
@@ -405,6 +436,17 @@ curl -s -X POST "https://tw.misumi-ec.com/vona2/pc/system/api/cadFormatList/" \
 
 1. `GET api.tw/api/v1/cad/termsOfUse?...&seriesCode=&partNumber=&cadId=` → `{"termsOfUseTypeList":["1","7"]}`。之後 UI 顯示 MISUMI「CAD資料・簡易圖面資料使用規範」對話框，有「同意」「不同意」與「從下次開始不顯示」。
 2. `GET api.tw/api/v1/cad/download?sessionId=&seriesCode=&partNumber=&cadId=` → `{fixed2DCadList:[{fileName,url}], fixed3DCadList:[], cadSiteType, dynamic3DCadList:[{parameterMap}], fileTypeList, otherFileTypeList}`。
+   - **`fileTypeList` 的形狀**（觀察到（live 診斷，2026-11-13），CADENAS `MGCLB12-10`、`cadId` `D1`）：`[{"type": "2D"|"3D", "formatList": [<組>, ...]}]`。每一組是 `{"label": <格式名稱>, "versionList": [{"label": <版本說明>, "format": <送給 CAD 服務的代碼>}, ...]}`；只有一種代碼的格式是 `{"label", "format", "versionList": []}`（組本身帶 `format`）。版本項目是物件，沒有 `version` 欄位。3D 的節錄：
+     | 組 `label` | 選項（`label` → `format`） |
+     |---|---|
+     | `SolidWorks®` | `(Macro) >=2001+` → `SW_MAC`；`(Native) >=2015` → `SOLIDWORKS` |
+     | `STEP` | `AP203` → `STEP-2.03`；`AP214` → `STEP-2.14` |
+     | `IGES` | 組本身 `format: "IGES"`，`versionList` 為空 |
+     | `SAT V7` | 組本身 `format: "SAT-700"` |
+     | `Parasolid` | `Binary V15` → `XB-90`；`Text V15` → `XT-90` |
+     | `Catia®`、`NX®`、`Autodesk Inventor®`、`Solid Edge®`、`Creo Parametric` | 各版本一個代碼（例：`CATV5MAC`、`CATIAV5`、`UG3DNX2312`、`AIS2024`、`SE_3D_2024`、`CREO11`） |
+     
+     2D 有 `DWF`、`DWG`、`DXF` 各版本；`otherFileTypeList` 另有圖片等格式（例 `Animated GIF`）。所以 MISUMI 網站對 CADENAS 的「SolidWorks (Native)」送出的是 `SOLIDWORKS`（§5.6.6 已確認有效），STEP AP214 是 `STEP-2.14`（本專案目前送 `STEP-AP214`，§5.6.6 已確認有效；`STEP-2.14` 沒有對 cgi2pview 單獨驗證）。同一個型號的 `parameterMap` 帶 `prj`（`/metric/34_cylinders/mgclf_asmtab.prj`）、`cadName`、`loggedin: "1"`、`cadenasResolveUrl`、`cadenasCgi2PviewUrl` 等，與 §5.6.6 第 1 點一致。
 3. `cadId` 來自 `partNumber/search`（帶 `partNumber=<完整型號>`）回應最上層的 `cadIdList`（例如 `"D1"`、`"D7"`、`"F1"`）。
 4. 依 `cadSiteType` 分流（§5.6.5–5.6.8）。
 
@@ -420,6 +462,26 @@ curl -s -X POST "https://tw.misumi-ec.com/vona2/pc/system/api/cadFormatList/" \
 - `outPutPath` 是 S3（回應 `Server: AmazonS3`），不需認證即可下載。SW 的 zip 內含 `LHFRW3.SLDPRT`（約 167 KB）。
 - 不帶 cookie 的 curl 也能呼叫 `cadDownload`／`cadSupplyInquiry`：伺服器只看 `userId`；沒有 `userId` 時回 `{"status":"5"}`。
 - 下載後頁面會 `POST api.tw/api/v1/cadLog/add`（下載歷史；body 含 `productId`、`partNumber`、價格、`cadFormat`、`fileName` 等）。
+- **`cadLog/add` 的完整 body（觀察到（瀏覽器開發者工具，2026-11-14，登入狀態，CADENAS `MGCLB12-10`，SolidWorks (Macro)，數量 1；去識別化））**：網站在 **CADENAS** 下載後也會寫這筆紀錄。
+
+  ```json
+  {"prjPath": "/metric/34_cylinders/mgclf_asmtab.prj",
+   "productId": "110300364370", "productType": "",
+   "productPageUrl": "https://tw.misumi-ec.com/vona2/detail/110300364370/?ProductCode=MGCLB12-10",
+   "productImgUrl": "//content.misumi-ec.com/image/upload/v1/p/jp/product/series/110300364370/110300364370_001.jpg",
+   "productName": "附導桿氣壓缸", "partNumber": "MGCLB12-10", "innerCd": "<ginnerCode>",
+   "amount": 1, "unitPrice": <數字>, "catalogPrice": <數字>, "totalPriceWithTaxes": <數字>,
+   "stoke": "", "pack": "", "currencyCode": "TWD", "makerCd": "MSM1", "days": "5天",
+   "makerName": "MISUMI", "campaignEndDate": "",
+   "siteId": "ea307357-5e68-4e20-bd01-8a3139ce03f0",
+   "cadFilename": "PARTserver2<yyyymmddhhmmss…><hex>.zip",
+   "fileName": "MGCLB12-10_SolidWorks_(Macro)_=2001+_20261114.zip",
+   "cadType": "3D", "cadFormat": "SW_MAC", "cadSection": "PT"}
+  ```
+
+  - 欄位來源（推論，依值比對）：`productId` 是系列代碼；`productName` 是系列名稱（不是價格回應的 `productName`「導桿氣壓缸」）；`innerCd` 是價格回應該筆的 `product.ginnerCode`；`unitPrice`／`catalogPrice`／`totalPriceWithTaxes` 是數量 1 的 `salesUnitPrice`／`salesUnitPriceBeforeDiscount`／`salesUnitPriceIncludingTax`，送**數字**；`days` 是 `"<actualShippingDays>天"`；`makerCd`／`makerName` 是品牌；`siteId` 是公開的 `applicationId`（§1）；`cadFormat` 是 `cad/download` 的 `fileTypeList` 選項代碼（§5.6.4）；`prjPath` 是 CADENAS 的專案路徑；`cadFilename` 是 CADENAS 產生的 zip 名稱，`fileName` 是網站給使用者的下載檔名。
+  - `stoke`、`pack`、`productType`、`campaignEndDate` 在這次是空字串；`cadSection "PT"` 的意義未知。
+  - 回應的內容、哪些欄位是必要的、伺服器是否接受較少欄位的 body，都未觀察。RapidDesign 與 SMC 下載後的 body 未觀察。
 
 #### 5.6.6 CADENAS（`cadSiteType` 1）：端到端已驗證（觀察到（匿名 HTTP，2026-11-12））
 
@@ -440,6 +502,7 @@ curl -s -X POST "https://tw.misumi-ec.com/vona2/pc/system/api/cadFormatList/" \
 6. **產生（同步）**：`GET PC/cgi-bin/cgi2pview.exe?cgiaction=download&downloadflags=ZIP&firm=misumi&language=taiwanese&format=<格式代碼>&part=<零件字串>&ok_url=https://tw.misumi-ec.com/vona2/cad-download/cadenas.html?xmlfile=<%download_xml%>` → 約 0.8–1.0 秒回 **302**。不需跟隨，只取 `Location` 的 `xmlfile` 參數：`PC/partserver/preview/<orderNo>/download.xml`。不需輪詢。
 7. **download.xml**：`<ORDER><ORDERNO/><ORDERTYPE>DOWNLOAD</ORDERTYPE><SECTION><ZIPFILE>PARTserver<orderNo>.zip</ZIPFILE><CONTENTS><PART><NB>型號</NB><CADFORMAT/><CADVERSION/><VIEW>3D</VIEW><FILENAME ROOT="1"?>...`。
 8. **zip**：`GET PC/partserver/preview/<orderNo>/<ZIPFILE>` → 200 `application/x-zip`，302 回來後立即可取。
+   - **偶發的 404**（觀察到（live 診斷，2026-11-13））：`MGCLB12-10` 的 SolidWorks 下載有一次在 302 之後以 HTTP 404 失敗（download.xml 或 zip 其中之一，沒有記錄是哪一個），之後重做兩次都成功（download.xml 200 約 0.2 秒、zip 107 KB）。無法重現。推論：302 剛回來時檔案偶爾還沒放上；保守的做法是對這兩個 GET 的 404 做短暫、有限次數的重試。
 
 格式代碼（對 cgi2pview 直接探測；不合法的格式回 `<MESSAGE>Invalid format X selected!</MESSAGE>`，伺服器先轉大寫並去掉 `®`）：
 
@@ -464,9 +527,34 @@ zip 內容：一律含 `readme-and-terms-of-use-3d-cad-models.txt`（CC BY-ND 4.
 - MISUMI UI「SolidWorks® (Macro) >=2001+ / (Native) >=2015」實際送出的 `format` 字串未知（來自登入後 `cad/download` 的 `fileTypeList[].formatList[].versionList`，前端 JS 沒有寫死）。各字尾是否產出不同內容未知（檔案大小相同，位元組每次都有時間戳類差異）。
 - 覆蓋率只驗證 3 個型號；LOOKUP 約 9600 筆，沒有逐一測。其他首字母的 lookup 檔沒抓。
 
+**Phase 7 錄製（2026-11-13，匿名 HTTP，共 11 個 GET，請求間隔至少 1.6 秒；不登入、不送 cookie 與 `Authorization`，回應的 `Set-Cookie` 不保存）**
+
+- 規則靜態檔都是 `200`、`application/javascript`、`Cache-Control: public, max-age=3600`：`find_type/find_type_service.js?2`（1,000,995 bytes）、`lookup/m.js`（354,570）、`lookup/c.js`（359,174）、`rules/metric/34_cylinders/mgclf_asmtab.prj.js`（1,202）、`rules/metric/29_springs/c_vur.prj.js`（490）、`rules/metric/29_springs/c_um.prj.js`（638）。
+- 沒有規則檔的 prj（`rules/metric/33_pipe_fittings/mnpl.prj.js`）回 `404`，`Content-Type: text/html; charset=UTF-8`，`Cache-Control: no-cache, no-store, max-age=0`，本文 `<html><body><h1>404 Not Found</h1></body></html>`。這個 HTML 404 不是挑戰頁；判斷封鎖只看 403／429 與 HTML 挑戰。
+- **lookup 不是 JSON**：`var LOOKUP = {` 之後是 JS 物件字面值，鍵加雙引號、值陣列用單引號（`"MGCLB":['metric/34_cylinders/mgclf_asmtab.prj','mgclf_asmtab.prj']`），CRLF 換行，檔尾有 `"dummy":['','']` 與一行註解。LOOKUP 裡的 prj **沒有開頭的 `/`**；`cad/preview` 的 `parameterMap.prj` 則有（`/metric/34_cylinders/mgclf_asmtab.prj`）。
+- 型別對應的規則檔：`MGCLB` → `metric/34_cylinders/mgclf_asmtab.prj`（MGCLB 與 MGCLF 共用這一個規則檔）；`C-VUF` → `metric/29_springs/c_vur.prj`（規則檔名是 `c_vur`，不是型別名）；`C-UH` → `metric/29_springs/c_um.prj`。
+- **find_type_service.js 的結構（以錄下的檔案為準）**：
+  - 檔首第 5、14、24 行有 `//****` 註解行，所以 jQuery 的 `/****` 標記必須從 banner 之後開始找，不能從檔首找。
+  - jQuery 的 banner 是單獨一行 `/*! jQuery v1.7.1 jquery.com | jquery.org/license */`（第 10687 行，CRLF）；之後是 jQuery 本體（第 10688–10692 行）；第 10693 行起是 `/*****…*/` 標記。
+  - `findType` 是頂層的 `function findType(pn){`（第 3 行）。
+  - **結尾的自動啟動不是裸的 `onPN()` 呼叫，而是一個 if 區塊**。檔案最後的位元組是：
+
+    ```
+    if(window.HOSTNAME != undefined){\r\n  onPN();\r\n}\r\n
+    ```
+
+    `onPN();` 只在這個區塊內出現一次（第 11422 行，`function onPN(){` 在第 11093 行）。`window.HOSTNAME` 在沙盒中未定義，所以即使求值這個區塊也是 no-op。與先前「結尾必須是 `onPN()` 呼叫」的描述不同：讀取時要移除的是整個 `if(window.HOSTNAME != undefined){ … }` 區塊，缺少它時才是自動啟動的格式改變。
+- **驗證呼叫（`test.vbs`，`application/json`）**：送出的 URL 路徑與查詢為 `/cgi-bin/vbshtmlcgi.cgi?script=$CADENAS_DATA/23d-libs/misumi_jp/service/v1/vbx/test.vbs&catalog=misumi&prj=metric/34_cylinders/mgclf_asmtab.prj&vars%5BTB%5D=12&…`。CADENAS 接受 `vars%5B…%5D` 的編碼；`prj` 不帶開頭的 `/`；`$`、`/`、`.` 不需編碼。
+  - MGCLB12-10，vars 為 `TB=12, TS=1, TYS=2, ALT1=, ALT2=, STROKE=10`：`prjOK` 1，`LINA` `MGCLB12-10`，`tblVars` `{"TB":"12","TS":"1","TYS":"2","ALT1":"","ALT2":"","STROKE":10}`（`STROKE` 是 JSON 數字）。
+  - C-VUF5-15，vars 為 `D=5, TS=C-VUF, L=15`：`prjOK` 1，`LINA` `C-VUF5-15`，`tblVars` `{"D":"5","TS":"C-VUF","L":15}`。
+  - C-UH4-5，vars 為 `D=4, TS=C-UH, L=5, ALT=`：`prjOK` 1，`LINA` `C-UH4-5`，`tblVars` `{"D":"4","TS":"C-UH","L":5,"ALT":""}`。
+  - 只送 `vars%5BTB%5D=12`（vars 不完整）：`prjOK` 1 但 `LINA` 與 `NB` 都是 `MGCLF12-10`，`TYS` 變成 `"1"`。與「悄悄給錯型號」一致：`prjOK` 為真不代表型號正確，必須比對 `LINA`。
+  - 回應還帶 `NB`、`fixed`、`fixedVal`、`tblVarsIsNumeric`、`tblVarsNum` 等欄位；這些不被讀取。
+- 三個樣本的 vars 由一次性腳本在 mini-racer 中算出（沒有註冊 Python 函式，帶時限），結果保存在 `tests/fixtures/cadenas/expected_vars.json`，三個都被伺服器以 `prjOK` 1 與 `LINA` 等於型號接受。
+
 #### 5.6.7 WEB2CAD（`cadSiteType` 2）：SMC 端到端已驗證，其他品牌不能用純 HTTP（觀察到（匿名 HTTP，2026-11-12））
 
-`cad/preview`（匿名）的 `parameterMap` 有 `prj`（製造商 CAD 網站的 URL）與 `firm`。用 `prj` 的網域判斷是哪種系統：
+`cad/preview`（匿名）的 `parameterMap` 有 `prj`（製造商 CAD 網站的 URL）與 `firm`。用 `prj` 的網域判斷是哪種系統。**登入後的 `cad/download` 形狀不同**（見下方「登入後的 `cad/download`」）：`parameterMap` 改帶 `firmId` 與 `web2cadUrl`，沒有 `firm` 與 `prj`。
 
 | 樣本品牌 | `firm` | `prj` 網域 | 系統 | 純 HTTP |
 |---|---|---|---|---|
@@ -487,6 +575,8 @@ THK、CHELIC 的 URL 只帶系列層級的 prj，沒有型號，入口表格中�
    → **302**，`Location` 含 `WA/partserver/preview/<orderNo>/download.xml`。缺 `server_type` 回 **401**；`userfirm`、`user`、`email`、`country`、`addview` 不是必要欄位。
 3. `GET download.xml` → `<ZIPFILE>`；`GET WA/partserver/preview/<orderNo>/<ZIPFILE>` → `application/x-zip`。前端每秒輪詢 download.xml；實測 302 後即可取（推論：通常同步完成，保守做法是短暫輪詢直到出現 `<ZIPFILE>`）。
 
+**錄製結果（2026-11-13，匿名 HTTP，任務 8.4）**：對 `resolve_part`（`POST WA/cgi-bin/vbshtmlcgi.exe`）送出 4 個匿名請求：`CXSL6-10`、`KQ2L01-34AP`、`CDM2B32-100TZ` 與不存在的 `CXSL6-99999X`。不帶 cookie、session、`userId` 或 `vonaid`（用戶端的 cookie jar 停用，四次回應都沒有 `Set-Cookie`），請求之間至少相隔 2 秒。前三個是 **200、`text/html`**，本文 1107–1270 位元組，含 `name="varset"`，解碼一次後以 `{$CADENAS_DATA/23d-libs/smc_jp/` 開頭（例：`CXSL6-10` 的零件字串是 `{$CADENAS_DATA/23d-libs/smc_jp/actuator/guide_cylinder/cxs/cxs_asmtab.prj},{BEAR=L},{BORE=6},…`）。不存在的型號是 **200、`text/plain`、本文 0 位元組**（與上面「型號不存在時 HTTP 200、body 長度 0」一致；content type 是新觀察）。aiohttp 送出的 form 編碼被接受。沒有遇到 403、429 或挑戰頁。沒有送出任何 `cgi2pview`、download.xml 或 zip 請求（EULA 由真人同意）。錄下的 HTML 只把表單中的一個聯絡信箱換成假值，其餘照原樣保留。
+
 SMC 格式代碼（`format.vbb` 回傳頁的 radio 值）：SolidWorks 原生 `SOLIDWORKS`（「SolidWorks >=2015」）、STEP AP214 `STEP-2.14a`（檔頭 `FILE_DESCRIPTION('STEP AP214')`）。另有 `STEP-2.03`、`x_b`、`x_t`、`IGES`、`SAT-700`、`CATV5MAC`、`AIS2024`（Inventor）、`UG3DNX2312`（NX）等。**與 MISUMI 自家 CADENAS 的代碼不同**（MISUMI 的 STEP AP214 是 `STEP-AP214`）。
 
 SMC zip 內容（三個樣本）：都含 `readme-and-terms-of-use-3d-cad-models.txt`（CC BY-ND 4.0）。組合件 `CXSL6-10` 的 SolidWorks：`SOLIDWORKS/CXSL6-10(0_0_0).sldasm` 加 `CXSL610-10(0_0)_BODY.sldprt`、`CXSL610-10(0_0)_ROD.sldprt`，檔名**不等於**型號（帶 `(0_0_0)` 之類的字尾，零件檔名甚至是另一個字串）。`KQ2L01-34AP`：單一 `KQ2L01-34AP.sldprt`。`CDM2B32-100TZ` 的 STEP：`CDM2B32-100TZ(0_0).stp`。
@@ -496,8 +586,29 @@ SMC zip 內容（三個樣本）：都含 `readme-and-terms-of-use-3d-cad-models
 推論／未知：
 
 - SMC 以外是否有其他 `firm` 走 `webassistants.partcommunity.com/23d-libs/<firm>_assistant/`、`entry.vbb` 路徑是否同構、`server_type` 是否綁 firm：未知。
-- 登入後 `cad/download` 的 `web2cadUrl` 只是在 URL 上加 `vonaid=<userCode>`、`firmId`（推論：給製造商做紀錄，SMC 端沒有驗證）。
-- SMC 的 download.xml 有沒有 `<NB>` 可以拿來比對型號：沒有確認（只確認有 `ZIPFILE`、`CADFORMAT`、`FILENAME`）。
+- ~~登入後 `cad/download` 的 `web2cadUrl` 的位置與內容~~：已觀察到，見下方「登入後的 `cad/download`」。`vonaid`、`id` 是否被 SMC 端驗證仍未知（推論：給製造商做紀錄）。
+- ~~SMC 的 download.xml 有沒有 `<NB>` 可以拿來比對型號~~：已觀察到，見下方「download.xml 的 `NB`」。
+- SMC 的 download.xml 或 zip 在 302 之後是否也會短暫回 404：沒有觀察到。推論：SMC 的路徑是同一套 PARTserver 的 `WA/partserver/preview/<orderNo>/`，與 §5.6.6 第 8 點的 CADENAS 相同，所以 misumi-mcp 對兩者的 download.xml 與 zip 採用同一個有限次數的 404 重試。
+
+**download.xml 的 `NB`**（觀察到（live，登入後，2026-11-13），SMC `CXSL6-10`、SolidWorks）：產生成功，download.xml 的 `PART` 帶 `<NB>`，值是 `CXSL6-10(0_0_0)`，**不等於**型號：與主檔 stem（`CXSL6-10(0_0_0).sldasm`）一樣帶結尾一組括號字尾。去掉那一組字尾後等於型號。只觀察到這一個樣本；其他型號與 STEP 的 `NB` 是否同形狀未確認（推論：與同一次產生的主檔 stem 相同）。CADENAS 的 `NB` 是型號原文，沒有這種字尾（§5.6.6）。
+
+**登入後的 `cad/download`**（觀察到（live 診斷，2026-11-13），SMC `CXSL6-10`、系列 `221006301342`、`cadId` `D7`；身分值已換成 `REDACTED`）：
+
+```json
+{"fixed2DCadList": [], "fixed3DCadList": [], "cadSiteType": "2",
+ "dynamic3DCadList": [{"parameterMap": {
+   "web2cadUrl": "https://webassistants.partcommunity.com/23d-libs/smc_jp_assistant/index.html?info=CXSL6-10&operation=cns_f&language=english&from=VONA_web&id=REDACTED",
+   "firmId": "smc_jp", "vonaid": "REDACTED", "apiKey": "REDACTED",
+   "partcommunityUrl": "//misumi-configurator-jp.partcommunity.com", "partserverUrl": "//www.partserver.de",
+   "cadenasCgi2PviewUrl": "//misumi-configurator-jp.partcommunity.com/cgi-bin/cgi2pview.exe",
+   "cadGenerationTime": "5", "language": "taiwanese", "cgiaction": "download", "downloadflags": "ZIP",
+   "dxfsettings": "..."}}],
+ "fileTypeList": [], "otherFileTypeList": []}
+```
+
+- 製造商代碼在 `parameterMap.firmId`（不是 `firm`），製造商網址在 `parameterMap.web2cadUrl`（不在回應頂層）；沒有 `prj`。`web2cadUrl` 的 query 帶 `id=<身分值>`，`info` 是完整型號。
+- 同一型號匿名 `cad/preview` 的 `parameterMap` 是 `firm: "smc_jp"` 與 `prj`（同一個 webassistant 網址，也帶 `id`），另有 `apiKey`、`viewerOptions` 等。
+- `fileTypeList` 為空：WEB2CAD 的格式清單不經 MISUMI，SMC 的格式代碼見上方。
 - SMC `orderno` 對模糊、多筆命中、大小寫或括號變體型號的行為：未測。
 - THK「Start generation」之後的請求、Panasonic 認證後的檔案 URL：未觀察到。
 
@@ -594,3 +705,18 @@ Sitemap: https://tw.misumi-ec.com/sitemap/output/sitemap_index.xml
 11. CADENAS：~~zip 的確切 URL、零件字串的算法~~ 已解答（§5.6.6）。仍未知：MISUMI UI「(Native) >=2015」實際送出的 `format` 字串（探測可用 `SOLIDWORKS`／`SOLIDWORKS-NATIVE`）；沒有規則檔的系列能否用 HTTP 取得零件字串；其他 CAD 格式（CATIA／NX／Inventor／Parasolid）的代碼；整體覆蓋率。
 12. WEB2CAD：~~SMC 的下載流程~~ 已解答（§5.6.7）。仍未知：SMC 以外的 webassistant 品牌、THK／CHELIC 不經瀏覽器的路徑、Panasonic 認證後的檔案 URL。
 13. SINUS（`cadSiteType` 4）的下載流程（§5.2 的靜態讀碼是唯一資料，§5.6.8）。
+14. MISUMI「CAD資料・簡易圖面資料使用規範」的單獨網址未確認；目前條款連結退回使用條款總頁 `https://tw.misumi-ec.com/contents/terms/`。待以 live 確認（tasks Phase 11 任務 11.2）。
+15. SMC 使用者授權條款（EULA）的網址是推測：目前用 webassistant 首頁 `https://webassistants.partcommunity.com/23d-libs/smc_jp_assistant/index.html`，未確認 EULA 本文的確切位置。
+16. ~~續期回應的效期（`expires_in`，早期讀碼記為 `expiresIn`）的單位~~：已解答（live，2026-11-13，三次強制續期，§5.6.1）：是到期時刻的 Unix 時間戳（秒），換算後約為續期當下加 1 小時；不是剩餘秒數。
+17. `auth/check` 對失效或錯誤 session 的確切回應形狀未錄到：目前假設為帶 `errorList` 的回應，或成功回應中沒有 `userCode`（目前只觀察到登入中的回應與未登入時的 HTTP 400）。misumi-mcp 把 HTTP 400（不論有沒有 `errorList`）也當成 session 被拒絕：未登入時觀察到的就是 400，而這個請求只帶 `sessionId` 與固定參數，沒有其他會造成 400 的輸入。
+18. `auth/logout` 的成功與失敗回應形狀未錄到：目前假設 2xx 為成功、401 表示 session 已無效（視為已登出）。
+19. `partNumber/search` 的 `partNumberList` 列是否帶 `brandCode`：匿名時已確認**不帶**（2026-11-12 匿名錄製，完整回應的型號列沒有 `brandCode`），所以以一次 `series/search?seriesCode=...&field=@detail` 取系列的品牌代碼。登入後是否帶仍未確認（Phase 11）。
+20. 型錄請求的固定參數是依前端觀察的第一版猜測，未逐一驗證其必要性與效果：`series/search` 的 `sort=9`、`field`、`pageSize`；`partNumber/search` 的 `pageSize=60`、`allSpecFlag=1`、`specSortFlag=0`、`field=@search`。
+21. 不存在時的回應形狀（匿名錄製，2026-11-12）：`series/search?...&field=@detail` 的回應沒有 `totalCount`（鍵為 `specList`、`seriesList`、`currencyCode`），系列不存在時 `seriesList` 為 `[]`；不存在系列的 `partNumber/search` 沒有 `totalCount` 與 `seriesList`，`partNumberList`、`partNumberSpecList`、`cadIdList` 為空（存在的系列帶 `totalCount`）；不存在的分類 `category/search` 回 `totalCount:0` 且 `categoryList:[]`。
+22. `pageSize` 上限是 100：`pageSize=120` 回 HTTP 400、`errorList` 代碼 `API000105`（匿名錄製，2026-11-12）。
+23. 清單型加工選項的值在什麼情況下會是 `hiddenFlag:"1"`，以及送出 hidden 值時的行為，未觀察到（§3.3.2 的探測只有一個可見值）。
+24. ~~價格 API 的 `detailList` 每筆是否必須帶 `brandCode`~~：已解答（單一型號 `SFJ6-100`，匿名，2026-11-12）：不帶時數量 1 的價格與回應逐欄相同，見 §4「`brandCode` 是否必要」。仍未知：其他型號與其他品牌是否也不需要；登入後是否相同。
+25. **已解答（2026-11-14，瀏覽器開發者工具，見 §5.6.3）**：`customer` 在頂層；`discount`（含 `discountRate`）在每一筆的 `salesPrice.discount` 下。仍未知的只剩無效型號 `2737` 的 `errorMessageList` 位置。原問題： 價格 API 登入回應中 `customer` 區塊的位置（頂層或 `detailList` 每筆）、`discount` 區塊的位置與完整欄位（匿名錄製的 `discount` 在 `salesPrice` 下，只有 `couponApplicableFlag`、`productCustomerDiscountType`；登入時 `discountRate` 是在 `salesPrice.discount` 還是該筆的 `discount` 未確認），以及無效型號 `2737` 的 `errorMessageList` 在頂層還是在那一筆：§5.6.3 的節錄沒有記錄位置。客戶價的部分需要登入，留到 Phase 11。無效型號已部分解答（§4）：Phase 4 的匿名錄製在那一筆觀察到 `CE7067`（頂層為空）；`2737` 只來自先前的 curl 重播，它的位置與何時出現 `2737` 而不是 `CE7067` 仍未知。
+26. ~~登入後 `cad/download` 的 `fileTypeList[].formatList[].versionList` 項目形狀~~：已觀察到（2026-11-13 live 診斷，§5.6.4）：組是 `{label, versionList: [{label, format}]}` 或 `{label, format, versionList: []}`。仍未錄到：`cadLog/add` 的完整 body 欄位（§5.6.5 只有節錄），Phase 11 以真實登入確認。
+27. 無頭瀏覽器開網站會被擋（觀察到，2026-11-13）：以 patchright 預設的無頭 Chromium（headless shell）載入 `https://tw.misumi-ec.com/` 一次，得到 HTTP 403、頁面標題「Access Denied」，只設下 cookie `AKA_A2`；依 bot 保護的規則沒有重試。與 §7 E1（headless Edge 被擋）一致。所以不以無頭瀏覽器登入網站，登入維持 `auth/login` 的一般 HTTP（§5.5、§5.6.1）。
+28. ~~續期回 HTTP 200 時本文帶哪些鍵，以及哪一個是 session 值、哪一個是下一次的 refresh hash~~：已解答（§5.6.1）：鍵是 `access_token`、`access_token_key`、`expires_in`、`refresh_token`、`refresh_token_hash`；先前「200 而沒有 `accessTokenKey`」是以 camelCase 讀取的誤判。`access_token_key` 是 session 值、`refresh_token_hash` 是下一次續期要送的 hash，都由 2026-11-13 約 14:36 UTC 的三次 live 強制續期確認（續期後的 `auth/check` 接受、以輪替後的 hash 再續期成功；不記任何值）。

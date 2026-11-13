@@ -1,0 +1,1187 @@
+{
+    "totalCount": 1,
+    "completeFlag": "1",
+    "unitProductFlag": "0",
+    "specList": [
+        {
+            "specCode": "00000146753",
+            "specCodeDisp": "C10",
+            "specName": "基本形狀",
+            "specType": "1",
+            "standardSpecFlag": "1",
+            "similarSearchType": "2"
+        },
+        {
+            "specCode": "00000146755",
+            "specCodeDisp": "C12",
+            "specName": "軸端形狀（左）",
+            "specType": "1",
+            "standardSpecFlag": "1",
+            "similarSearchType": "2"
+        },
+        {
+            "specCode": "00000146752",
+            "specCodeDisp": "C13",
+            "specName": "軸端形狀（右）",
+            "specType": "1",
+            "standardSpecFlag": "1",
+            "similarSearchType": "2"
+        },
+        {
+            "specCode": "00000151810",
+            "specCodeDisp": "C15",
+            "specName": "軸端部直角度",
+            "specType": "1",
+            "standardSpecFlag": "1",
+            "similarSearchType": "2"
+        },
+        {
+            "specCode": "00000004014",
+            "specCodeDisp": "C3",
+            "specName": "材質",
+            "specType": "1",
+            "standardSpecFlag": "0",
+            "similarSearchType": "2"
+        },
+        {
+            "specCode": "00000004015",
+            "specCodeDisp": "C4",
+            "specName": "熱處理",
+            "specType": "1",
+            "standardSpecFlag": "0",
+            "similarSearchType": "2"
+        },
+        {
+            "specCode": "00000004016",
+            "specCodeDisp": "C5",
+            "specName": "表面處理",
+            "specType": "1",
+            "standardSpecFlag": "0",
+            "similarSearchType": "2"
+        },
+        {
+            "specCode": "00000004017",
+            "specCodeDisp": "C6",
+            "specName": "軸徑 D",
+            "specUnit": "φ",
+            "specType": "1",
+            "standardSpecFlag": "0",
+            "similarSearchType": "2"
+        },
+        {
+            "specCode": "00000004019",
+            "specCodeDisp": "C8",
+            "specName": "長度 L",
+            "specUnit": "mm",
+            "specType": "2",
+            "standardSpecFlag": "0",
+            "similarSearchType": "2"
+        },
+        {
+            "specCode": "00000004018",
+            "specCodeDisp": "C7",
+            "specName": "軸嵌合公差",
+            "specType": "1",
+            "standardSpecFlag": "0",
+            "similarSearchType": "2"
+        },
+        {
+            "specCode": "jp000000022",
+            "specCodeDisp": "D2",
+            "specName": "硬度",
+            "specType": "2",
+            "standardSpecFlag": "0",
+            "similarSearchType": "3"
+        }
+    ],
+    "regulationList": [],
+    "partNumberList": [
+        {
+            "unfitFlag": "0",
+            "fixedType": "4",
+            "innerCode": "MDM00000529280",
+            "zinnerCode": "30007000001",
+            "innerName": "線性導桿",
+            "innerNameEnglish": "LINEAR SHAFT",
+            "partNumber": "SFJ6-100",
+            "fixedInfo": "MDM00000529280110302634310-15184782297907183117113089131|2971",
+            "internalPartNumber": "SFJ6-100",
+            "productCode": "SFJ6",
+            "typeCode": "SFJ",
+            "simpleFlag": "0",
+            "volumeDiscountFlag": "0",
+            "minStandardDaysToShip": 4,
+            "maxStandardDaysToShip": 99,
+            "rohsFlag": "2",
+            "discontinuedProductFlag": "0",
+            "partNumberCautionList": [],
+            "partNumberNoticeList": [],
+            "relatedLinkList": [],
+            "iconTypeList": [],
+            "cadTypeList": [
+                {
+                    "cadType": "1",
+                    "cadTypeDisp": "2D"
+                },
+                {
+                    "cadType": "2",
+                    "cadTypeDisp": "3D"
+                }
+            ],
+            "specValueList": [
+                {
+                    "specValue": "a",
+                    "specValueDisp": "直柱",
+                    "specValueImageUrl": "//tw.misumi-ec.com/linked/illustration/mech/M0101_C10_S_a.png",
+                    "specCode": "00000146753",
+                    "childSpecValueList": [],
+                    "specValueAttributeList": [],
+                    "sourceType": "1",
+                    "sourceTypeDisp": "dataSheet"
+                },
+                {
+                    "specValue": "a",
+                    "specValueDisp": "無加工",
+                    "specValueImageUrl": "//tw.misumi-ec.com/linked/illustration/mech/M0101_C12_S_a.png",
+                    "specCode": "00000146755",
+                    "childSpecValueList": [],
+                    "specValueAttributeList": [],
+                    "sourceType": "1",
+                    "sourceTypeDisp": "dataSheet"
+                },
+                {
+                    "specValue": "a",
+                    "specValueDisp": "無加工",
+                    "specValueImageUrl": "//tw.misumi-ec.com/linked/illustration/mech/M0101_C13_S_a.png",
+                    "specCode": "00000146752",
+                    "childSpecValueList": [],
+                    "specValueAttributeList": [],
+                    "sourceType": "1",
+                    "sourceTypeDisp": "dataSheet"
+                },
+                {
+                    "specValue": "a",
+                    "specValueDisp": "直角度（0.2）",
+                    "specCode": "00000151810",
+                    "childSpecValueList": [],
+                    "specValueAttributeList": [],
+                    "sourceType": "1",
+                    "sourceTypeDisp": "dataSheet"
+                },
+                {
+                    "specValue": "00000004014.p!00003",
+                    "specValueDisp": "[鐵] 相當於SUJ2",
+                    "originalSpecValue": "p",
+                    "originalSpecValueDisp": "鐵",
+                    "specCode": "00000004014",
+                    "childSpecValueList": [],
+                    "specValueAttributeList": [],
+                    "sourceType": "1",
+                    "sourceTypeDisp": "dataSheet"
+                },
+                {
+                    "specValue": "b",
+                    "specValueDisp": "高週波淬火",
+                    "specCode": "00000004015",
+                    "childSpecValueList": [],
+                    "specValueAttributeList": [],
+                    "sourceType": "1",
+                    "sourceTypeDisp": "dataSheet"
+                },
+                {
+                    "specValue": "a",
+                    "specValueDisp": "無",
+                    "specCode": "00000004016",
+                    "childSpecValueList": [],
+                    "specValueAttributeList": [],
+                    "sourceType": "1",
+                    "sourceTypeDisp": "dataSheet"
+                },
+                {
+                    "specValue": "mig00000000016502",
+                    "specValueDisp": "6",
+                    "specCode": "00000004017",
+                    "childSpecValueList": [],
+                    "specValueAttributeList": [],
+                    "sourceType": "3",
+                    "sourceTypeDisp": "check"
+                },
+                {
+                    "specValue": "100",
+                    "specValueDisp": "100",
+                    "specCode": "00000004019",
+                    "childSpecValueList": [],
+                    "specValueAttributeList": [],
+                    "sourceType": "3",
+                    "sourceTypeDisp": "check"
+                },
+                {
+                    "specValue": "d",
+                    "specValueDisp": "g6",
+                    "specCode": "00000004018",
+                    "childSpecValueList": [],
+                    "specValueAttributeList": [],
+                    "sourceType": "1",
+                    "sourceTypeDisp": "dataSheet"
+                },
+                {
+                    "specValue": "202408061610126733536384",
+                    "specValueDisp": "高週波淬火(58HRC～)",
+                    "specCode": "jp000000022",
+                    "childSpecValueList": [],
+                    "specValueAttributeList": [],
+                    "sourceType": "1",
+                    "sourceTypeDisp": "dataSheet"
+                }
+            ],
+            "stockItemFlag": "0",
+            "promptDeliveryFlag": "0",
+            "specialShipmentFlag": "0",
+            "salesOrderStopFlag": "0"
+        }
+    ],
+    "cadIdList": [
+        "D2"
+    ],
+    "maxGuideCount": 7,
+    "guideCount": 7,
+    "unitCodeList": [],
+    "partNumberSpecList": [
+        {
+            "specCode": "00000004014",
+            "specName": "材質",
+            "specViewType": "10",
+            "openCloseType": "3",
+            "supplementType": "1",
+            "specValueList": [
+                {
+                    "specValue": "p",
+                    "specValueDisp": "鐵",
+                    "hiddenFlag": "0",
+                    "selectedFlag": "0",
+                    "childSpecValueList": [
+                        {
+                            "specValue": "00000004014.p!00003",
+                            "specValueDisp": "相當於SUJ2",
+                            "hiddenFlag": "0",
+                            "selectedFlag": "0"
+                        },
+                        {
+                            "specValue": "00000004014.p!00004",
+                            "specValueDisp": "相當於S45C",
+                            "hiddenFlag": "1",
+                            "selectedFlag": "0"
+                        }
+                    ],
+                    "specValueAttributeList": []
+                },
+                {
+                    "specValue": "q",
+                    "specValueDisp": "不鏽鋼",
+                    "hiddenFlag": "1",
+                    "selectedFlag": "0",
+                    "childSpecValueList": [
+                        {
+                            "specValue": "00000004014.q!00005",
+                            "specValueDisp": "SUS304",
+                            "hiddenFlag": "1",
+                            "selectedFlag": "0"
+                        },
+                        {
+                            "specValue": "00000004014.q!00017",
+                            "specValueDisp": "SUS440C或SUS4系列不鏽鋼(13Cr)",
+                            "hiddenFlag": "1",
+                            "selectedFlag": "0"
+                        }
+                    ],
+                    "specValueAttributeList": []
+                }
+            ]
+        },
+        {
+            "specCode": "00000004015",
+            "specName": "熱處理",
+            "specViewType": "2",
+            "openCloseType": "3",
+            "supplementType": "1",
+            "specValueList": [
+                {
+                    "specValue": "a",
+                    "specValueDisp": "無",
+                    "hiddenFlag": "1",
+                    "selectedFlag": "0",
+                    "childSpecValueList": [],
+                    "specValueAttributeList": []
+                },
+                {
+                    "specValue": "b",
+                    "specValueDisp": "高週波淬火",
+                    "hiddenFlag": "0",
+                    "selectedFlag": "0",
+                    "childSpecValueList": [],
+                    "specValueAttributeList": []
+                }
+            ]
+        },
+        {
+            "specCode": "00000004016",
+            "specName": "表面處理",
+            "specViewType": "2",
+            "openCloseType": "3",
+            "supplementType": "1",
+            "specValueList": [
+                {
+                    "specValue": "a",
+                    "specValueDisp": "無",
+                    "hiddenFlag": "0",
+                    "selectedFlag": "0",
+                    "childSpecValueList": [],
+                    "specValueAttributeList": []
+                },
+                {
+                    "specValue": "b",
+                    "specValueDisp": "鍍硬鉻",
+                    "hiddenFlag": "1",
+                    "selectedFlag": "0",
+                    "childSpecValueList": [],
+                    "specValueAttributeList": []
+                },
+                {
+                    "specValue": "c",
+                    "specValueDisp": "鍍低溫黑色鉻",
+                    "hiddenFlag": "1",
+                    "selectedFlag": "0",
+                    "childSpecValueList": [],
+                    "specValueAttributeList": []
+                }
+            ]
+        },
+        {
+            "specCode": "00000004017",
+            "specName": "軸徑 D",
+            "specUnit": "φ",
+            "specViewType": "9",
+            "openCloseType": "3",
+            "supplementType": "2",
+            "specImageUrl": "//tw.misumi-ec.com/linked/illustration/mech/M0101_C6_F.png",
+            "detailHtml": "",
+            "specValueList": [
+                {
+                    "specValue": "mig00000000022584",
+                    "specValueDisp": "3",
+                    "hiddenFlag": "1",
+                    "selectedFlag": "0",
+                    "childSpecValueList": [],
+                    "specValueAttributeList": []
+                },
+                {
+                    "specValue": "mig00000000017106",
+                    "specValueDisp": "4",
+                    "hiddenFlag": "1",
+                    "selectedFlag": "0",
+                    "childSpecValueList": [],
+                    "specValueAttributeList": []
+                },
+                {
+                    "specValue": "mig00000000018100",
+                    "specValueDisp": "5",
+                    "hiddenFlag": "1",
+                    "selectedFlag": "0",
+                    "childSpecValueList": [],
+                    "specValueAttributeList": []
+                },
+                {
+                    "specValue": "mig00000000016502",
+                    "specValueDisp": "6",
+                    "hiddenFlag": "0",
+                    "selectedFlag": "0",
+                    "childSpecValueList": [],
+                    "specValueAttributeList": []
+                },
+                {
+                    "specValue": "mig00000000017347",
+                    "specValueDisp": "8",
+                    "hiddenFlag": "1",
+                    "selectedFlag": "0",
+                    "childSpecValueList": [],
+                    "specValueAttributeList": []
+                },
+                {
+                    "specValue": "mig00000000016427",
+                    "specValueDisp": "10",
+                    "hiddenFlag": "1",
+                    "selectedFlag": "0",
+                    "childSpecValueList": [],
+                    "specValueAttributeList": []
+                },
+                {
+                    "specValue": "mig00000000017484",
+                    "specValueDisp": "12",
+                    "hiddenFlag": "1",
+                    "selectedFlag": "0",
+                    "childSpecValueList": [],
+                    "specValueAttributeList": []
+                },
+                {
+                    "specValue": "mig00000000017663",
+                    "specValueDisp": "13",
+                    "hiddenFlag": "1",
+                    "selectedFlag": "0",
+                    "childSpecValueList": [],
+                    "specValueAttributeList": []
+                },
+                {
+                    "specValue": "mig00000000016861",
+                    "specValueDisp": "15",
+                    "hiddenFlag": "1",
+                    "selectedFlag": "0",
+                    "childSpecValueList": [],
+                    "specValueAttributeList": []
+                },
+                {
+                    "specValue": "mig00000000017031",
+                    "specValueDisp": "16",
+                    "hiddenFlag": "1",
+                    "selectedFlag": "0",
+                    "childSpecValueList": [],
+                    "specValueAttributeList": []
+                },
+                {
+                    "specValue": "mig00000000017202",
+                    "specValueDisp": "18",
+                    "hiddenFlag": "1",
+                    "selectedFlag": "0",
+                    "childSpecValueList": [],
+                    "specValueAttributeList": []
+                },
+                {
+                    "specValue": "mig00000000016919",
+                    "specValueDisp": "20",
+                    "hiddenFlag": "1",
+                    "selectedFlag": "0",
+                    "childSpecValueList": [],
+                    "specValueAttributeList": []
+                },
+                {
+                    "specValue": "mig00000000016980",
+                    "specValueDisp": "25",
+                    "hiddenFlag": "1",
+                    "selectedFlag": "0",
+                    "childSpecValueList": [],
+                    "specValueAttributeList": []
+                },
+                {
+                    "specValue": "mig00000000017382",
+                    "specValueDisp": "30",
+                    "hiddenFlag": "1",
+                    "selectedFlag": "0",
+                    "childSpecValueList": [],
+                    "specValueAttributeList": []
+                },
+                {
+                    "specValue": "mig00000000018308",
+                    "specValueDisp": "35",
+                    "hiddenFlag": "1",
+                    "selectedFlag": "0",
+                    "childSpecValueList": [],
+                    "specValueAttributeList": []
+                },
+                {
+                    "specValue": "mig00000000016716",
+                    "specValueDisp": "40",
+                    "hiddenFlag": "1",
+                    "selectedFlag": "0",
+                    "childSpecValueList": [],
+                    "specValueAttributeList": []
+                },
+                {
+                    "specValue": "mig00000000016926",
+                    "specValueDisp": "50",
+                    "hiddenFlag": "1",
+                    "selectedFlag": "0",
+                    "childSpecValueList": [],
+                    "specValueAttributeList": []
+                }
+            ]
+        },
+        {
+            "specCode": "00000004019",
+            "specName": "長度 L",
+            "specUnit": "mm",
+            "specViewType": "9",
+            "openCloseType": "3",
+            "supplementType": "2",
+            "specImageUrl": "//tw.misumi-ec.com/linked/illustration/mech/M0101_C8_F.png",
+            "numericSpec": {
+                "hiddenFlag": "0",
+                "specValue": "100",
+                "specValueRangeList": [
+                    {
+                        "minValue": 15,
+                        "maxValue": 900,
+                        "stepValue": 0.1
+                    }
+                ]
+            },
+            "specValueList": [
+                {
+                    "specValue": "mig00000000028431",
+                    "specValueDisp": "100",
+                    "hiddenFlag": "1",
+                    "selectedFlag": "0",
+                    "childSpecValueList": [],
+                    "specValueAttributeList": []
+                },
+                {
+                    "specValue": "mig00000000030561",
+                    "specValueDisp": "200",
+                    "hiddenFlag": "1",
+                    "selectedFlag": "0",
+                    "childSpecValueList": [],
+                    "specValueAttributeList": []
+                },
+                {
+                    "specValue": "mig00000000034701",
+                    "specValueDisp": "300",
+                    "hiddenFlag": "1",
+                    "selectedFlag": "0",
+                    "childSpecValueList": [],
+                    "specValueAttributeList": []
+                }
+            ]
+        },
+        {
+            "specCode": "00000004018",
+            "specName": "軸嵌合公差",
+            "specViewType": "4",
+            "openCloseType": "3",
+            "supplementType": "1",
+            "detailHtml": "",
+            "specValueList": [
+                {
+                    "specValue": "b",
+                    "specValueDisp": "f8",
+                    "hiddenFlag": "1",
+                    "selectedFlag": "0",
+                    "childSpecValueList": [],
+                    "specValueAttributeList": []
+                },
+                {
+                    "specValue": "d",
+                    "specValueDisp": "g6",
+                    "hiddenFlag": "0",
+                    "selectedFlag": "0",
+                    "childSpecValueList": [],
+                    "specValueAttributeList": []
+                },
+                {
+                    "specValue": "e",
+                    "specValueDisp": "h5",
+                    "hiddenFlag": "1",
+                    "selectedFlag": "0",
+                    "childSpecValueList": [],
+                    "specValueAttributeList": []
+                }
+            ]
+        },
+        {
+            "specCode": "jp000000022",
+            "specName": "硬度",
+            "specViewType": "2",
+            "openCloseType": "3",
+            "supplementType": "1",
+            "specValueList": [
+                {
+                    "specValue": "202408061610126733536383",
+                    "specValueDisp": "高週波淬火(56HRC～)",
+                    "hiddenFlag": "1",
+                    "selectedFlag": "0",
+                    "childSpecValueList": [],
+                    "specValueAttributeList": []
+                },
+                {
+                    "specValue": "202408061610126733536384",
+                    "specValueDisp": "高週波淬火(58HRC～)",
+                    "hiddenFlag": "0",
+                    "selectedFlag": "0",
+                    "childSpecValueList": [],
+                    "specValueAttributeList": []
+                },
+                {
+                    "specValue": "202408061610126733536382",
+                    "specValueDisp": "無高週波淬火",
+                    "hiddenFlag": "1",
+                    "selectedFlag": "0",
+                    "childSpecValueList": [],
+                    "specValueAttributeList": []
+                }
+            ]
+        },
+        {
+            "specCode": "typeCode",
+            "specName": "類型",
+            "specViewType": "3",
+            "specValueList": [
+                {
+                    "specValue": "PSFG",
+                    "specValueDisp": "PSFG",
+                    "hiddenFlag": "1",
+                    "selectedFlag": "0",
+                    "childSpecValueList": [],
+                    "specValueAttributeList": []
+                },
+                {
+                    "specValue": "PSFJ",
+                    "specValueDisp": "PSFJ",
+                    "hiddenFlag": "1",
+                    "selectedFlag": "0",
+                    "childSpecValueList": [],
+                    "specValueAttributeList": []
+                },
+                {
+                    "specValue": "PSFU",
+                    "specValueDisp": "PSFU",
+                    "hiddenFlag": "1",
+                    "selectedFlag": "0",
+                    "childSpecValueList": [],
+                    "specValueAttributeList": []
+                },
+                {
+                    "specValue": "PSSFG",
+                    "specValueDisp": "PSSFG",
+                    "hiddenFlag": "1",
+                    "selectedFlag": "0",
+                    "childSpecValueList": [],
+                    "specValueAttributeList": []
+                },
+                {
+                    "specValue": "PSSFJ",
+                    "specValueDisp": "PSSFJ",
+                    "hiddenFlag": "1",
+                    "selectedFlag": "0",
+                    "childSpecValueList": [],
+                    "specValueAttributeList": []
+                },
+                {
+                    "specValue": "PSSFU",
+                    "specValueDisp": "PSSFU",
+                    "hiddenFlag": "1",
+                    "selectedFlag": "0",
+                    "childSpecValueList": [],
+                    "specValueAttributeList": []
+                },
+                {
+                    "specValue": "RSFJ",
+                    "specValueDisp": "RSFJ",
+                    "hiddenFlag": "1",
+                    "selectedFlag": "0",
+                    "childSpecValueList": [],
+                    "specValueAttributeList": []
+                },
+                {
+                    "specValue": "SFJ",
+                    "specValueDisp": "SFJ",
+                    "hiddenFlag": "0",
+                    "selectedFlag": "0",
+                    "childSpecValueList": [],
+                    "specValueAttributeList": []
+                },
+                {
+                    "specValue": "SFU",
+                    "specValueDisp": "SFU",
+                    "hiddenFlag": "1",
+                    "selectedFlag": "0",
+                    "childSpecValueList": [],
+                    "specValueAttributeList": []
+                },
+                {
+                    "specValue": "SSFJ",
+                    "specValueDisp": "SSFJ",
+                    "hiddenFlag": "1",
+                    "selectedFlag": "0",
+                    "childSpecValueList": [],
+                    "specValueAttributeList": []
+                },
+                {
+                    "specValue": "SSFU",
+                    "specValueDisp": "SSFU",
+                    "hiddenFlag": "1",
+                    "selectedFlag": "0",
+                    "childSpecValueList": [],
+                    "specValueAttributeList": []
+                },
+                {
+                    "specValue": "ZSFJ",
+                    "specValueDisp": "ZSFJ",
+                    "hiddenFlag": "1",
+                    "selectedFlag": "0",
+                    "childSpecValueList": [],
+                    "specValueAttributeList": []
+                }
+            ]
+        }
+    ],
+    "groupSpecList": [],
+    "alterationSpecList": [
+        {
+            "specViewType": "4",
+            "supplementType": "1",
+            "specCode": "00000328000",
+            "specName": "變更L尺寸公差",
+            "numericSpec": {
+                "specValueRangeList": []
+            },
+            "specValueList": [
+                {
+                    "specValue": "mig00000009001444",
+                    "specValueDisp": "LKC",
+                    "hiddenFlag": "0",
+                    "selectedFlag": "0",
+                    "defaultFlag": "0",
+                    "childSpecValueList": [],
+                    "specValueAttributeList": []
+                }
+            ],
+            "selectedFlag": "0",
+            "hiddenFlag": "0"
+        },
+        {
+            "specViewType": "9",
+            "supplementType": "1",
+            "specCode": "00000328002",
+            "specName": "追加1處扳手槽 [SC]",
+            "specUnit": "mm",
+            "numericSpec": {
+                "hiddenFlag": "0",
+                "specValueRangeList": [
+                    {
+                        "minValue": 0,
+                        "maxValue": 92,
+                        "stepValue": 1
+                    }
+                ]
+            },
+            "specValueList": [],
+            "selectedFlag": "0",
+            "hiddenFlag": "0"
+        },
+        {
+            "specViewType": "9",
+            "supplementType": "1",
+            "specCode": "00000327995",
+            "specName": "追加2處扳手槽 [WSC]",
+            "specUnit": "mm",
+            "numericSpec": {
+                "hiddenFlag": "0",
+                "specValueRangeList": [
+                    {
+                        "minValue": 0,
+                        "maxValue": 882,
+                        "stepValue": 1
+                    }
+                ]
+            },
+            "specValueList": [],
+            "selectedFlag": "0",
+            "hiddenFlag": "0"
+        },
+        {
+            "specViewType": "9",
+            "supplementType": "1",
+            "specCode": "00000327985",
+            "specName": "追加1處平面 [FC]",
+            "specUnit": "mm",
+            "numericSpec": {
+                "hiddenFlag": "0",
+                "specValueRangeList": [
+                    {
+                        "minValue": 2,
+                        "maxValue": 30,
+                        "stepValue": 1
+                    }
+                ]
+            },
+            "specValueList": [],
+            "selectedFlag": "0",
+            "hiddenFlag": "0"
+        },
+        {
+            "specViewType": "9",
+            "supplementType": "1",
+            "specCode": "00000327988",
+            "specName": "追加2處平面 [WFC]",
+            "specUnit": "mm",
+            "numericSpec": {
+                "hiddenFlag": "0",
+                "specValueRangeList": [
+                    {
+                        "minValue": 2,
+                        "maxValue": 30,
+                        "stepValue": 1
+                    }
+                ]
+            },
+            "specValueList": [],
+            "selectedFlag": "0",
+            "hiddenFlag": "0"
+        },
+        {
+            "specViewType": "9",
+            "supplementType": "1",
+            "specCode": "00000327984",
+            "specName": "[FC] A指定",
+            "specUnit": "mm",
+            "numericSpec": {
+                "hiddenFlag": "0",
+                "specValueRangeList": [
+                    {
+                        "minValue": 2,
+                        "maxValue": 898,
+                        "stepValue": 1
+                    }
+                ]
+            },
+            "specValueList": [
+                {
+                    "specValue": "0",
+                    "specValueDisp": "0",
+                    "hiddenFlag": "0",
+                    "selectedFlag": "0",
+                    "defaultFlag": "0",
+                    "childSpecValueList": [],
+                    "specValueAttributeList": []
+                }
+            ],
+            "selectedFlag": "0",
+            "hiddenFlag": "0"
+        },
+        {
+            "specViewType": "9",
+            "supplementType": "1",
+            "specCode": "00000327986",
+            "specName": "[WFC] A指定",
+            "specUnit": "mm",
+            "numericSpec": {
+                "hiddenFlag": "0",
+                "specValueRangeList": [
+                    {
+                        "minValue": 2,
+                        "maxValue": 898,
+                        "stepValue": 1
+                    }
+                ]
+            },
+            "specValueList": [
+                {
+                    "specValue": "0",
+                    "specValueDisp": "0",
+                    "hiddenFlag": "0",
+                    "selectedFlag": "0",
+                    "defaultFlag": "0",
+                    "childSpecValueList": [],
+                    "specValueAttributeList": []
+                }
+            ],
+            "selectedFlag": "0",
+            "hiddenFlag": "0"
+        },
+        {
+            "specViewType": "9",
+            "supplementType": "1",
+            "specCode": "00000327987",
+            "specName": "[WFC] E指定",
+            "specUnit": "mm",
+            "numericSpec": {
+                "hiddenFlag": "0",
+                "specValueRangeList": [
+                    {
+                        "minValue": 2,
+                        "maxValue": 898,
+                        "stepValue": 1
+                    }
+                ]
+            },
+            "specValueList": [
+                {
+                    "specValue": "0",
+                    "specValueDisp": "0",
+                    "hiddenFlag": "0",
+                    "selectedFlag": "0",
+                    "defaultFlag": "0",
+                    "childSpecValueList": [],
+                    "specValueAttributeList": []
+                }
+            ],
+            "selectedFlag": "0",
+            "hiddenFlag": "0"
+        },
+        {
+            "specViewType": "9",
+            "supplementType": "1",
+            "specCode": "00000328003",
+            "specName": "追加1處V溝槽 [VC]",
+            "specUnit": "mm",
+            "numericSpec": {
+                "hiddenFlag": "0",
+                "specValueRangeList": [
+                    {
+                        "minValue": 3,
+                        "maxValue": 99,
+                        "stepValue": 1
+                    }
+                ]
+            },
+            "specValueList": [],
+            "selectedFlag": "0",
+            "hiddenFlag": "0"
+        },
+        {
+            "specViewType": "9",
+            "supplementType": "1",
+            "specCode": "00000327990",
+            "specName": "追加2處V溝槽 [WVC]",
+            "specUnit": "mm",
+            "numericSpec": {
+                "hiddenFlag": "0",
+                "specValueRangeList": [
+                    {
+                        "minValue": 3,
+                        "maxValue": 894,
+                        "stepValue": 1
+                    }
+                ]
+            },
+            "specValueList": [],
+            "selectedFlag": "0",
+            "hiddenFlag": "0"
+        },
+        {
+            "specViewType": "9",
+            "supplementType": "1",
+            "specCode": "00000327989",
+            "specName": "[WVC] F指定",
+            "specUnit": "mm",
+            "numericSpec": {
+                "hiddenFlag": "0",
+                "specValueRangeList": [
+                    {
+                        "minValue": 3,
+                        "maxValue": 894,
+                        "stepValue": 1
+                    }
+                ]
+            },
+            "specValueList": [],
+            "selectedFlag": "0",
+            "hiddenFlag": "0"
+        },
+        {
+            "specViewType": "9",
+            "supplementType": "1",
+            "specCode": "00000327996",
+            "specName": "[WSC] X指定",
+            "specUnit": "mm",
+            "numericSpec": {
+                "hiddenFlag": "0",
+                "specValueRangeList": [
+                    {
+                        "minValue": 0,
+                        "maxValue": 882,
+                        "stepValue": 1
+                    }
+                ]
+            },
+            "specValueList": [],
+            "selectedFlag": "0",
+            "hiddenFlag": "0"
+        },
+        {
+            "specViewType": "9",
+            "supplementType": "1",
+            "specCode": "SP100480188",
+            "specName": "一處平面",
+            "specUnit": "mm",
+            "numericSpec": {
+                "hiddenFlag": "0",
+                "specValueRangeList": [
+                    {
+                        "minValue": 2,
+                        "maxValue": 30,
+                        "stepValue": 1
+                    }
+                ]
+            },
+            "specValueList": [],
+            "selectedFlag": "0",
+            "hiddenFlag": "0"
+        },
+        {
+            "specViewType": "9",
+            "supplementType": "1",
+            "specCode": "SP100480189",
+            "specName": "二處V溝槽",
+            "specUnit": "mm",
+            "numericSpec": {
+                "hiddenFlag": "0",
+                "specValueRangeList": [
+                    {
+                        "minValue": 3,
+                        "maxValue": 894,
+                        "stepValue": 1
+                    }
+                ]
+            },
+            "specValueList": [],
+            "selectedFlag": "0",
+            "hiddenFlag": "0"
+        },
+        {
+            "specViewType": "9",
+            "supplementType": "1",
+            "specCode": "SP100480184",
+            "specName": "F",
+            "numericSpec": {
+                "hiddenFlag": "0",
+                "specValueRangeList": [
+                    {
+                        "minValue": 3,
+                        "maxValue": 894,
+                        "stepValue": 1
+                    }
+                ]
+            },
+            "specValueList": [],
+            "selectedFlag": "0",
+            "hiddenFlag": "0"
+        },
+        {
+            "specViewType": "9",
+            "supplementType": "1",
+            "specCode": "SP100480183",
+            "specName": "E",
+            "numericSpec": {
+                "hiddenFlag": "0",
+                "specValueRangeList": [
+                    {
+                        "minValue": 2,
+                        "maxValue": 898,
+                        "stepValue": 1
+                    }
+                ]
+            },
+            "specValueList": [
+                {
+                    "specValue": "0",
+                    "specValueDisp": "0",
+                    "hiddenFlag": "0",
+                    "selectedFlag": "0",
+                    "defaultFlag": "0",
+                    "childSpecValueList": [],
+                    "specValueAttributeList": []
+                }
+            ],
+            "selectedFlag": "0",
+            "hiddenFlag": "0"
+        },
+        {
+            "specViewType": "9",
+            "supplementType": "1",
+            "specCode": "SP100480190",
+            "specName": "二處平面",
+            "specUnit": "mm",
+            "numericSpec": {
+                "hiddenFlag": "0",
+                "specValueRangeList": [
+                    {
+                        "minValue": 3,
+                        "maxValue": 30,
+                        "stepValue": 1
+                    },
+                    {
+                        "minValue": 3,
+                        "maxValue": 894,
+                        "stepValue": 1
+                    }
+                ]
+            },
+            "specValueList": [],
+            "selectedFlag": "0",
+            "hiddenFlag": "0"
+        },
+        {
+            "specViewType": "9",
+            "supplementType": "1",
+            "specCode": "SP100480182",
+            "specName": "A",
+            "numericSpec": {
+                "hiddenFlag": "0",
+                "specValueRangeList": [
+                    {
+                        "minValue": 2,
+                        "maxValue": 898,
+                        "stepValue": 1
+                    }
+                ]
+            },
+            "specValueList": [
+                {
+                    "specValue": "0",
+                    "specValueDisp": "0",
+                    "hiddenFlag": "0",
+                    "selectedFlag": "0",
+                    "defaultFlag": "0",
+                    "childSpecValueList": [],
+                    "specValueAttributeList": []
+                }
+            ],
+            "selectedFlag": "0",
+            "hiddenFlag": "0"
+        }
+    ],
+    "cadTypeList": [
+        {
+            "cadType": "1",
+            "cadTypeDisp": "2D",
+            "hiddenFlag": "0",
+            "selectedFlag": "0"
+        },
+        {
+            "cadType": "2",
+            "cadTypeDisp": "3D",
+            "hiddenFlag": "0",
+            "selectedFlag": "0"
+        }
+    ],
+    "daysToShipList": [
+        {
+            "daysToShip": 3,
+            "hiddenFlag": "1",
+            "selectedFlag": "0"
+        },
+        {
+            "daysToShip": 4,
+            "hiddenFlag": "0",
+            "selectedFlag": "0"
+        },
+        {
+            "daysToShip": 5,
+            "hiddenFlag": "1",
+            "selectedFlag": "0"
+        },
+        {
+            "daysToShip": 7,
+            "hiddenFlag": "1",
+            "selectedFlag": "0"
+        },
+        {
+            "daysToShip": 10,
+            "hiddenFlag": "1",
+            "selectedFlag": "0"
+        }
+    ],
+    "stockItem": {
+        "stockItemFlag": "0",
+        "hiddenFlag": "1"
+    },
+    "currencyCode": "TWD"
+}

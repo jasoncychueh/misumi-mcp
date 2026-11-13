@@ -1,0 +1,7 @@
+{
+  "access_token": "FIXTURE-ACCESS-TOKEN-REFRESH-A2",
+  "access_token_key": "FIXTURE-SESSION-REFRESH-A2",
+  "expires_in": 1767229200,
+  "refresh_token": "FIXTURE-REFRESH-TOKEN-A2",
+  "refresh_token_hash": "FIXTURE-REFRESH-HASH-A2"
+}

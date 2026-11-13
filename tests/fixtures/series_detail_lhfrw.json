@@ -1,0 +1,304 @@
+{
+    "specList": [
+        {
+            "specCode": "00000285454",
+            "specCodeDisp": "C13",
+            "specName": "類型",
+            "specType": "1"
+        },
+        {
+            "specCode": "00000144089",
+            "specCodeDisp": "C16",
+            "specName": "型",
+            "specType": "1"
+        },
+        {
+            "specCode": "00000145912",
+            "specCodeDisp": "C19",
+            "specName": "法蘭種類",
+            "specType": "1"
+        },
+        {
+            "specCode": "00000004087",
+            "specCodeDisp": "C5",
+            "specName": "内接圓徑 dr",
+            "specUnit": "φ",
+            "specType": "1"
+        },
+        {
+            "specCode": "00000004089",
+            "specCodeDisp": "C7",
+            "specName": "全長 L",
+            "specUnit": "mm",
+            "specType": "1"
+        },
+        {
+            "specCode": "00000144101",
+            "specCodeDisp": "C17",
+            "specName": "外筒材質",
+            "specType": "1"
+        },
+        {
+            "specCode": "00000144101.a",
+            "specName": "外筒材質[鉄詳細]",
+            "specType": "2"
+        },
+        {
+            "specCode": "00000145925",
+            "specCodeDisp": "C18",
+            "specName": "外筒表面處理",
+            "specType": "1"
+        },
+        {
+            "specCode": "00000145925.b",
+            "specName": "外筒表面處理[有表面處理詳細]",
+            "specType": "2"
+        },
+        {
+            "specCode": "00000144099",
+            "specCodeDisp": "C14",
+            "specName": "傳動",
+            "specType": "2"
+        },
+        {
+            "specCode": "00000004086",
+            "specCodeDisp": "C4",
+            "specName": "潤滑的種類",
+            "specType": "1"
+        },
+        {
+            "specCode": "00000004085",
+            "specCodeDisp": "C3",
+            "specName": "滾珠的循環種類",
+            "specType": "1"
+        },
+        {
+            "specCode": "00000004088",
+            "specCodeDisp": "C6",
+            "specName": "外徑 D",
+            "specUnit": "φ",
+            "specType": "1"
+        },
+        {
+            "specCode": "00000289452",
+            "specCodeDisp": "C8",
+            "specName": "基本額定荷重（詳細）",
+            "specUnit": "N",
+            "specType": "3"
+        },
+        {
+            "specCode": "00000283860",
+            "specCodeDisp": "C9",
+            "specName": "基本額定荷重 静定格",
+            "specUnit": "N",
+            "specType": "3"
+        },
+        {
+            "specCode": "00000004092",
+            "specCodeDisp": "C10",
+            "specName": "精密度",
+            "specType": "1"
+        },
+        {
+            "specCode": "00000287853",
+            "specCodeDisp": "C11",
+            "specName": "内接圓形容許差（一字側/負側）",
+            "specUnit": "mm",
+            "specType": "3"
+        },
+        {
+            "specCode": "00000004094",
+            "specCodeDisp": "C12",
+            "specName": "偏心",
+            "specUnit": "μm",
+            "specType": "1"
+        },
+        {
+            "specCode": "00000004083",
+            "specCodeDisp": "C1",
+            "specName": "型式",
+            "specType": "1"
+        },
+        {
+            "specCode": "SP851373",
+            "specCodeDisp": "C25",
+            "specName": "法蘭形狀",
+            "specType": "1"
+        },
+        {
+            "specCode": "jp000006623",
+            "specCodeDisp": "D2",
+            "specName": "法蘭形狀",
+            "specType": "2"
+        },
+        {
+            "specCode": "jp000006625",
+            "specCodeDisp": "D4",
+            "specName": "滾珠材質",
+            "specType": "2"
+        },
+        {
+            "specCode": "jp000006626",
+            "specCodeDisp": "D5",
+            "specName": "保持器材質",
+            "specType": "2"
+        },
+        {
+            "specCode": "jp000006627",
+            "specCodeDisp": "D6",
+            "specName": "墊片",
+            "specType": "2"
+        },
+        {
+            "specCode": "jp000006629",
+            "specCodeDisp": "D8",
+            "specName": "沉頭孔",
+            "specType": "2"
+        },
+        {
+            "specCode": "jp000048431",
+            "specCodeDisp": "D10",
+            "specName": "封入潤滑油",
+            "specType": "2"
+        }
+    ],
+    "seriesList": [
+        {
+            "departmentCode": "mech",
+            "categoryCode": "M0104000000",
+            "categoryName": "線性襯套",
+            "searchCategoryCode": "M0104000000",
+            "seriesCode": "110300027150",
+            "seriesName": "附法蘭線性襯套　　-加長型/反向沉頭孔型-",
+            "brandCode": "MSM1",
+            "brandUrlCode": "misumi",
+            "brandName": "MISUMI",
+            "seriesStatus": "1",
+            "templateType": "1",
+            "productField": "1",
+            "productImageList": [
+                {
+                    "type": "1",
+                    "url": "//tw.misumi-ec.com/linked/material/mech/MSM1/PHOTO/10300027150.jpg",
+                    "comment": "附法蘭線性襯套　　-加長型/反向沉頭孔型-"
+                }
+            ],
+            "catchCopy": "安裝用法蘭可藉由螺絲固定以方便安裝，另備有逆向沉頭孔型。\u003C/br\u003EFlanged Linear Bushings - Single, Opposite Counterbored Hole",
+            "minPiecesPerPackage": 1,
+            "maxPiecesPerPackage": 1,
+            "minStandardDaysToShip": 0,
+            "maxStandardDaysToShip": 99,
+            "directCartType": "1",
+            "priceCheckLessFlag": "0",
+            "campaignEndDate": "2026/11/30",
+            "recommendFlag": "0",
+            "iconTypeList": [],
+            "volumeDiscountFlag": "0",
+            "rohsFrameFlag": "1",
+            "relatedLinkFrameFlag": "0",
+            "cValueFlag": "0",
+            "stockItemFlag": "1",
+            "displayStandardPriceFlag": "0",
+            "discontinuedProductFlag": "0",
+            "pictList": [],
+            "cadTypeList": [
+                {
+                    "cadType": "1",
+                    "cadTypeDisp": "2D"
+                },
+                {
+                    "cadType": "2",
+                    "cadTypeDisp": "3D"
+                }
+            ],
+            "misumiFlag": "1",
+            "packageSpecFlag": "0",
+            "seriesInfoText": [
+                "\u003Cb\u003E於2023年10月起，部分型號的法蘭部及外筒部的連接方法將由焊接更改為黏著劑。暫時會有變更前與變更後的產品混和出貨的情況，但規格及使用方式皆不會有任何差異。\u003C/b\u003E \u003Ca href=\"https://tw.misumi-ec.com/pdf/tech/MSM1/Linear_Bush_Appearance_Change_230815.pdf\"\u003E MiSUMi製附法蘭線性襯套 外觀變更詳情\u003C/a\u003E",
+                "\u003Cfont color=red size=4\u003E\u003Cb\u003E【關連商品介紹】\u003C/b\u003E\u003C/font\u003E\u003Cbr/\u003E 三住也有販售中低精度的\u003Cfont color=\"red\"\u003E\u003Cb\u003E經濟型\u003C/b\u003E\u003C/font\u003E商品，規格差異請參考 \u003Ca href=\"https://tw.misumi-ec.com/vona2/detail/110310462239/?clkid=clkid_LinearBear_dtl_t_1_sc4275_20232/\"\u003E 圓法蘭\u003C/a\u003E、 \u003Ca href=\"https://tw.misumi-ec.com/vona2/detail/110310462329/?clkid=clkid_LinearBear_dtl_t_3_sc4277_20232/\"\u003E 方法蘭\u003C/a\u003E 、\u003Ca href=\"https://tw.misumi-ec.com/vona2/detail/110310462419/?clkid=clkid_LinearBear_dtl_t_4_sc4278_20232\"\u003E 二面法蘭\u003C/a\u003E",
+                "\u003Cb\u003EMISUMI製的線性襯套，除潤滑組件MX型之外，均塗抹不影響潤滑油等潤滑劑的防銹油，但建議在洗淨・乾燥後，塗抹潤滑油後再使用。 建議清潔方式：超音波清洗機或白煤油。\u003C/b\u003E",
+                "\u003Cfont color=red size=3\u003E\u003Cb\u003E庫存促銷：本頁面\u003Cfont color=blue size=3\u003E部分\u003C/font\u003E商品為促銷活動對象。\u003C/b\u003E\u003C/font\u003E\u003Cbr/\u003E促銷對象請從\u003Cb\u003E\"型號表\"\u003C/font\u003E\u003C/b\u003E查看，\u003Cu\u003E\u003Cb\u003E標準單價\u003C/b\u003E\u003C/u\u003E 欄位標示\u003Cfont color=red\u003E\u003Cb\u003E特價\u003C/b\u003E\u003C/font\u003E的商品即為對象。選定完整型號後，可確認正確售價。\u003Cbr/\u003E促銷商品數量有限，視庫存狀況有可能提前結束或延長。活動結束不另外通知，如有需求請盡早購買。"
+            ],
+            "digitalBookPdfUrl": "//tw.misumi-ec.com/pdf/fa/2015/p1_339.pdf",
+            "digitalBookList": [],
+            "chatFlag": "0",
+            "similarSearchFlag": "1",
+            "cadDownloadButtonType": "1",
+            "cad3DPreviewFlag": "1",
+            "tabType": "2",
+            "productDescriptionHtml": "\u003Cdiv class=\"pad_b15\"\u003E\u003Cimg src=\"//tw.misumi-ec.com/linked/item/10300027150/img/drw_01.gif\" alt=\"附法蘭線性襯套　　-加長型/反向沉頭孔型-:關聯圖像\" /\u003E\u003C/div\u003E\u003Cdiv class=\"pad_b15\"\u003E\u003Cbr /\u003E\u003Ctable border=\"0\" cellspacing=\"0\"\u003E\u003Ctbody\u003E\u003Ctr\u003E\u003Ctd class=\"headerCell\" rowspan=\"2\" align=\"center\"\u003E沉頭孔\u003C/td\u003E\u003Ctd class=\"headerCell\" colspan=\"3\" align=\"center\"\u003EType\u003C/td\u003E\u003Ctd class=\"headerCell\" colspan=\"3\" align=\"center\"\u003E外筒\u003C/td\u003E\u003Ctd class=\"headerCell\" align=\"center\"\u003E滾珠\u003C/td\u003E\u003Ctd class=\"headerCell\" align=\"center\"\u003E保持器\u003C/td\u003E\u003Ctd class=\"headerCell\" rowspan=\"2\" align=\"center\"\u003E使用環境溫度\u003C/td\u003E\u003Ctd class=\"headerCell\" rowspan=\"2\" align=\"center\"\u003E\u003Cspan class=\"m_sp4\"\u003E\u003C/span\u003E 附屬品\u003C/td\u003E\u003C/tr\u003E\u003Ctr\u003E\u003Ctd class=\"headerCell\" align=\"center\"\u003E圓法蘭\u003C/td\u003E\u003Ctd class=\"headerCell\" align=\"center\"\u003E方法蘭\u003C/td\u003E\u003Ctd class=\"headerCell\" align=\"center\"\u003E二面法蘭\u003C/td\u003E\u003Ctd class=\"headerCell\" align=\"center\"\u003E\u003Cspan class=\"m_sp1\"\u003E\u003C/span\u003E 材質\u003C/td\u003E\u003Ctd class=\"headerCell\" align=\"center\"\u003E\u003Cspan class=\"m_sp3\"\u003E\u003C/span\u003E 硬度\u003C/td\u003E\u003Ctd class=\"headerCell\" align=\"center\"\u003E\u003Cspan class=\"m_sp2\"\u003E\u003C/span\u003E 表面處理\u003C/td\u003E\u003Ctd class=\"headerCell\" align=\"center\"\u003E\u003Cspan class=\"m_sp1\"\u003E\u003C/span\u003E 材質\u003C/td\u003E\u003Ctd class=\"headerCell\" align=\"center\"\u003E\u003Cspan class=\"m_sp1\"\u003E\u003C/span\u003E 材質\u003C/td\u003E\u003C/tr\u003E\u003Ctr\u003E\u003Ctd class=\"bodyCell\" align=\"center\"\u003E反向沉頭孔\u003C/td\u003E\u003Ctd class=\"bodyCell\"\u003E\u003Cfont class=\"fontType\"\u003ELHZRW\u003C/font\u003E\u003C/td\u003E\u003Ctd class=\"bodyCell\"\u003E\u003Cfont class=\"fontType\"\u003ELHZSW\u003C/font\u003E\u003C/td\u003E\u003Ctd class=\"bodyCell\"\u003E\u003Cfont class=\"fontType\"\u003ELHZCW\u003C/font\u003E\u003C/td\u003E\u003Ctd class=\"bodyCell\" rowspan=\"7\" align=\"center\"\u003E相當於SUJ2\u003C/td\u003E\u003Ctd class=\"bodyCell\" rowspan=\"7\" align=\"center\"\u003E58HRC〜\u003C/td\u003E\u003Ctd class=\"bodyCell\" rowspan=\"4\" align=\"center\"\u003E&minus;\u003C/td\u003E\u003Ctd class=\"bodyCell\" rowspan=\"4\" align=\"center\"\u003E相當於SUJ2\u003C/td\u003E\u003Ctd class=\"bodyCell\" rowspan=\"3\"\u003E樹脂(相當於工程塑膠M90)\u003C/td\u003E\u003Ctd class=\"bodyCell\" rowspan=\"3\"\u003E－20〜80℃\u003C/td\u003E\u003Ctd class=\"bodyCell\" rowspan=\"9\" align=\"center\"\u003E油封\u003Cspan class=\"m_sp1\"\u003E\u003C/span\u003E材質\u003Cbr /\u003ENBR橡膠\u003Cbr /\u003E(－20〜120℃)\u003C/td\u003E\u003C/tr\u003E\u003Ctr\u003E\u003Ctd class=\"bodyCell\" rowspan=\"8\" align=\"center\"\u003E標準型\u003C/td\u003E\u003Ctd class=\"bodyCell\"\u003E\u003Cfont class=\"fontType\"\u003ELHFRW&minus;N\u003Cbr /\u003E\u003C/font\u003E無油封\u003C/td\u003E\u003Ctd class=\"bodyCell\"\u003E\u003Cfont class=\"fontType\"\u003ELHFSW&minus;N\u003Cbr /\u003E\u003C/font\u003E無油封\u003C/td\u003E\u003Ctd class=\"bodyCell\"\u003E\u003Cfont class=\"fontType\"\u003ELHFCW&minus;N\u003Cbr /\u003E\u003C/font\u003E無油封\u003C/td\u003E\u003C/tr\u003E\u003Ctr\u003E\u003Ctd class=\"coloredCell\"\u003E\u003Cfont class=\"fontType\"\u003ELHFRW\u003C/font\u003E\u003C/td\u003E\u003Ctd class=\"coloredCell\"\u003E\u003Cfont class=\"fontType\"\u003ELHFSW\u003C/font\u003E\u003C/td\u003E\u003Ctd class=\"coloredCell\"\u003E\u003Cfont class=\"fontType\"\u003ELHFCW\u003C/font\u003E\u003C/td\u003E\u003C/tr\u003E\u003Ctr\u003E\u003Ctd class=\"bodyCell\"\u003E\u003Cfont class=\"fontType\"\u003ELHFRWF\u003C/font\u003E\u003C/td\u003E\u003Ctd class=\"bodyCell\"\u003E\u003Cfont class=\"fontType\"\u003ELHFSWF\u003C/font\u003E\u003C/td\u003E\u003Ctd class=\"bodyCell\"\u003E\u003Cfont class=\"fontType\"\u003ELHFCWF\u003C/font\u003E\u003C/td\u003E\u003Ctd class=\"bodyCell\"\u003E不鏽鋼(SUS)\u003C/td\u003E\u003Ctd class=\"bodyCell\"\u003E－20〜110℃\u003C/td\u003E\u003C/tr\u003E\u003Ctr\u003E\u003Ctd class=\"bodyCell\"\u003E\u003Cfont class=\"fontType\"\u003ELHFRWR\u003C/font\u003E\u003C/td\u003E\u003Ctd class=\"bodyCell\"\u003E\u003Cfont class=\"fontType\"\u003ELHFSWR\u003C/font\u003E\u003C/td\u003E\u003Ctd class=\"bodyCell\"\u003E\u003Cfont class=\"fontType\"\u003ELHFCWR\u003C/font\u003E\u003C/td\u003E\u003Ctd class=\"bodyCell\" align=\"center\"\u003E鍍低溫黑色鉻\u003C/td\u003E\u003Ctd class=\"bodyCell\" rowspan=\"5\" align=\"center\"\u003E相當於\u003Cbr /\u003ESUS440C\u003C/td\u003E\u003Ctd class=\"bodyCell\" rowspan=\"2\"\u003E樹脂(相當於工程塑膠M90)\u003C/td\u003E\u003Ctd class=\"bodyCell\" rowspan=\"2\"\u003E－20〜80℃\u003C/td\u003E\u003C/tr\u003E\u003Ctr\u003E\u003Ctd class=\"bodyCell\"\u003E\u003Cfont class=\"fontType\"\u003ELHFRWM\u003C/font\u003E\u003C/td\u003E\u003Ctd class=\"bodyCell\"\u003E\u003Cfont class=\"fontType\"\u003ELHFSWM\u003C/font\u003E\u003C/td\u003E\u003Ctd class=\"bodyCell\"\u003E\u003Cfont class=\"fontType\"\u003ELHFCWM\u003C/font\u003E\u003C/td\u003E\u003Ctd class=\"bodyCell\" rowspan=\"2\" align=\"center\"\u003E鍍無電解鎳\u003C/td\u003E\u003C/tr\u003E\u003Ctr\u003E\u003Ctd class=\"bodyCell\"\u003E\u003Cfont class=\"fontType\"\u003ELHFRWMF\u003C/font\u003E\u003C/td\u003E\u003Ctd class=\"bodyCell\"\u003E\u003Cfont class=\"fontType\"\u003ELHFSWMF\u003C/font\u003E\u003C/td\u003E\u003Ctd class=\"bodyCell\"\u003E\u003Cfont class=\"fontType\"\u003ELHFCWMF\u003C/font\u003E\u003C/td\u003E\u003Ctd class=\"bodyCell\"\u003E不鏽鋼(SUS)\u003C/td\u003E\u003Ctd class=\"bodyCell\"\u003E－20〜110℃\u003C/td\u003E\u003C/tr\u003E\u003Ctr\u003E\u003Ctd class=\"bodyCell\"\u003E\u003Cfont class=\"fontType\"\u003ESLHFRW\u003C/font\u003E\u003C/td\u003E\u003Ctd class=\"bodyCell\"\u003E\u003Cfont class=\"fontType\"\u003ESLHFSW\u003C/font\u003E\u003C/td\u003E\u003Ctd class=\"bodyCell\"\u003E\u003Cfont class=\"fontType\"\u003ESLHFCW\u003C/font\u003E\u003C/td\u003E\u003Ctd class=\"bodyCell\" rowspan=\"2\" align=\"center\"\u003E相當於\u003Cbr /\u003ESUS440C\u003C/td\u003E\u003Ctd class=\"bodyCell\" rowspan=\"2\" align=\"center\"\u003E56HRC〜\u003C/td\u003E\u003Ctd class=\"bodyCell\" rowspan=\"2\" align=\"center\"\u003E&minus;\u003C/td\u003E\u003Ctd class=\"bodyCell\"\u003E樹脂(相當於工程塑膠M90)\u003C/td\u003E\u003Ctd class=\"bodyCell\"\u003E－20〜80℃\u003C/td\u003E\u003C/tr\u003E\u003Ctr\u003E\u003Ctd class=\"bodyCell\"\u003E\u003Cfont class=\"fontType\"\u003ESLHFRWS\u003C/font\u003E\u003C/td\u003E\u003Ctd class=\"bodyCell\"\u003E\u003Cfont class=\"fontType\"\u003ESLHFSWS\u003C/font\u003E\u003C/td\u003E\u003Ctd class=\"bodyCell\"\u003E\u003Cfont class=\"fontType\"\u003ESLHFCWS\u003C/font\u003E\u003C/td\u003E\u003Ctd class=\"bodyCell\"\u003E不鏽鋼(SUS)\u003C/td\u003E\u003Ctd class=\"bodyCell\"\u003E－20〜120℃\u003C/td\u003E\u003C/tr\u003E\u003C/tbody\u003E\u003C/table\u003E\u003Cbr /\u003E\u003C/div\u003E",
+            "specificationsHtml": "\u003Ch2\u003E規格表\u003C/h2\u003E\u003Cdiv class=\"pad_b15\"\u003E\u003Ctable style=\"border-width: 0px 0px 0px 0px\" rules=\"all\" cellspacing=\"0\"\u003E\u003Ctbody\u003E\u003Ctr\u003E\u003Ctd class=\"bodyCell\" align=\"center\"\u003E型式\u003C/td\u003E\u003Ctd class=\"bodyCell\" align=\"center\" style=\"border-width: 0px 0px 0px 1px;\"\u003E\u003C/td\u003E\u003Ctd class=\"bodyCell\" align=\"center\" style=\"border-width: 0px 0px 0px 0px;\"\u003E\u003C/td\u003E\u003C/tr\u003E\u003Ctr\u003E\u003Ctd class=\"bodyCell\" style=\"border-width: 1px 0px 0px 0px;\"\u003E\u003Cimg src=\"//tw.misumi-ec.com/linked/item/10300027150/img/img_01.gif\"  alt=\"附法蘭線性襯套　　-加長型/反向沉頭孔型-:關聯圖像\" /\u003E \u003Cfont class=\"fontType\"\u003ELHFCW12\u003Cbr /\u003E\u003C/font\u003E\u003Cimg src=\"//tw.misumi-ec.com/linked/item/10300027150/img/img_02.gif\"  alt=\"附法蘭線性襯套　　-加長型/反向沉頭孔型-:關聯圖像\" /\u003E \u003Cfont class=\"fontType\"\u003ELHFCW−N12\u003C/font\u003E\u003Cfont class=\"fontType\"\u003E\u003Cbr /\u003E\u003C/font\u003E\u003Cimg src=\"//tw.misumi-ec.com/linked/item/10300027150/img/img_03.gif\"  alt=\"附法蘭線性襯套　　-加長型/反向沉頭孔型-:關聯圖像\" /\u003E \u003Cfont class=\"fontType\"\u003ELHFCWR10\u003C/font\u003E\u003Cfont class=\"fontType\"\u003E\u003Cbr /\u003E\u003C/font\u003E\u003Cimg src=\"//tw.misumi-ec.com/linked/item/10300027150/img/img_04.gif\"  alt=\"附法蘭線性襯套　　-加長型/反向沉頭孔型-:關聯圖像\" /\u003E\u003Cfont class=\"fontType\"\u003E \u003C/font\u003E\u003Cfont class=\"fontType\"\u003E LHFCWR10L\u003C/font\u003E\u003Cfont class=\"fontType\"\u003E\u003Cbr /\u003E\u003Cbr /\u003E\u003C/font\u003E\u003C/td\u003E\u003Ctd class=\"bodyCell\" style=\"border-width: 0px 0px 0px 0px;\"\u003E\u003Cbr /\u003E(無油封)\u003Cbr /\u003E(鍍低溫黑色鉻)\u003Cbr /\u003E(封入L型潤滑油)\u003Cbr /\u003E\u003Cbr /\u003E\u003C/td\u003E\u003Ctd class=\"bodyCell\" style=\"border-width: 0px 0px 0px 0px;\"\u003E\u003Cfont class=\"fontNote\"\u003E\u003Cspan class=\"m_sp10\"\u003E\u003C/span\u003E\u003C/font\u003E鍍低溫黑色鉻的特長請參照P.338\u003Cbr /\u003E可變更為各種潤滑油。\u003Cbr /\u003E\u003Cfont class=\"fontNote\"\u003E\u003Cspan class=\"m_sp10\"\u003E\u003C/span\u003E\u003C/font\u003E關於出貨日・價格・性能請參照\u003Cbr /\u003E\u003Cspan class=\"m_sp8\"\u003E\u003C/span\u003E P.651\u003C/td\u003E\u003C/tr\u003E\u003C/tbody\u003E\u003C/table\u003E\u003C/div\u003E\u003Cdiv class=\"pad_b15\"\u003E\u003Ctable rules=\"all\" cellspacing=\"0\"\u003E\u003Ctbody\u003E\u003Ctr\u003E\u003Ctd colspan=\"2\" class=\"headerCell\" align=\"center\" style=\"border-width: 1px 1px 0px 1px;\"\u003Edr\u003C/td\u003E\u003Ctd colspan=\"3\" class=\"headerCell\" align=\"center\" style=\"border-width: 1px 1px 0px 1px;\"\u003ED容許公差\u003C/td\u003E\u003Ctd colspan=\"2\" class=\"headerCell\" align=\"center\" style=\"border-width: 1px 1px 0px 1px;\"\u003EL\u003C/td\u003E\u003Ctd rowspan=\"2\" class=\"headerCell\" align=\"center\"\u003EH\u003C/td\u003E\u003Ctd rowspan=\"2\" class=\"headerCell\" align=\"center\"\u003ET\u003C/td\u003E\u003Ctd rowspan=\"2\" class=\"headerCell\" align=\"center\"\u003Ed\u003C/td\u003E\u003Ctd rowspan=\"2\" class=\"headerCell\" align=\"center\"\u003Ed\u003Csub\u003E1\u003C/sub\u003E\u003C/td\u003E\u003Ctd rowspan=\"2\" class=\"headerCell\" align=\"center\"\u003Et\u003C/td\u003E\u003Ctd rowspan=\"2\" class=\"headerCell\" align=\"center\"\u003EP.C.D.\u003C/td\u003E\u003Ctd rowspan=\"2\" class=\"headerCell\" align=\"center\"\u003EW\u003C/td\u003E\u003Ctd rowspan=\"2\" class=\"headerCell\" align=\"center\"\u003EF\u003C/td\u003E\u003Ctd rowspan=\"2\" class=\"headerCell\" align=\"center\"\u003EA\u003C/td\u003E\u003Ctd rowspan=\"2\" class=\"headerCell\" align=\"center\"\u003E偏心\u003C/td\u003E\u003Ctd rowspan=\"2\" class=\"headerCell\" align=\"center\"\u003E滾珠\u003Cbr /\u003E列數\u003C/td\u003E\u003Ctd rowspan=\"2\" class=\"headerCell\" align=\"center\"\u003E直角度\u003C/td\u003E\u003Ctd colspan=\"2\" class=\"headerCell\" align=\"center\"\u003E基本額定荷重\u003C/td\u003E\u003Ctd rowspan=\"2\" class=\"headerCell\" align=\"center\"\u003E靜態容許\u003Cbr /\u003E力矩\u003Cbr /\u003E(N・m)\u003C/td\u003E\u003Ctd colspan=\"3\" class=\"headerCell\" align=\"center\"\u003E質量(g)\u003C/td\u003E\u003C/tr\u003E\u003Ctr\u003E\u003Ctd class=\"headerCell\" align=\"center\" style=\"border-width: 0px 1px 1px 1px;\"\u003E\u003C/td\u003E\u003Ctd class=\"headerCell\" align=\"center\"\u003E容許公差\u003C/td\u003E\u003Ctd class=\"headerCell\" align=\"center\" style=\"border-width: 0px 1px 1px 1px;\"\u003E\u003C/td\u003E\u003Ctd class=\"headerCell\" align=\"center\"\u003E無表面\u003Cbr /\u003E處理\u003C/td\u003E\u003Ctd class=\"headerCell\" align=\"center\"\u003E有表面\u003Cbr /\u003E處理\u003C/td\u003E\u003Ctd class=\"headerCell\" align=\"center\" style=\"border-width: 0px 1px 1px 1px;\"\u003E\u003C/td\u003E\u003Ctd class=\"headerCell\" align=\"center\"\u003E容許公差\u003C/td\u003E\u003Ctd class=\"headerCell\" align=\"center\"\u003EC(動態)N\u003C/td\u003E\u003Ctd class=\"headerCell\" align=\"center\"\u003ECo(靜態)N\u003C/td\u003E\u003Ctd class=\"headerCell\" align=\"center\"\u003E圓法蘭\u003C/td\u003E\u003Ctd class=\"headerCell\" align=\"center\"\u003E方法蘭\u003C/td\u003E\u003Ctd class=\"headerCell\" align=\"center\"\u003E二面法蘭\u003C/td\u003E\u003C/tr\u003E\u003Ctr\u003E\u003Ctd class=\"bodyCell\" align=\"right\"\u003E\u003Cfont class=\"fontType\"\u003E3\u003C/font\u003E\u003C/td\u003E\u003Ctd rowspan=\"9\" class=\"coloredCell\"\u003E　0\u003Cbr /\u003E−0.010\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"right\"\u003E7\u003C/td\u003E\u003Ctd rowspan=\"3\" class=\"coloredCell\"\u003E　0\u003Cbr /\u003E−0.011\u003C/td\u003E\u003Ctd rowspan=\"3\" class=\"coloredCell\"\u003E　0\u003Cbr /\u003E−0.015\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"right\"\u003E19\u003C/td\u003E\u003Ctd rowspan=\"15\" class=\"coloredCell\" align=\"center\"\u003E±0.3\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"right\"\u003E19\u003C/td\u003E\u003Ctd rowspan=\"2\" class=\"coloredCell\" align=\"center\"\u003E3.5\u003C/td\u003E\u003Ctd rowspan=\"2\" class=\"coloredCell\" align=\"center\"\u003E2.5\u003C/td\u003E\u003Ctd rowspan=\"2\" class=\"coloredCell\" align=\"center\"\u003E4.5\u003C/td\u003E\u003Ctd rowspan=\"2\" class=\"coloredCell\" align=\"center\"\u003E2.1\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E13\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E15\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E−\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E13\u003C/td\u003E\u003Ctd rowspan=\"3\" class=\"coloredCell\" align=\"center\"\u003E0.010\u003C/td\u003E\u003Ctd rowspan=\"9\" class=\"coloredCell\" align=\"center\"\u003E4\u003C/td\u003E\u003Ctd rowspan=\"3\" class=\"coloredCell\" align=\"center\"\u003E0.010\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E138\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E210\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E0.51\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E8.7\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E7\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E7.7\u003C/td\u003E\u003C/tr\u003E\u003Ctr\u003E\u003Ctd class=\"bodyCell\" align=\"right\"\u003E\u003Cfont class=\"fontType\"\u003E4\u003C/font\u003E\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"right\"\u003E8\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"right\"\u003E23\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"right\"\u003E20\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E14\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E16\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E−\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E14\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E176\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E254\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E0.63\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E11\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E9\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E10\u003C/td\u003E\u003C/tr\u003E\u003Ctr\u003E\u003Ctd class=\"bodyCell\" align=\"right\"\u003E\u003Cfont class=\"fontType\"\u003E5\u003C/font\u003E\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"right\"\u003E10\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"right\"\u003E28\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"right\"\u003E25\u003C/td\u003E\u003Ctd rowspan=\"3\" class=\"coloredCell\" align=\"center\"\u003E5\u003C/td\u003E\u003Ctd rowspan=\"3\" class=\"coloredCell\" align=\"center\"\u003E3.5\u003C/td\u003E\u003Ctd rowspan=\"3\" class=\"coloredCell\" align=\"center\"\u003E6\u003C/td\u003E\u003Ctd rowspan=\"3\" class=\"coloredCell\" align=\"center\"\u003E3.1\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E17\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E20\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E−\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E17\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E263\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E412\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E1.38\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E24\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E20\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E21\u003C/td\u003E\u003C/tr\u003E\u003Ctr\u003E\u003Ctd class=\"bodyCell\" align=\"right\"\u003E\u003Cfont class=\"fontType\"\u003E6\u003C/font\u003E\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"right\"\u003E12\u003C/td\u003E\u003Ctd rowspan=\"2\" class=\"coloredCell\"\u003E　0\u003Cbr /\u003E−0.013\u003C/td\u003E\u003Ctd rowspan=\"2\" class=\"coloredCell\"\u003E　0\u003Cbr /\u003E−0.018\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"right\"\u003E35\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"right\"\u003E28\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E20\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E22\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E−\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E20\u003C/td\u003E\u003Ctd rowspan=\"6\" class=\"coloredCell\" align=\"center\"\u003E0.015\u003C/td\u003E\u003Ctd rowspan=\"6\" class=\"coloredCell\" align=\"center\"\u003E0.015\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E324\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E529\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E2.18\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E31\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E25\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E28\u003C/td\u003E\u003C/tr\u003E\u003Ctr\u003E\u003Ctd class=\"bodyCell\" align=\"right\"\u003E\u003Cfont class=\"fontType\"\u003E8\u003C/font\u003E\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"right\"\u003E15\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"right\"\u003E45\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"right\"\u003E32\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E24\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E25\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E−\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E24\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E431\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E784\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E4.31\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E51\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E43\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E47\u003C/td\u003E\u003C/tr\u003E\u003Ctr\u003E\u003Ctd class=\"bodyCell\" align=\"right\"\u003E\u003Cfont class=\"fontType\"\u003E10\u003C/font\u003E\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"right\"\u003E19\u003C/td\u003E\u003Ctd rowspan=\"4\" class=\"coloredCell\"\u003E　0\u003Cbr /\u003E−0.016\u003C/td\u003E\u003Ctd rowspan=\"4\" class=\"coloredCell\"\u003E　0\u003Cbr /\u003E−0.021\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"right\"\u003E55\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"right\"\u003E40\u003C/td\u003E\u003Ctd rowspan=\"4\" class=\"coloredCell\" align=\"center\"\u003E6\u003C/td\u003E\u003Ctd rowspan=\"4\" class=\"coloredCell\" align=\"center\"\u003E4.5\u003C/td\u003E\u003Ctd rowspan=\"4\" class=\"coloredCell\" align=\"center\"\u003E7.5\u003C/td\u003E\u003Ctd rowspan=\"4\" class=\"coloredCell\" align=\"center\"\u003E4.1\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E29\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E30\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E−\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E29\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E588\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E1100\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E7.24\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E98\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E78\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E90\u003C/td\u003E\u003C/tr\u003E\u003Ctr\u003E\u003Ctd class=\"bodyCell\" align=\"right\"\u003E\u003Cfont class=\"fontType\"\u003E12\u003C/font\u003E\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"right\"\u003E21\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"right\"\u003E57\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"right\"\u003E42\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E32\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E32\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E−\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E32\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E657\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E1200\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E10.9\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E110\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E90\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E102\u003C/td\u003E\u003C/tr\u003E\u003Ctr\u003E\u003Ctd class=\"bodyCell\" align=\"right\"\u003E\u003Cfont class=\"fontType\"\u003E13\u003C/font\u003E\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"right\"\u003E23\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"right\"\u003E61\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"right\"\u003E43\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E33\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E34\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E−\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E33\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E813\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E1570\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E11.6\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E130\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E108\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E123\u003C/td\u003E\u003C/tr\u003E\u003Ctr\u003E\u003Ctd class=\"bodyCell\" align=\"right\"\u003E\u003Cfont class=\"fontType\"\u003E16\u003C/font\u003E\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"right\"\u003E28\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"right\"\u003E70\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"right\"\u003E48\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E38\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E37\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E22\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E31\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E1230\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E2350\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E19.7\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E190\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E165\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E182\u003C/td\u003E\u003C/tr\u003E\u003Ctr\u003E\u003Ctd class=\"bodyCell\" align=\"right\"\u003E\u003Cfont class=\"fontType\"\u003E20\u003C/font\u003E\u003C/td\u003E\u003Ctd rowspan=\"3\" class=\"coloredCell\"\u003E　0\u003Cbr /\u003E−0.012\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"right\"\u003E32\u003C/td\u003E\u003Ctd rowspan=\"3\" class=\"coloredCell\"\u003E　0\u003Cbr /\u003E−0.019\u003C/td\u003E\u003Ctd rowspan=\"3\" class=\"coloredCell\"\u003E　0\u003Cbr /\u003E−0.025\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"right\"\u003E80\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"right\"\u003E54\u003C/td\u003E\u003Ctd rowspan=\"2\" class=\"coloredCell\" align=\"center\"\u003E8\u003C/td\u003E\u003Ctd rowspan=\"2\" class=\"coloredCell\" align=\"center\"\u003E5.5\u003C/td\u003E\u003Ctd rowspan=\"2\" class=\"coloredCell\" align=\"center\"\u003E9\u003C/td\u003E\u003Ctd rowspan=\"2\" class=\"coloredCell\" align=\"center\"\u003E5.1\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E43\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E42\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E24\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E36\u003C/td\u003E\u003Ctd rowspan=\"3\" class=\"coloredCell\" align=\"center\"\u003E0.020\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E5\u003C/td\u003E\u003Ctd rowspan=\"3\" class=\"coloredCell\" align=\"center\"\u003E0.020\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E1400\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E2740\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E26.8\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E260\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E225\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E247\u003C/td\u003E\u003C/tr\u003E\u003Ctr\u003E\u003Ctd class=\"bodyCell\" align=\"right\"\u003E\u003Cfont class=\"fontType\"\u003E25\u003C/font\u003E\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"right\"\u003E40\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"right\"\u003E112\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"right\"\u003E62\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E51\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E50\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E32\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E40\u003C/td\u003E\u003Ctd rowspan=\"5\" class=\"coloredCell\" align=\"center\"\u003E6\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E1560\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E3140\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E43.4\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E540\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E500\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E525\u003C/td\u003E\u003C/tr\u003E\u003Ctr\u003E\u003Ctd class=\"bodyCell\" align=\"right\"\u003E\u003Cfont class=\"fontType\"\u003E30\u003C/font\u003E\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"right\"\u003E45\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"right\"\u003E123\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"right\"\u003E74\u003C/td\u003E\u003Ctd rowspan=\"2\" class=\"coloredCell\" align=\"center\"\u003E10\u003C/td\u003E\u003Ctd rowspan=\"2\" class=\"coloredCell\" align=\"center\"\u003E6.6\u003C/td\u003E\u003Ctd rowspan=\"2\" class=\"coloredCell\" align=\"center\"\u003E11\u003C/td\u003E\u003Ctd rowspan=\"2\" class=\"coloredCell\" align=\"center\"\u003E6.1\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E60\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E58\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E35\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E49\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E2490\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E5490\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E82.8\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E680\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E590\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E645\u003C/td\u003E\u003C/tr\u003E\u003Ctr\u003E\u003Ctd class=\"bodyCell\" align=\"right\"\u003E\u003Cfont class=\"fontType\"\u003E35\u003C/font\u003E\u003C/td\u003E\u003Ctd rowspan=\"3\" class=\"coloredCell\"\u003E　0\u003Cbr /\u003E−0.015\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"right\"\u003E52\u003C/td\u003E\u003Ctd rowspan=\"3\" class=\"coloredCell\"\u003E　0\u003Cbr /\u003E−0.022\u003C/td\u003E\u003Ctd rowspan=\"3\" class=\"coloredCell\"\u003E　0\u003Cbr /\u003E−0.030\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"right\"\u003E135\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"right\"\u003E82\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E67\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E64\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E38\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E55\u003C/td\u003E\u003Ctd rowspan=\"3\" class=\"coloredCell\" align=\"center\"\u003E0.025\u003C/td\u003E\u003Ctd rowspan=\"3\" class=\"coloredCell\" align=\"center\"\u003E0.025\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E2650\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E6270\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E110\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E1020\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E930\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E945\u003C/td\u003E\u003C/tr\u003E\u003Ctr\u003E\u003Ctd class=\"bodyCell\" align=\"right\"\u003E\u003Cfont class=\"fontType\"\u003E40\u003C/font\u003E\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"right\"\u003E60\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"right\"\u003E151\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"right\"\u003E96\u003C/td\u003E\u003Ctd rowspan=\"2\" class=\"coloredCell\" align=\"center\"\u003E13\u003C/td\u003E\u003Ctd rowspan=\"2\" class=\"coloredCell\" align=\"center\"\u003E9\u003C/td\u003E\u003Ctd rowspan=\"2\" class=\"coloredCell\" align=\"center\"\u003E14\u003C/td\u003E\u003Ctd rowspan=\"2\" class=\"coloredCell\" align=\"center\"\u003E8.1\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E78\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E75\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E45\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E64\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E3430\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E8040\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E147\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E1570\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E1380\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E1423\u003C/td\u003E\u003C/tr\u003E\u003Ctr\u003E\u003Ctd class=\"bodyCell\" align=\"right\"\u003E\u003Cfont class=\"fontType\"\u003E50\u003C/font\u003E\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"right\"\u003E80\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"right\"\u003E192\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"right\"\u003E116\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E98\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E92\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E56\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E80\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E6080\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E15900\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E397\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E3600\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E3400\u003C/td\u003E\u003Ctd class=\"coloredCell\" align=\"center\"\u003E3437\u003C/td\u003E\u003C/tr\u003E\u003C/tbody\u003E\u003C/table\u003Ekgf＝N×0.101972\u003Cbr /\u003E\u003Cfont class=\"fontNote\"\u003E\u003Cspan class=\"m_sp10\"\u003E\u003C/span\u003E\u003C/font\u003E使用上的注意事項請參照\u003Cspan class=\"m_sp8\"\u003E\u003C/span\u003EP.337。\u003Cfont class=\"fontNote\"\u003E\u003Cspan class=\"m_sp10\"\u003E\u003C/span\u003E\u003C/font\u003E 法蘭型高度調整間隔環請從 \u003Cspan class=\"m_sp8\"\u003E\u003C/span\u003E P.364選擇。\u003Cfont class=\"fontNote\"\u003E\u003Cspan class=\"m_sp10\"\u003E\u003C/span\u003E\u003C/font\u003E 出貨時已塗上防鏽油。\u003Cbr /\u003E\u003Cfont class=\"fontNote\"\u003E\u003Cspan class=\"m_sp10\"\u003E\u003C/span\u003E\u003C/font\u003E dr＝3・4、LHFRW－N・LHFSW－N・LHFCW－N無油封。\u003Cfont class=\"fontNote\"\u003E\u003Cspan class=\"m_sp10\"\u003E\u003C/span\u003E\u003C/font\u003E 反向沉頭孔型可從對側安裝。\u003C/div\u003E",
+            "technicalInfoUrl": "//tw.misumi-ec.com/pdf/fa/2019/p191_p229.pdf",
+            "simpleFlag": "1",
+            "standardSpecValueList": [
+                {
+                    "specCode": "00000285454",
+                    "specValue": "b",
+                    "specValueDisp": "法蘭"
+                },
+                {
+                    "specCode": "00000144089",
+                    "specValue": "a",
+                    "specValueDisp": "標準"
+                },
+                {
+                    "specCode": "00000145912",
+                    "specValue": "a",
+                    "specValueDisp": "標準法蘭"
+                },
+                {
+                    "specCode": "00000144099",
+                    "specValue": "a",
+                    "specValueDisp": "直線運動"
+                },
+                {
+                    "specCode": "00000004086",
+                    "specValue": "a",
+                    "specValueDisp": "無"
+                },
+                {
+                    "specCode": "00000004085",
+                    "specValue": "b",
+                    "specValueDisp": "雙循環"
+                },
+                {
+                    "specCode": "00000004092",
+                    "specValue": "b",
+                    "specValueDisp": "高級"
+                },
+                {
+                    "specCode": "00000004083",
+                    "specValue": "d",
+                    "specValueDisp": "標準法蘭"
+                }
+            ],
+            "categoryList": [
+                {
+                    "categoryCode": "mech",
+                    "categoryName": "工廠自動化零件",
+                    "discontinuedProductFlag": "0"
+                },
+                {
+                    "categoryCode": "M0100000000",
+                    "categoryName": "直動零件",
+                    "discontinuedProductFlag": "0"
+                }
+            ],
+            "contact": {
+                "contactName": "FA用機械標準零件",
+                "tel": "02-25703766",
+                "fax": "02-25703767",
+                "receptionTime": ""
+            },
+            "msdsList": [],
+            "priceCheckLoginFlag": "0",
+            "unitCodeList": [],
+            "promptDeliveryFlag": "0",
+            "specialShipmentFlag": "0",
+            "standardRohs": {},
+            "standardChemsherpa": {},
+            "chemsherpaIconFlag": "0"
+        }
+    ],
+    "currencyCode": "TWD"
+}

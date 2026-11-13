@@ -1,0 +1,68 @@
+{
+  "fixed2DCadList": [],
+  "fixed3DCadList": [],
+  "cadSiteType": "1",
+  "dynamic3DCadList": [
+    {
+      "parameterMap": {
+        "cadGenerationTime": "5",
+        "select": "2",
+        "cadName": "MGCLF",
+        "ge_sdm": "tw",
+        "test": "2",
+        "ge_location": "asia",
+        "ec_loc": "1",
+        "ms_list": "0",
+        "alterations": "0",
+        "viewerOptions": "{\"radialMenuActions\":[{\"name\":\"menu_shading\",\"subActions\":[\"actLine\",\"actShade\",\"actShadeLine\"]},{\"name\":\"menu_rotation\",\"subActions\":[\"actFront\",\"actBack\",\"actLeft\",\"actRight\",\"actTop\",\"actBottom\",\"actIsometric\",\"actAnimate\"]},{\"name\":\"menu_vr\",\"subActions\":[\"actAnaglyph\",\"actBluebox\",\"actDreamocHD3\",\"actDreamocXL2\",\"actDreamocMOBILE\",\"actFullscreen\"]},{\"name\":\"menu_special\",\"subActions\":[\"actZoomall\",\"actZoomObject\",\"actCut\",\"actCustomDimensions\",\"actExplosion\",\"actLabels\",\"actLeapMotion\",\"actScreenShot\"]}],\"favoriteActions\":[\"actMeasureGrid\",\"actCut\",\"actAnimate\",\"actIsometric\",\"actLine\",\"actShadeLine\",\"actHelp\"],\"webglViewerSettings\":{\"ColorTL\":\"#FFFFFF\",\"ColorTR\":\"#FFFFFF\",\"ColorBL\":\"#FFFFFF\",\"ColorBR\":\"#FFFFFF\",\"rotationCube\":true}}",
+        "prj": "/metric/34_cylinders/mgclf_asmtab.prj",
+        "language": "taiwanese",
+        "PRODUCT_ID": "10300364370",
+        "firm": "misumi",
+        "vg": "0",
+        "cadenasPloggerUrl": "//misumi-configurator.partcommunity.com/plogger.asp",
+        "MAIN_PHOTO": "//content.misumi-ec.com/image/upload/v1/p/jp/product/series/110300364370/110300364370_001.jpg",
+        "loggedin": "1",
+        "cadenasAssistantResolveUrl": "//misumi-configurator-jp.partcommunity.com/23d-libs/misumi_jp/assistant/resolve.asp",
+        "viewType": "4",
+        "location": "tw",
+        "cadenasResolveUrl": "//misumi-configurator-jp.partcommunity.com/23d-libs/misumi_jp/service/v1/resolve.asp",
+        "gc_wos": "gtw"
+      }
+    }
+  ],
+  "fileTypeList": [
+    {
+      "type": "3D",
+      "formatList": [
+        {
+          "label": "SolidWorks®",
+          "versionList": [
+            {
+              "label": "(Macro) >=2001+",
+              "format": "SW_MAC"
+            },
+            {
+              "label": "(Native) >=2015",
+              "format": "SOLIDWORKS"
+            }
+          ]
+        },
+        {
+          "label": "STEP",
+          "versionList": [
+            {
+              "label": "AP203",
+              "format": "STEP-2.03"
+            },
+            {
+              "label": "AP214",
+              "format": "STEP-2.14"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "otherFileTypeList": []
+}

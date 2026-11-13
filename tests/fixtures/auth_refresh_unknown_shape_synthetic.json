@@ -1,0 +1,5 @@
+{
+  "renewal_status": "FIXTURE-RENEWAL-STATUS-VALUE",
+  "rotated_refresh_value": "FIXTURE-ROTATED-REFRESH-VALUE",
+  "valid_for": 3600
+}

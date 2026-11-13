@@ -1,0 +1,6 @@
+{
+  "access_token": "FIXTURE-ACCESS-TOKEN-NO-EXPIRY",
+  "access_token_key": "FIXTURE-SESSION-NO-EXPIRY",
+  "refresh_token": "FIXTURE-REFRESH-TOKEN-NO-EXPIRY",
+  "refresh_token_hash": "FIXTURE-REFRESH-HASH-NO-EXPIRY"
+}

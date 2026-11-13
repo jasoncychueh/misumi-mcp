@@ -1,0 +1,300 @@
+{
+  "totalCount": 38,
+  "specList": [
+    {
+      "specCode": "00000285454",
+      "specCodeDisp": "C13",
+      "specName": "類型",
+      "specType": "1"
+    },
+    {
+      "specCode": "00000144089",
+      "specCodeDisp": "C16",
+      "specName": "型",
+      "specType": "1"
+    },
+    {
+      "specCode": "00000145912",
+      "specCodeDisp": "C19",
+      "specName": "法蘭種類",
+      "specType": "1"
+    }
+  ],
+  "seriesList": [
+    {
+      "seriesCode": "110310462419",
+      "seriesName": "【經濟型】 線性襯套 二面法蘭 標準型/加長型/反向沉頭孔型",
+      "brandCode": "MSM1",
+      "brandName": "MISUMI",
+      "categoryCode": "M0104000000",
+      "categoryName": "線性襯套",
+      "minStandardDaysToShip": 0,
+      "maxStandardDaysToShip": 99,
+      "cadTypeList": [
+        {
+          "cadType": "1",
+          "cadTypeDisp": "2D"
+        },
+        {
+          "cadType": "2",
+          "cadTypeDisp": "3D"
+        }
+      ]
+    },
+    {
+      "seriesCode": "110300027060",
+      "seriesName": "附法蘭線性襯套　標準型/反向沉頭孔型",
+      "brandCode": "MSM1",
+      "brandName": "MISUMI",
+      "categoryCode": "M0104000000",
+      "categoryName": "線性襯套",
+      "minStandardDaysToShip": 0,
+      "maxStandardDaysToShip": 99,
+      "cadTypeList": [
+        {
+          "cadType": "1",
+          "cadTypeDisp": "2D"
+        },
+        {
+          "cadType": "2",
+          "cadTypeDisp": "3D"
+        }
+      ]
+    }
+  ],
+  "brandViewTopFlag": "1",
+  "specSearchDispType": "1",
+  "specSortFlag": "0",
+  "sortList": [],
+  "seriesSpecList": [
+    {
+      "specCode": "00000285454",
+      "specName": "類型",
+      "specViewType": "12",
+      "supplementType": "5",
+      "openCloseType": "1",
+      "specValueList": [
+        {
+          "specValue": "a",
+          "specValueDisp": "直柱",
+          "specValueImageUrl": "//tw.misumi-ec.com/linked/illustration/mech/w0000173356_a_001.jpg",
+          "hiddenFlag": "0",
+          "selectedFlag": "0",
+          "childSpecValueList": [],
+          "displayOrder": 1
+        },
+        {
+          "specValue": "b",
+          "specValueDisp": "法蘭",
+          "specValueImageUrl": "//tw.misumi-ec.com/linked/illustration/mech/w0000173356_b_001.jpg",
+          "hiddenFlag": "0",
+          "selectedFlag": "0",
+          "childSpecValueList": [],
+          "displayOrder": 2
+        },
+        {
+          "specValue": "c",
+          "specValueDisp": "襯套座",
+          "specValueImageUrl": "//tw.misumi-ec.com/linked/illustration/mech/w0000173356_c_001.jpg",
+          "hiddenFlag": "0",
+          "selectedFlag": "0",
+          "childSpecValueList": [],
+          "displayOrder": 3
+        },
+        {
+          "specValue": "d",
+          "specValueDisp": "相關零件",
+          "specValueImageUrl": "//tw.misumi-ec.com/linked/illustration/mech/w0000173356_d_001.jpg",
+          "hiddenFlag": "0",
+          "selectedFlag": "0",
+          "childSpecValueList": [],
+          "displayOrder": 4
+        },
+        {
+          "specValue": "l",
+          "specValueDisp": "標準法蘭",
+          "specValueImageUrl": "//tw.misumi-ec.com/linked/illustration/mech/w0000173356_l_001.jpg",
+          "hiddenFlag": "0",
+          "selectedFlag": "0",
+          "childSpecValueList": [],
+          "displayOrder": 7
+        },
+        {
+          "specValue": "m",
+          "specValueDisp": "中心法蘭",
+          "specValueImageUrl": "//tw.misumi-ec.com/linked/illustration/mech/w0000173356_m_001.jpg",
+          "hiddenFlag": "0",
+          "selectedFlag": "0",
+          "childSpecValueList": [],
+          "displayOrder": 8
+        },
+        {
+          "specValue": "n",
+          "specValueDisp": "嵌入法蘭",
+          "specValueImageUrl": "//tw.misumi-ec.com/linked/illustration/mech/w0000173356_n_001.jpg",
+          "hiddenFlag": "0",
+          "selectedFlag": "0",
+          "childSpecValueList": [],
+          "displayOrder": 9
+        },
+        {
+          "specValue": "o",
+          "specValueDisp": "襯套組座加寬滑塊型",
+          "specValueImageUrl": "//tw.misumi-ec.com/linked/illustration/mech/w0000173356_o_001.jpg",
+          "hiddenFlag": "0",
+          "selectedFlag": "0",
+          "childSpecValueList": [],
+          "displayOrder": 10
+        },
+        {
+          "specValue": "p",
+          "specValueDisp": "襯套座組加高方型",
+          "specValueImageUrl": "//tw.misumi-ec.com/linked/illustration/mech/w0000173356_p_001.jpg",
+          "hiddenFlag": "0",
+          "selectedFlag": "0",
+          "childSpecValueList": [],
+          "displayOrder": 11
+        }
+      ],
+      "displayOrder": 1
+    },
+    {
+      "specCode": "00000144089",
+      "specName": "型",
+      "specViewType": "6",
+      "supplementType": "4",
+      "openCloseType": "1",
+      "specValueList": [
+        {
+          "specValue": "a",
+          "specValueDisp": "標準",
+          "specValueImageUrl": "//tw.misumi-ec.com/linked/illustration/mech/M0104_C16_S_a.png",
+          "hiddenFlag": "0",
+          "selectedFlag": "0",
+          "childSpecValueList": [],
+          "displayOrder": 1
+        }
+      ],
+      "displayOrder": 2
+    },
+    {
+      "specCode": "00000145912",
+      "specName": "法蘭種類",
+      "specViewType": "7",
+      "supplementType": "4",
+      "openCloseType": "1",
+      "specValueList": [
+        {
+          "specValue": "a",
+          "specValueDisp": "標準法蘭",
+          "specValueImageUrl": "//tw.misumi-ec.com/linked/illustration/mech/M0104_C19_S_a.png",
+          "hiddenFlag": "0",
+          "selectedFlag": "0",
+          "childSpecValueList": [],
+          "displayOrder": 1
+        },
+        {
+          "specValue": "b",
+          "specValueDisp": "中心法蘭",
+          "specValueImageUrl": "//tw.misumi-ec.com/linked/illustration/mech/M0104_C19_S_b.png",
+          "hiddenFlag": "0",
+          "selectedFlag": "0",
+          "childSpecValueList": [],
+          "displayOrder": 2
+        },
+        {
+          "specValue": "c",
+          "specValueDisp": "嵌入法蘭",
+          "specValueImageUrl": "//tw.misumi-ec.com/linked/illustration/mech/M0104_C19_S_c.png",
+          "hiddenFlag": "0",
+          "selectedFlag": "0",
+          "childSpecValueList": [],
+          "displayOrder": 3
+        }
+      ],
+      "displayOrder": 3
+    }
+  ],
+  "groupSpecList": [],
+  "categoryList": [
+    {
+      "categoryCode": "M0104000000",
+      "categoryName": "線性襯套",
+      "seriesCount": 38,
+      "hiddenFlag": "0",
+      "selectedFlag": "1"
+    }
+  ],
+  "brandList": [
+    {
+      "brandCode": "MSM1",
+      "brandUrlCode": "misumi",
+      "brandName": "MISUMI",
+      "seriesCount": 31,
+      "hiddenFlag": "0",
+      "selectedFlag": "0"
+    },
+    {
+      "brandCode": "THK1",
+      "brandUrlCode": "thk",
+      "brandName": "THK",
+      "seriesCount": 7,
+      "hiddenFlag": "0",
+      "selectedFlag": "0"
+    }
+  ],
+  "cValue": {
+    "cValueFlag": "1",
+    "seriesCount": 12,
+    "hiddenFlag": "0"
+  },
+  "cadTypeList": [
+    {
+      "cadType": "1",
+      "cadTypeDisp": "2D",
+      "hiddenFlag": "0",
+      "selectedFlag": "0"
+    },
+    {
+      "cadType": "2",
+      "cadTypeDisp": "3D",
+      "hiddenFlag": "0",
+      "selectedFlag": "0"
+    }
+  ],
+  "daysToShipList": [
+    {
+      "daysToShip": 0,
+      "hiddenFlag": "0",
+      "selectedFlag": "0"
+    },
+    {
+      "daysToShip": 1,
+      "hiddenFlag": "0",
+      "selectedFlag": "0"
+    },
+    {
+      "daysToShip": 3,
+      "hiddenFlag": "0",
+      "selectedFlag": "0"
+    }
+  ],
+  "stockItem": {
+    "stockItemFlag": "1",
+    "seriesCount": 28,
+    "hiddenFlag": "0",
+    "selectedFlag": "0"
+  },
+  "brandModeFlag": "0",
+  "currencyCode": "TWD",
+  "basicShapeTemplateInfo": {
+    "specCodeList": []
+  },
+  "shaftPatternTemplateInfo": {
+    "specCodeList": [],
+    "specGroupList": []
+  },
+  "searchKeywordType": "1",
+  "rawToFront": {},
+  "seriesLabelList": []
+}

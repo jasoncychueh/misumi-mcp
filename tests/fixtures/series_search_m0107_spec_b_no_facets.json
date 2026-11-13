@@ -1,0 +1,316 @@
+{
+  "totalCount": 122,
+  "specList": [],
+  "seriesList": [
+    {
+      "departmentCode": "mech",
+      "categoryCode": "M0107080000",
+      "categoryName": "無給油襯套",
+      "searchCategoryCode": "M0107080000",
+      "seriesCode": "110302640070",
+      "seriesName": "無給油襯套　直柱",
+      "brandCode": "MSM1",
+      "brandUrlCode": "misumi",
+      "brandName": "MISUMI",
+      "seriesStatus": "1",
+      "productImageList": [
+        {
+          "type": "1",
+          "url": "//tw.misumi-ec.com/linked/material/mech/MSM1/PHOTO/10302640070.jpg",
+          "comment": "無給油襯套　直柱"
+        }
+      ],
+      "catchCopy": "可在無給油下使用，即薄又精巧的直型規格。<br>【規格追加】2020年11月 追加內徑 7、14、17、45、55、60、70、80！",
+      "minStandardDaysToShip": 0,
+      "maxStandardDaysToShip": 99,
+      "directCartType": "1",
+      "priceCheckLessFlag": "0",
+      "recommendFlag": "0",
+      "iconTypeList": [],
+      "volumeDiscountFlag": "0",
+      "cValueFlag": "0",
+      "stockItemFlag": "1",
+      "displayStandardPriceFlag": "0",
+      "discontinuedProductFlag": "0",
+      "pictList": [],
+      "cadTypeList": [
+        {
+          "cadType": "1",
+          "cadTypeDisp": "2D"
+        },
+        {
+          "cadType": "2",
+          "cadTypeDisp": "3D"
+        }
+      ],
+      "misumiFlag": "1",
+      "packageSpecFlag": "0",
+      "simpleFlag": "1",
+      "pageView": 596,
+      "comparisonSpecValueList": [],
+      "shaftPatternSpecValueList": [],
+      "categoryList": [
+        {
+          "categoryCode": "mech",
+          "categoryName": "工廠自動化零件",
+          "discontinuedProductFlag": "0"
+        },
+        {
+          "categoryCode": "M0100000000",
+          "categoryName": "直動零件",
+          "discontinuedProductFlag": "0"
+        },
+        {
+          "categoryCode": "M0107000000",
+          "categoryName": "無給油襯套･墊片",
+          "discontinuedProductFlag": "0"
+        }
+      ],
+      "promptDeliveryFlag": "0",
+      "keywordClickCount": 0,
+      "specialShipmentFlag": "0",
+      "standardRohs": {},
+      "standardChemsherpa": {},
+      "chemsherpaIconFlag": "0"
+    },
+    {
+      "departmentCode": "mech",
+      "categoryCode": "M0107080000",
+      "categoryName": "無給油襯套",
+      "searchCategoryCode": "M0107080000",
+      "seriesCode": "110302578920",
+      "seriesName": "無給油襯套　銅合金標準型內徑F7外徑m6型",
+      "brandCode": "MSM1",
+      "brandUrlCode": "misumi",
+      "brandName": "MISUMI",
+      "seriesStatus": "1",
+      "productImageList": [
+        {
+          "type": "1",
+          "url": "//tw.misumi-ec.com/linked/material/mech/MSM1/PHOTO/10302578920.jpg",
+          "comment": "無給油襯套　銅合金標準型內徑F7外徑m6型"
+        }
+      ],
+      "catchCopy": "銅合金系列為最普通的直型規格，最適用於高荷重、低速動作。<br>【規格追加】2020年11月 追加內徑 32、38、45、55、65、70、90！",
+      "minStandardDaysToShip": 0,
+      "maxStandardDaysToShip": 99,
+      "directCartType": "1",
+      "priceCheckLessFlag": "0",
+      "recommendFlag": "0",
+      "iconTypeList": [],
+      "volumeDiscountFlag": "0",
+      "cValueFlag": "0",
+      "stockItemFlag": "1",
+      "displayStandardPriceFlag": "0",
+      "discontinuedProductFlag": "0",
+      "pictList": [],
+      "cadTypeList": [
+        {
+          "cadType": "1",
+          "cadTypeDisp": "2D"
+        },
+        {
+          "cadType": "2",
+          "cadTypeDisp": "3D"
+        }
+      ],
+      "misumiFlag": "1",
+      "packageSpecFlag": "0",
+      "simpleFlag": "1",
+      "pageView": 296,
+      "comparisonSpecValueList": [],
+      "shaftPatternSpecValueList": [],
+      "categoryList": [
+        {
+          "categoryCode": "mech",
+          "categoryName": "工廠自動化零件",
+          "discontinuedProductFlag": "0"
+        },
+        {
+          "categoryCode": "M0100000000",
+          "categoryName": "直動零件",
+          "discontinuedProductFlag": "0"
+        },
+        {
+          "categoryCode": "M0107000000",
+          "categoryName": "無給油襯套･墊片",
+          "discontinuedProductFlag": "0"
+        }
+      ],
+      "promptDeliveryFlag": "0",
+      "keywordClickCount": 0,
+      "specialShipmentFlag": "0",
+      "standardRohs": {},
+      "standardChemsherpa": {},
+      "chemsherpaIconFlag": "0"
+    }
+  ],
+  "brandViewTopFlag": "0",
+  "specSearchDispType": "1",
+  "specSortFlag": "0",
+  "sortList": [],
+  "seriesSpecList": [],
+  "groupSpecList": [],
+  "categoryList": [
+    {
+      "categoryCode": "M0107080000",
+      "categoryName": "無給油襯套",
+      "seriesCount": 104,
+      "hiddenFlag": "0",
+      "selectedFlag": "0"
+    },
+    {
+      "categoryCode": "M0107090000",
+      "categoryName": "無給油墊片",
+      "seriesCount": 14,
+      "hiddenFlag": "0",
+      "selectedFlag": "0"
+    },
+    {
+      "categoryCode": "M0107070000",
+      "categoryName": "無給油素材(圓棒･管)",
+      "seriesCount": 4,
+      "hiddenFlag": "0",
+      "selectedFlag": "0"
+    }
+  ],
+  "brandList": [
+    {
+      "brandCode": "MSM1",
+      "brandUrlCode": "misumi",
+      "brandName": "MISUMI",
+      "seriesCount": 54,
+      "hiddenFlag": "0",
+      "selectedFlag": "0"
+    },
+    {
+      "brandCode": "OIL1",
+      "brandUrlCode": "oiles",
+      "brandName": "OILES",
+      "seriesCount": 34,
+      "hiddenFlag": "0",
+      "selectedFlag": "0"
+    },
+    {
+      "brandCode": "DDM1",
+      "brandUrlCode": "daido_metal",
+      "brandName": "DAIDO METAL(大同金屬)",
+      "seriesCount": 15,
+      "hiddenFlag": "0",
+      "selectedFlag": "0"
+    },
+    {
+      "brandCode": "IGU1",
+      "brandUrlCode": "igus",
+      "brandName": "IGUS (易格斯)",
+      "seriesCount": 15,
+      "hiddenFlag": "0",
+      "selectedFlag": "0"
+    },
+    {
+      "brandCode": "NTN1",
+      "brandUrlCode": "ntn",
+      "brandName": "NTN",
+      "seriesCount": 3,
+      "hiddenFlag": "0",
+      "selectedFlag": "0"
+    },
+    {
+      "brandCode": "ADW1",
+      "brandUrlCode": "doceram",
+      "brandName": "DOCERAM",
+      "seriesCount": 1,
+      "hiddenFlag": "0",
+      "selectedFlag": "0"
+    }
+  ],
+  "cValue": {
+    "cValueFlag": "1",
+    "seriesCount": 15,
+    "hiddenFlag": "0"
+  },
+  "cadTypeList": [
+    {
+      "cadType": "1",
+      "cadTypeDisp": "2D",
+      "hiddenFlag": "0",
+      "selectedFlag": "0"
+    },
+    {
+      "cadType": "2",
+      "cadTypeDisp": "3D",
+      "hiddenFlag": "0",
+      "selectedFlag": "0"
+    }
+  ],
+  "daysToShipList": [
+    {
+      "daysToShip": 0,
+      "hiddenFlag": "0",
+      "selectedFlag": "0"
+    },
+    {
+      "daysToShip": 3,
+      "hiddenFlag": "0",
+      "selectedFlag": "0"
+    },
+    {
+      "daysToShip": 4,
+      "hiddenFlag": "0",
+      "selectedFlag": "0"
+    },
+    {
+      "daysToShip": 5,
+      "hiddenFlag": "0",
+      "selectedFlag": "0"
+    },
+    {
+      "daysToShip": 6,
+      "hiddenFlag": "0",
+      "selectedFlag": "0"
+    },
+    {
+      "daysToShip": 7,
+      "hiddenFlag": "0",
+      "selectedFlag": "0"
+    },
+    {
+      "daysToShip": 8,
+      "hiddenFlag": "0",
+      "selectedFlag": "0"
+    },
+    {
+      "daysToShip": 9,
+      "hiddenFlag": "0",
+      "selectedFlag": "0"
+    },
+    {
+      "daysToShip": 10,
+      "hiddenFlag": "0",
+      "selectedFlag": "0"
+    },
+    {
+      "daysToShip": 11,
+      "hiddenFlag": "0",
+      "selectedFlag": "0"
+    }
+  ],
+  "stockItem": {
+    "stockItemFlag": "1",
+    "seriesCount": 34,
+    "hiddenFlag": "0",
+    "selectedFlag": "0"
+  },
+  "brandModeFlag": "0",
+  "currencyCode": "TWD",
+  "basicShapeTemplateInfo": {
+    "specCodeList": []
+  },
+  "shaftPatternTemplateInfo": {
+    "specCodeList": [],
+    "specGroupList": []
+  },
+  "searchKeywordType": "1",
+  "rawToFront": {},
+  "seriesLabelList": []
+}

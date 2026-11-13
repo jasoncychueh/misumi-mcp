@@ -1,0 +1,102 @@
+{
+  "totalCount": 2,
+  "seriesList": [
+    {
+      "departmentCode": "mech",
+      "categoryCode": "M0101000000",
+      "categoryName": "線性導桿",
+      "seriesCode": "110302634310",
+      "seriesName": "導桿　直柱型",
+      "brandCode": "MSM1",
+      "brandUrlCode": "misumi",
+      "brandName": "MISUMI",
+      "seriesStatus": "1",
+      "productImageList": [
+        {
+          "type": "1",
+          "url": "//tw.misumi-ec.com/linked/material/mech/MSM1/PHOTO/10302634310.jpg",
+          "comment": "導桿　直柱型"
+        }
+      ],
+      "catchCopy": "【特長】直柱型導桿 ( 線性導桿・淬火導桿・導引導桿・滑動導桿 )。L尺寸規格擴大！達成一系列更加充實的產品線。</br>Hollow Shafts / End-Washers for Linear Shafts - Shaft Ends Configurable",
+      "maxPiecesPerPackage": 1,
+      "minStandardDaysToShip": 4,
+      "maxStandardDaysToShip": 99,
+      "directCartType": "1",
+      "priceCheckLessFlag": "0",
+      "recommendFlag": "0",
+      "iconTypeList": [],
+      "volumeDiscountFlag": "0",
+      "cValueFlag": "0",
+      "pictList": [],
+      "cadTypeList": [
+        {
+          "cadType": "1",
+          "cadTypeDisp": "2D"
+        },
+        {
+          "cadType": "2",
+          "cadTypeDisp": "3D"
+        }
+      ],
+      "misumiFlag": "1",
+      "packageSpecFlag": "0",
+      "normalizedKeyword": "SFJ6-100",
+      "searchedKeyword": "SFJ6-100",
+      "partNumber": "SFJ6-100",
+      "innerCode": "MDM00000529280",
+      "completeType": "4",
+      "stockItemFlag": "0",
+      "unitCodeList": [],
+      "promptDeliveryFlag": "0",
+      "specialShipmentFlag": "0"
+    },
+    {
+      "departmentCode": "mech",
+      "categoryCode": "M0101000000",
+      "categoryName": "線性導桿",
+      "seriesCode": "SYNTH-SERIES-0002",
+      "seriesName": "合成系列（測試用）",
+      "brandCode": "SYN2",
+      "brandUrlCode": "synth2",
+      "brandName": "合成品牌（測試用）",
+      "seriesStatus": "1",
+      "productImageList": [],
+      "catchCopy": "【特長】直柱型導桿 ( 線性導桿・淬火導桿・導引導桿・滑動導桿 )。L尺寸規格擴大！達成一系列更加充實的產品線。</br>Hollow Shafts / End-Washers for Linear Shafts - Shaft Ends Configurable",
+      "maxPiecesPerPackage": 1,
+      "minStandardDaysToShip": 4,
+      "maxStandardDaysToShip": 99,
+      "directCartType": "1",
+      "priceCheckLessFlag": "0",
+      "recommendFlag": "0",
+      "iconTypeList": [],
+      "volumeDiscountFlag": "0",
+      "cValueFlag": "0",
+      "pictList": [],
+      "cadTypeList": [
+        {
+          "cadType": "1",
+          "cadTypeDisp": "2D"
+        },
+        {
+          "cadType": "2",
+          "cadTypeDisp": "3D"
+        }
+      ],
+      "misumiFlag": "1",
+      "packageSpecFlag": "0",
+      "normalizedKeyword": "SFJ6-100",
+      "searchedKeyword": "SFJ6-100",
+      "partNumber": "SFJ6-100",
+      "innerCode": "MDM00000529280",
+      "completeType": "4",
+      "stockItemFlag": "0",
+      "unitCodeList": [],
+      "promptDeliveryFlag": "0",
+      "specialShipmentFlag": "0"
+    }
+  ],
+  "currencyCode": "TWD",
+  "normalizeFlag": "0",
+  "convertFlag": "0"
+}
