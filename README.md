@@ -85,7 +85,8 @@ claude mcp add misumi-dev -- uv run --project <本專案的路徑> misumi-mcp
 
 | 變數 | 預設值 | 說明 |
 |---|---|---|
-| `MISUMI_MCP_DATA_DIR` | Windows：`%LOCALAPPDATA%\misumi-mcp`；其他平台依該平台的使用者資料目錄慣例 | 資料目錄：登入狀態、條款同意記錄、節流狀態、下載的 CAD 檔 |
+| `MISUMI_MCP_DATA_DIR` | Windows：`%LOCALAPPDATA%\misumi-mcp`；其他平台依該平台的使用者資料目錄慣例 | 資料目錄：登入狀態、條款同意記錄、節流狀態；沒有設定 `MISUMI_MCP_DOWNLOADS_DIR` 時也放下載的 CAD 檔 |
+| `MISUMI_MCP_DOWNLOADS_DIR` | （未設定，使用 `<資料目錄>/downloads`） | 下載的 CAD 檔放在這裡，不存在時自動建立；登入狀態等仍留在資料目錄。用於讓 agent 讀得到下載的檔案，同時不讓它讀到資料目錄裡的登入狀態。無法建立或寫入時，`download_cad` 回錯誤並附上路徑 |
 | `MISUMI_MCP_AUTH_BIND_PORT` | （未設定，使用臨時埠） | 登入頁綁定的埠；必須和 `MISUMI_MCP_AUTH_BASE_URL` 一起設定 |
 | `MISUMI_MCP_AUTH_BASE_URL` | （未設定） | `login` 回傳的網址基底；必須和 `MISUMI_MCP_AUTH_BIND_PORT` 一起設定 |
 | `MISUMI_MCP_MIN_REQUEST_INTERVAL_SECONDS` | `1.0` | 兩個對外請求之間的最小間隔（所有主機、所有行程合計） |

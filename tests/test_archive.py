@@ -14,6 +14,7 @@ from pathlib import Path
 
 import pytest
 
+from fakes import settings_for
 from fakes.archives import (
     Entry,
     child_stage_and_commit,
@@ -25,7 +26,13 @@ from fakes.archives import (
 from fakes.cad_provider import AutoClock
 from fakes.processes import Child, new_event, wait_for_event
 from misumi_mcp.cad.archive import DownloadArea
-from misumi_mcp.cad.models import ArchiveError, CadFormat, TargetInUse, part_dir_name
+from misumi_mcp.cad.models import (
+    ArchiveError,
+    CadFormat,
+    DownloadDirUnwritable,
+    TargetInUse,
+    part_dir_name,
+)
 
 WINDOWS_ONLY = pytest.mark.skipif(
     sys.platform != "win32",
@@ -555,3 +562,57 @@ async def test_rollback_failed_copy_in_orphaned_is_kept_by_the_sweep(
     area.sweep_stale_work()
 
     assert (preserved / "SFJ6-100.sldprt").read_bytes() == OLD
+
+
+# ---- MISUMI_MCP_DOWNLOADS_DIR：下載放在資料目錄以外 -----------------------------------
+
+
+async def test_downloads_land_in_the_configured_downloads_dir_and_not_in_the_data_dir(
+    data_dir, clock, tmp_path
+):
+    downloads = tmp_path / "workspace" / "output" / "misumi"
+    settings = settings_for(data_dir, downloads_dir=str(downloads))
+    area = DownloadArea(settings, clock)
+
+    result = await download(area, [Entry("SFJ6-100.SLDPRT", NEW)])
+
+    final = downloads / part_dir_name(PN) / SW.value
+    assert result.main_file == final / "SFJ6-100.SLDPRT"
+    assert result.main_file.read_bytes() == NEW
+    assert result.zip_path.parent == final
+    assert all(f.is_absolute() and final in f.parents for f in result.files)
+    assert not (data_dir / "downloads").exists()
+
+
+async def test_the_work_dir_is_inside_the_downloads_dir_so_the_final_move_stays_atomic(
+    data_dir, clock, tmp_path
+):
+    downloads = tmp_path / "elsewhere"
+    area = DownloadArea(settings_for(data_dir, downloads_dir=str(downloads)), clock)
+
+    work = area.work_dir()
+
+    assert downloads in work.parents
+
+
+def test_an_unwritable_downloads_dir_fails_with_its_path(data_dir, clock, tmp_path):
+    blocker = tmp_path / "not-a-directory"
+    blocker.write_bytes(b"x")
+    downloads = blocker / "misumi"
+    area = DownloadArea(settings_for(data_dir, downloads_dir=str(downloads)), clock)
+
+    with pytest.raises(DownloadDirUnwritable) as info:
+        area.work_dir()
+
+    assert info.value.path == downloads
+    assert info.value.reason
+
+
+def test_a_missing_downloads_dir_is_created_on_the_first_download(data_dir, clock, tmp_path):
+    downloads = tmp_path / "a" / "b" / "c"
+    area = DownloadArea(settings_for(data_dir, downloads_dir=str(downloads)), clock)
+    area.sweep_stale_work()  # 啟動時的清理不因目錄不存在而失敗
+
+    area.work_dir()
+
+    assert downloads.is_dir()

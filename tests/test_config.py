@@ -105,3 +105,44 @@ def test_cad_timeout_at_the_maximum_is_accepted(tmp_path):
     )
 
     assert settings.cad_timeout_seconds == 1800
+
+
+# ---- MISUMI_MCP_DOWNLOADS_DIR ------------------------------------------------------
+
+
+def test_downloads_stay_under_the_data_dir_when_no_downloads_dir_is_set(tmp_path):
+    settings = load_settings({"MISUMI_MCP_DATA_DIR": str(tmp_path)})
+
+    assert settings.downloads_dir == tmp_path / "downloads"
+
+
+def test_downloads_dir_moves_only_the_downloads_and_keeps_the_state_in_the_data_dir(tmp_path):
+    data, downloads = tmp_path / "data", tmp_path / "workspace" / "output" / "misumi"
+    settings = load_settings(
+        {"MISUMI_MCP_DATA_DIR": str(data), "MISUMI_MCP_DOWNLOADS_DIR": str(downloads)}
+    )
+
+    assert settings.downloads_dir == downloads
+    assert settings.data_dir == data
+    assert settings.session_path.parent == data
+    assert settings.terms_path.parent == data
+    assert settings.throttle_state_path.parent == data
+    assert settings.locks_dir.parent == data
+
+
+def test_a_relative_downloads_dir_is_made_absolute(tmp_path, monkeypatch):
+    monkeypatch.chdir(tmp_path)
+    settings = load_settings(
+        {"MISUMI_MCP_DATA_DIR": str(tmp_path / "data"), "MISUMI_MCP_DOWNLOADS_DIR": "out"}
+    )
+
+    assert settings.downloads_dir.is_absolute()
+    assert settings.downloads_dir == (tmp_path / "out").absolute()
+
+
+def test_a_blank_downloads_dir_counts_as_unset(tmp_path):
+    settings = load_settings(
+        {"MISUMI_MCP_DATA_DIR": str(tmp_path), "MISUMI_MCP_DOWNLOADS_DIR": "   "}
+    )
+
+    assert settings.downloads_dir == tmp_path / "downloads"

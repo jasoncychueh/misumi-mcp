@@ -19,6 +19,7 @@ from misumi_mcp.cad.models import (
     WINDOWS_RESERVED_NAMES,
     ArchiveError,
     CadFormat,
+    DownloadDirUnwritable,
     Downloaded,
     StagedArchive,
     TargetInUse,
@@ -79,7 +80,11 @@ class DownloadArea:
     def work_dir(self) -> Path:
         """新的工作目錄 `downloads/.work/<pid>-<uuid>/`，provider 把 zip 放在這裡。"""
         path = self._work_root / f"{os.getpid()}-{uuid.uuid4().hex}"
-        path.mkdir(parents=True)
+        try:
+            path.mkdir(parents=True)
+        except OSError as exc:
+            _log.warning("Download directory %s is not writable: %s", self._root, exc)
+            raise DownloadDirUnwritable(self._root, exc.strerror or type(exc).__name__) from exc
         return path
 
     async def discard(self, staged_or_work: StagedArchive | Path) -> None:

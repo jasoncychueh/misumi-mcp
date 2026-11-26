@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "misumi-mcp"
-version = "0.1.0"
+version = "0.1.1"
 description = "讓 AI agent 使用 MISUMI 台灣型錄的 MCP server：搜尋零件、查規格與價格、下載 CAD，密碼不經過 LLM"
 readme = "README.md"
 license = {file = "LICENSE"}

@@ -53,6 +53,8 @@ class Settings:
     restore_timeout_seconds: float
     state_lock_timeout_seconds: float
     log_level: str = DEFAULT_LOG_LEVEL
+    # MISUMI_MCP_DOWNLOADS_DIR；None 時下載放在資料目錄下的 downloads/。
+    downloads_dir_override: Path | None = None
     # 以下兩個欄位只由程式注入（測試用），不讀環境變數。
     # 主機名稱（小寫）到基底網址；測試把它指向假的上游 server。
     host_overrides: Mapping[str, str] = field(default_factory=dict)
@@ -77,6 +79,10 @@ class Settings:
 
     @property
     def downloads_dir(self) -> Path:
+        """CAD 檔的下載目錄。可以和資料目錄分開，讓下載的檔案放在 agent 讀得到的位置，
+        而登入狀態（session.json 等）仍留在資料目錄。"""
+        if self.downloads_dir_override is not None:
+            return self.downloads_dir_override
         return self.data_dir / "downloads"
 
 
@@ -103,6 +109,8 @@ def load_settings(env: Mapping[str, str]) -> Settings:
     """
     data_dir_raw = _get(env, "DATA_DIR")
     data_dir = Path(data_dir_raw) if data_dir_raw else default_data_dir(env)
+    downloads_raw = _get(env, "DOWNLOADS_DIR")
+    downloads_dir = Path(downloads_raw).absolute() if downloads_raw else None
 
     bind_port = _optional_int(env, "AUTH_BIND_PORT", minimum=1, maximum=65535)
     base_url = _get(env, "AUTH_BASE_URL")
@@ -164,6 +172,7 @@ def load_settings(env: Mapping[str, str]) -> Settings:
         ),
         state_lock_timeout_seconds=lock_timeout,
         log_level=log_level,
+        downloads_dir_override=downloads_dir,
     )
 
 

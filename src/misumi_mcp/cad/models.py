@@ -250,6 +250,15 @@ class TargetInUse(MisumiMcpError):
         super().__init__(f"download target is in use: {self.path}")
 
 
+class DownloadDirUnwritable(MisumiMcpError):
+    """下載目錄無法建立或寫入。`path` 是設定的下載目錄。"""
+
+    def __init__(self, path: Path, reason: str):
+        self.path = Path(path)
+        self.reason = reason
+        super().__init__(f"download directory is not writable: {self.path} ({reason})")
+
+
 class CadStepFailed(MisumiMcpError):
     """型號確定之後，CAD 步驟中的 `Blocked` 或 `UpstreamError`，附上商品頁網址讓真人手動下載。"""
 

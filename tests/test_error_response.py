@@ -27,6 +27,7 @@ from misumi_mcp.cad.models import (
     AmbiguousSeries,
     ArchiveError,
     CadStepFailed,
+    DownloadDirUnwritable,
     PartIncomplete,
     PartMismatch,
     PartNotFound,
@@ -131,6 +132,11 @@ def _check_misumi_url_key(resp, _exc) -> None:
 
 def _check_target_in_use(resp, exc) -> None:
     assert resp["path"] == str(exc.path)
+
+
+def _check_download_dir_unwritable(resp, exc) -> None:
+    assert resp["path"] == str(exc.path)
+    assert "MISUMI_MCP_DOWNLOADS_DIR" in resp["error"]
 
 
 ERROR_ROWS = [
@@ -238,6 +244,11 @@ ERROR_ROWS = [
         lambda: TargetInUse(path=Path("downloads/CXSL6-10")),
         _check_target_in_use,
         id="target-in-use",
+    ),
+    pytest.param(
+        lambda: DownloadDirUnwritable(Path("/data/workspace/output/misumi"), "Permission denied"),
+        _check_download_dir_unwritable,
+        id="download-dir-unwritable",
     ),
     pytest.param(lambda: StateBusy(), _only_error, id="state-busy"),
     pytest.param(lambda: _login_page_unavailable(), _only_error, id="login-page-unavailable"),

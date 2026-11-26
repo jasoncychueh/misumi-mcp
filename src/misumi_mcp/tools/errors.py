@@ -23,6 +23,7 @@ from misumi_mcp.cad.models import (
     AmbiguousSeries,
     ArchiveError,
     CadStepFailed,
+    DownloadDirUnwritable,
     PartIncomplete,
     PartMismatch,
     PartNotFound,
@@ -196,6 +197,15 @@ def _cad_error_response(exc: BaseException) -> dict | None:
                 "沒有產生任何檔案。請真人從 misumi_url 的商品頁手動下載，並回報這個問題。"
             ),
             "misumi_url": exc.misumi_url,
+        }
+    if isinstance(exc, DownloadDirUnwritable):
+        return {
+            "error": (
+                f"下載目錄 {exc.path} 無法建立或寫入（{exc.reason}），沒有下載任何檔案。"
+                "這是 server 的設定問題（MISUMI_MCP_DOWNLOADS_DIR 或 MISUMI_MCP_DATA_DIR），"
+                "請告訴管理 server 的人，不要重試。"
+            ),
+            "path": str(exc.path),
         }
     if isinstance(exc, TargetInUse):
         return {
