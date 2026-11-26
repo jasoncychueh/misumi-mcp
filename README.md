@@ -1,5 +1,10 @@
 # misumi-mcp
 
+[![PyPI](https://img.shields.io/pypi/v/misumi-mcp)](https://pypi.org/project/misumi-mcp/)
+[![Python](https://img.shields.io/pypi/pyversions/misumi-mcp)](https://pypi.org/project/misumi-mcp/)
+[![License: MIT](https://img.shields.io/github/license/jasoncychueh/misumi-mcp)](LICENSE)
+[![GitHub](https://img.shields.io/github/stars/jasoncychueh/misumi-mcp?style=social)](https://github.com/jasoncychueh/misumi-mcp)
+
 讓 AI agent 使用 MISUMI 台灣型錄（tw.misumi-ec.com）的 MCP server。密碼只在本機登入頁由真人輸入，不經過 LLM。
 
 執行時只用一般 HTTP 呼叫 MISUMI 網站本來就在用的 JSON API，不使用瀏覽器自動化。內建用戶端節流，被網站的 bot 防護擋下時會停止並告訴 agent 暫停一段時間。
