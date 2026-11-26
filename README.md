@@ -6,21 +6,35 @@
 
 ## 安裝
 
-需要 [uv](https://docs.astral.sh/uv/) 與 Python 3.10 以上。
+1. 安裝 [uv](https://docs.astral.sh/uv/)。
+
+   Windows（PowerShell）：
+
+   ```powershell
+   powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex"
+   ```
+
+   macOS／Linux：
+
+   ```sh
+   curl -LsSf https://astral.sh/uv/install.sh | sh
+   ```
+
+2. 加到 MCP client。server 以 stdio 傳輸執行，`uvx` 會自動從 PyPI 下載並執行最新版，不需要另外 clone 或安裝。以 Claude Code 為例：
+
+   ```
+   claude mcp add misumi -- uvx misumi-mcp
+   ```
+
+   其他 MCP client 的設定檔格式不同，但欄位相同：command 是 `uvx`，args 是 `["misumi-mcp"]`。要覆寫預設值時，用該 MCP client 設定環境變數的方式帶入下方的 `MISUMI_MCP_*` 變數。
+
+3. 重新啟動 MCP client，請 agent 呼叫 `login`，在它給的網址輸入 MISUMI 帳號密碼。
+
+### 從原始碼執行（開發用）
 
 ```
-uv sync
+claude mcp add misumi-dev -- uv run --project <本專案的路徑> misumi-mcp
 ```
-
-## 在 MCP client 中設定
-
-server 以 stdio 傳輸執行，console script 名稱是 `misumi-mcp`。以 Claude Code 為例：
-
-```
-claude mcp add misumi -- uv run --directory <本專案的路徑> misumi-mcp
-```
-
-要覆寫預設值時，用該 MCP client 設定環境變數的方式帶入下方的 `MISUMI_MCP_*` 變數。
 
 ## 登入
 
@@ -84,6 +98,16 @@ claude mcp add misumi -- uv run --directory <本專案的路徑> misumi-mcp
 ## 開發
 
 ```
-uv run pytest          # 預設不連網，live 測試需用 -m live 明確選取
+uv run pytest          # 不連 MISUMI；live 測試需用 -m live 明確選取
 uv run ruff check .
 ```
+
+CADENAS 的規則 JS 是第三方程式碼，不放在 repo 裡。第一次跑測試時會從 CADENAS 的公開路徑下載到 `tests/.cadenas-cache/`，之後重複使用；下載不到時，相關測試會略過。
+
+## 發布
+
+推送 `v*` tag（例如 `v0.1.0`）時，GitHub Actions 打包並以 PyPI Trusted Publishing 發布，不需要 token。打 tag 前先在本機跑完整測試，並把 `pyproject.toml` 的 `version` 改成同一個版本。
+
+## 授權
+
+MIT，見 [LICENSE](LICENSE)。

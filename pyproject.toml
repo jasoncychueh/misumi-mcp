@@ -6,6 +6,21 @@ build-backend = "setuptools.build_meta"
 name = "misumi-mcp"
 version = "0.1.0"
 description = "讓 AI agent 使用 MISUMI 台灣型錄的 MCP server：搜尋零件、查規格與價格、下載 CAD，密碼不經過 LLM"
+readme = "README.md"
+license = {file = "LICENSE"}
+authors = [{name = "Jason Chueh"}]
+keywords = ["misumi", "mcp", "model-context-protocol", "cad", "claude"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Intended Audience :: Developers",
+  "Intended Audience :: Manufacturing",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Operating System :: OS Independent",
+]
 requires-python = ">=3.10"
 dependencies = [
   "mcp[cli]>=1.12,<2",     # <2 必須保留：2.0 搬動了 mcp.server.fastmcp 並改名 FastMCP
@@ -13,6 +28,11 @@ dependencies = [
   "mini-racer>=0.12.4,<0.15",
   "filelock",
 ]
+
+[project.urls]
+Homepage = "https://github.com/jasoncychueh/misumi-mcp"
+Repository = "https://github.com/jasoncychueh/misumi-mcp.git"
+Issues = "https://github.com/jasoncychueh/misumi-mcp/issues"
 
 [project.scripts]
 misumi-mcp = "misumi_mcp.main:run"
